@@ -1,5 +1,5 @@
 ## Indentation
-We use tabs, not spaces.
+Use 4 spaces per indentation
 
 ## Names
 * Use PascalCase for `type` names
@@ -10,6 +10,7 @@ We use tabs, not spaces.
 * Use lower case, dash-separated file names (e.g. `document-provider.ts`)
 * Name files after the main Type it exports
 * Add architectural types to the file name separated by a dot. (e.g. `file-navigator.plugin.ts`) 
+* Do not use "_" as a prefix for private properties
 
 ## Types
 * Do not export `types` or `functions` unless you need to share it across multiple components
@@ -22,6 +23,9 @@ We use tabs, not spaces.
 * Use "double quotes" for strings shown to the user that need to be externalized (localized)
 * Use 'single quotes' otherwise 
 * All strings visible to the user need to be externalized
+
+## null and undefined
+Use `undefined`, do not use `null`.
 
 ## Style
 * Use arrow functions `=>` over anonymous function expressions
@@ -42,3 +46,5 @@ for (var i = 0, n = str.length; i < 10; i++) { }
 if (x < 10) { }
 function f(x: number, y: string): void { }
 ```
+ * Use a single declaration per variable statement <br />(i.e. use `var x = 1; var y = 2;` over `var x = 1, y = 2;`).
+ * `else` goes on a separate line from the closing curly brace.
