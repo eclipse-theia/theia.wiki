@@ -47,4 +47,4 @@ if (x < 10) { }
 function f(x: number, y: string): void { }
 ```
  * Use a single declaration per variable statement <br />(i.e. use `var x = 1; var y = 2;` over `var x = 1, y = 2;`).
- * `else` goes on a separate line from the closing curly brace.
+ * `else` goes on the line of the closing curly brace.
