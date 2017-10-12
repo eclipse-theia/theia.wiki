@@ -19,6 +19,7 @@ Use 4 spaces per indentation
 ## Interfaces (to be approved)
 
 Real interfaces (to be implemented) should start with I.
+
 JSON-Object interfaces only to be instantiated should not.
 
 ## Comments
