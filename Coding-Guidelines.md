@@ -18,9 +18,9 @@ Use 4 spaces per indentation
 
 ## Interfaces
 
-Do not use I prefix for interfaces.
-Use Impl suffix for implementation of interfaces with the same name.
-See #624 for the discussion on this.
+ * Do not use I prefix for interfaces.
+ * Use Impl suffix for implementation of interfaces with the same name.
+ * See #624 for the discussion on this.
 
 ## Comments
 * Use JSDoc style comments for `functions`, `interfaces`, `enums`, and `classes`
