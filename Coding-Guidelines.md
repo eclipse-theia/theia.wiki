@@ -16,11 +16,11 @@ Use 4 spaces per indentation
 * Do not export `types` or `functions` unless you need to share it across multiple components
 * Do not introduce new `types` or `values` to the global namespace
 
-## Interfaces (to be approved)
+## Interfaces
 
-Real interfaces (to be implemented) should start with I.
-
-JSON-Object interfaces only to be instantiated should not.
+Do not use I prefix for interfaces.
+Use Impl suffix for implementation of interfaces with the same name.
+See #624 for the discussion on this.
 
 ## Comments
 * Use JSDoc style comments for `functions`, `interfaces`, `enums`, and `classes`
