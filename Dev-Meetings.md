@@ -5,11 +5,22 @@ Developers and everyone interested meet **every Tuesday at 3pm UTC**, to discuss
 # Meeting details 
 https://bluejeans.com/242345344
 
-# Agenda 2018-01-30
+# Agenda 2018-02-06
+ - <add your item>
+
+# Minutes 2018-01-30
  - Move to Eclipse Foundation
- - Offline Indication
- - ... your topic ...
+   - Current Status: Proposal not public yet
+   - We want to use EPL2
+   - We want to use Github infrastructure. 
+   - Actions: 
+     - Clarify with EF how much of our Github project history can be kept
+     - Type A Project consequences?
 
-# Minutes
+ - Offline Indication (https://github.com/theia-ide/theia/issues/1155)
+   - We will go with a simple solution, that lays over a modal layer, telling the user she is offline.
+   - Based on a simple GET method
 
-... we will keep notes during the meeting and store them here.
+ - Keybindings
+   - Sequences longer than 2 are not shown in the Command palette
+   - Sequences longer than 1 will not be shown in Electron
