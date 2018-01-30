@@ -6,7 +6,7 @@ Developers and everyone interested meet **every Tuesday at 3pm UTC**, to discuss
 https://bluejeans.com/242345344
 
 # Agenda 2018-02-06
- - <add your item>
+ - (add your item)
 
 # Minutes 2018-01-30
  - Move to Eclipse Foundation
