@@ -7,6 +7,7 @@ https://bluejeans.com/242345344
 
 # Agenda 2018-01-30
  - Move to Eclipse Foundation
+ - Offline Indication
  - ... your topic ...
 
 # Minutes
