@@ -7,7 +7,7 @@ https://bluejeans.com/242345344
 
 # Agenda 2018-02-06
  - Move to Eclipse Foundation
-   - need for GPL sublicense?
+   - GPL sublicense (secondary license?)
    - update about preserving GitHub project history
    - update about Type A project consequences
  - misc
