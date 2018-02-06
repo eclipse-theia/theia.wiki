@@ -6,7 +6,13 @@ Developers and everyone interested meet **every Tuesday at 3pm UTC**, to discuss
 https://bluejeans.com/242345344
 
 # Agenda 2018-02-06
- - (add your item)
+ - Move to Eclipse Foundation
+   - need for GPL sublicense?
+   - update about preserving GitHub project history
+   - update about Type A project consequences
+ - misc
+   - Theia logo
+
 
 # Minutes 2018-01-30
  - Move to Eclipse Foundation
