@@ -17,8 +17,7 @@ https://bluejeans.com/242345344
      - The following were provided: [blog post](https://waynebeaton.wordpress.com/2017/01/12/license-certification-due-diligence/), and see section IV.B in [this pdf](https://www.eclipse.org/org/documents/Eclipse_IP_Policy.pdf)
      - Marc D's layman's interpretation: the fundamental licensing rules are the same whether a project is Type A or Type B. However with a Type A project, the project itself is left to enforce those rules, and might decide to do so in a more lenient way than the EF would. 
  - misc
-   - Theia logo: would need to have author submit a vector graphic version, with proper licence(s).
-
+   - Theia logo: would need to have author submit a vector graphic version, with proper licence(s). Tried to reach-out on the GH issue last week, but so far no response (see https://github.com/theia-ide/theia/issues/454)
    - Action: Try contacting logo author by email
 
 
