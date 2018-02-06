@@ -19,7 +19,7 @@ https://bluejeans.com/242345344
  - misc
    - Theia logo: would need to have author submit a vector graphic version, with proper licence(s).
 
-- Actions: Try contacting logo author by email
+   - Action: Try contacting logo author by email
 
 
 # Minutes 2018-01-30
