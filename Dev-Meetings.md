@@ -5,12 +5,21 @@ Developers and everyone interested meet **every Tuesday at 3pm UTC**, to discuss
 # Meeting details 
 https://bluejeans.com/242345344
 
-# Agenda 2018-02-06
+# Agenda 2018-02-13
+ - 
+
+# Minutes 2018-02-06
  - Move to Eclipse Foundation
-   - update about preserving GitHub project history
+   - update about preserving GitHub project history:
+     - It seems mandatory that we squash the history when we move to the Eclipse Foundation. However the history will be put in a hidden branch, where it can be discovered. [more details here](https://wiki.eclipse.org/Social_Coding/Hosting_a_Project_at_GitHub#Collapsing_History)
+
    - update about Type A project consequences
+     - The following were provided: [blog post](https://waynebeaton.wordpress.com/2017/01/12/license-certification-due-diligence/), and see section IV.B in [this pdf](https://www.eclipse.org/org/documents/Eclipse_IP_Policy.pdf)
+     - Marc D's layman's interpretation: the fundamental licensing rules are the same whether a project is Type A or Type B. However with a Type A project, the project itself is left to enforce those rules, and might decide to do so in a more lenient way than the EF would. 
  - misc
-   - Theia logo
+   - Theia logo: would need to have author submit a vector graphic version, with proper licence(s).
+
+- Actions: Try contacting logo author by email
 
 
 # Minutes 2018-01-30
