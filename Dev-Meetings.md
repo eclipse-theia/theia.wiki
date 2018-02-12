@@ -6,7 +6,7 @@ Developers and everyone interested meet **every Tuesday at 3pm UTC**, to discuss
 https://bluejeans.com/242345344
 
 # Agenda 2018-02-13
- - 
+ - Small change in Ericsson's team composition...
 
 # Minutes 2018-02-06
  - Move to Eclipse Foundation
