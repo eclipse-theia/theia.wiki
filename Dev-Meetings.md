@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 3pm UTC**, to discuss
 # Meeting details 
 https://bluejeans.com/242345344
 
+Fall-back in case there is an issue with bluejeans: 
+https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
+
 # Agenda 2018-02-13
  - Small change in Ericsson's team composition...
 
