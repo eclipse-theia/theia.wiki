@@ -8,8 +8,12 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda 2018-02-20
+# Agenda 2018-02-27
  - 
+
+# Minutes 2018-02-20
+ - Florent about installing/uninstalling extensions without requiring rebuilding the frontend in webpack. Will open a ticket to further discuss.
+ - [Metrics] Metrics as a cross-cutting feature should not add a dependency to Prometheus. Patrik to open a ticket to further discuss the architecture of metric contributions. Anton will comment on the concrete case of adding information about extensions.
 
 # Minutes 2018-02-13
  - Antoine Tremblay is leaving Ericsson. His new work is unrelated to Theia
