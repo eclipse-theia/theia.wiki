@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda 2018-02-13
- - Small change in Ericsson's team composition...
+ - Antoine Tremblay is leaving Ericsson. His new work is unrelated to Theia
 
 # Minutes 2018-02-06
  - Move to Eclipse Foundation
