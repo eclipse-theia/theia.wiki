@@ -8,7 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda 2018-02-13
+# Agenda 2018-02-20
+ - 
+
+# Minutes 2018-02-13
  - Antoine Tremblay is leaving Ericsson. His new work is unrelated to Theia
 
 # Minutes 2018-02-06
