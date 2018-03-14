@@ -8,10 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda 2018-03-13
- - next scheduled release?
- - ...
+# Agenda 2018-03-20
+ - 
 
+# Minutes 2018-03-13
+ - next scheduled release? It's been a while and some nice features have been added since. Can discuss this next week.
 
 # Minutes 2018-03-06
  - (your topic)
