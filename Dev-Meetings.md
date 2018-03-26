@@ -8,8 +8,12 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda 2018-03-20
+# Agenda 2018-03-27
  - 
+
+# Minutes 2018-03-20
+ - We will do a Theia release next week, On Wednesday March 28th. Ericsson will publish Theia and TypeFox will update for API changes and release extensions they have authored, that reside outside ```theia-ide/theia```
+ - Red Hat are internally discussing the design for the proposed new "sandboxed" extension system [#1482](https://github.com/theia-ide/theia/issues/1482). It seems everyone would like the new extensions to have some sort of VS Code compatibility, but there is disagreement whether it should be directly compatible to through some kind of adapter. This is an important component and so should be discussed openly, before too much effort has been invested.
 
 # Minutes 2018-03-13
  - next scheduled release? It's been a while and some nice features have been added since. Can discuss this next week.
