@@ -9,7 +9,9 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda 2018-03-27
- - 
+ - Meeting time: keep 3pm UTC? Switch to 2pm UTC to keep it at same time as before?
+ - Theia release tomorrow, March 28th
+ - ...
 
 # Minutes 2018-03-20
  - We will do a Theia release next week, On Wednesday March 28th. Ericsson will publish Theia and TypeFox will update for API changes and release extensions they have authored, that reside outside ```theia-ide/theia```
