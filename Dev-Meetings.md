@@ -13,7 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Minutes 2018-03-27
  - Meeting time: Will change to 2pm UTC to keep it at same time as before we switched to daylight saving time.
  - Theia release tomorrow, March 28th. Will give a "heads-up" on gitter before.
- - Consider using React instead of Phosphor virtual DOM ([which looks like it's being deprecated](https://github.com/phosphorjs/phosphor/issues/313)). There are multiple technical advantaged to React and a much bigger group of developers are familiar with it. Ericsson previously had objections to using it because of its license, that included a controversial patent grant. Since it's [no longer the case](https://code.facebook.com/posts/300798627056246), we will reconsider. 
+ - Consider using React instead of Phosphor virtual DOM ([which looks like it's being deprecated](https://github.com/phosphorjs/phosphor/issues/313)). There are multiple technical advantaged to React and a much bigger group of developers are familiar with it. Ericsson previously had objections to using it because (at least in big part) of its license, that included a controversial patent grant. Since it's [no longer the case](https://code.facebook.com/posts/300798627056246), we will reconsider. 
  - a meeting to discuss the new extension system will be held later this week.
 
 # Minutes 2018-03-20
