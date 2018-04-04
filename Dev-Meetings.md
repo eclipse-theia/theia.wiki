@@ -7,8 +7,15 @@ https://bluejeans.com/242345344
 
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
-# Agenda 2018-04-03
+
+# Agenda 2018-04-10
  - Meeting
+
+
+# Minutes 2018-04-03
+ - Eclipse foundation application: Sven heard from Ericsson contact that a decision / way forward is imminent. Ericsson Theia dev team has had no news about this yet.
+ - Quick discussion about a Theia application problem, when trying to specify older versions (before "latest") of extensions, as reported in a recent issue (https://github.com/theia-ide/theia/issues/1615). The Theia extensions dependencies specify "greater or equal to current" (e.g.```"@theia/core": "^0.3.7"```), which can ends-up pulling multiple versions of some dependencies. This results in some classes being duplicated, which usually breaks the application at runtime. Sven clarified that in the end it's a problem with the behavior of yarn, that should ideally find a single version of each dependency that satisfies overall. An issue about this was opened a while ago on yarn, by Anton. In the meantime a w-a is to use a ```"resolutions"``` block in ```package.json``` to specify the wanted version for all Theia extensions, directly or indirectly used in an application.
+ - About Using React: Ericsson previously had reservations because of the license. Internal inquiries have been done to confirm if it's now ok, following the license change - waiting for a response.
 
 # Minutes 2018-03-27
  - Meeting time: Will change to 2pm UTC to keep it at same time as before we switched to daylight saving time.
