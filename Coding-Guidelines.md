@@ -54,3 +54,25 @@ function f(x: number, y: string): void { }
 ```
  * Use a single declaration per variable statement <br />(i.e. use `var x = 1; var y = 2;` over `var x = 1, y = 2;`).
  * `else` goes on the line of the closing curly brace.
+
+## Dependency Injection
+
+* Use the property injection over the construction injection. Adding new dependencies via the construction injection is a breaking change.
+* Use `postConstruct` to initialize an object, for example to register event listeners.
+
+```ts
+@injectable()
+export class MyComponent {
+
+    @inject(ApplicationShell)
+    protected readonly shell: ApplicationShell;
+
+    @postConstruct()
+    protected init(): void {
+        this.shell.activeChanged.connect(() => this.doSomething());
+    }
+
+    ...
+
+}
+```
