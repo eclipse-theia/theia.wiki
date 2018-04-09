@@ -57,8 +57,8 @@ function f(x: number, y: string): void { }
 
 ## Dependency Injection
 
-* Use the property injection over the construction injection. Adding new dependencies via the construction injection is a breaking change.
-* Use `postConstruct` to initialize an object, for example to register event listeners.
+* [1.](#property-injection) Use the property injection over the construction injection. Adding new dependencies via the construction injection is a breaking change.
+* [2.](#post-construct) Use `postConstruct` to initialize an object, for example to register event listeners.
 
 ```ts
 @injectable()
@@ -72,7 +72,15 @@ export class MyComponent {
         this.shell.activeChanged.connect(() => this.doSomething());
     }
 
-    ...
-
 }
+```
+
+* [3.](#singleton-scope) Make sure to add `inSingletonScope` for singleton instances, otherwise a new instance will be created on each injection request.
+
+```ts
+// bad
+bind(CommandContribution).to(LoggerFrontendContribution);
+
+// good
+bind(CommandContribution).to(LoggerFrontendContribution).inSingletonScope();
 ```
