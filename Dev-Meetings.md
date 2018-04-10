@@ -12,7 +12,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - tslint: single configuration with warnings in the build output or different configs for npm scripts and tools
  - logging and user output: when to use what?
  - multi-root workspaces: how to implement it in incremental chunks?
- - Jest for testing: do we need it: what are advantages, which issues does it solve? What will be consequences for other projects (extensions, apps) and development speed?
+ - Jest for testing - do we need it? what are advantages, does an issue exist with the current approach? What will be consequences for other projects (extensions, apps) and development speed (overhead to fix follow-ups and share knowledge between devs)?
 
 
 # Minutes 2018-04-03
