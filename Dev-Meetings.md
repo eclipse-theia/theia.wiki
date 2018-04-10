@@ -9,8 +9,10 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda 2018-04-10
- - [dev setup] tslint configuration
- - logging and user output
+ - tslint: single configuration with warnings in the build output or different configs for npm scripts and tools
+ - logging and user output: when to use what?
+ - multi-root workspaces: how to implement it in incremental chunks?
+ - Jest for testing: do we need it, what are advantages, which issues does it solve? What will be consequences for other projects (extensions, apps) and development speed?
 
 
 # Minutes 2018-04-03
