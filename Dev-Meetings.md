@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda 2018-04-10
  - [dev setup] tslint configuration
+ - logging and user output
 
 
 # Minutes 2018-04-03
