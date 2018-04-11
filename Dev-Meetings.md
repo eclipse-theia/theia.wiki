@@ -8,11 +8,14 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda 2018-04-10
- - tslint: single configuration with warnings in the build output or different configs for npm scripts and tools
- - logging and user output: when to use what?
- - multi-root workspaces: how to implement it in incremental chunks?
- - Jest for testing: do we need it? what are advantages? does an issue exist with the current approach? What will be consequences for other projects (extensions, apps) and development speed (overhead to fix follow-ups and share knowledge between devs)?
+# Agenda 2018-04-17
+ - add your item here
+
+# Minutes 2018-04-10
+ - tslint: Agreed to go with 2 files as before in the case if new rules introduce more warnings. Simon will take care about it.
+ - logging: TypeFox concerned that logging is not the end user responsibility. Gorkem proposed to use env variables to configure logging levels. Sven suggested to use a configuration file for it. Ericsson mentioned changing log levels at runtime can be useful to help find issues in the production. Mark mentioned that it can be achieved with watching a configuration file. 
+ - multi-root workspaces: Ericsson will work on the initial prototype. The complete LSP support requires updating `vscode-base-languageclient` and `monaco-languageclient`. Gorkem mentioned that for the initial prototype one language server per each project in the workspace can be started similar as it was done for Eclipse Che and VS Code at the beginning. Ericsson asked to share the knowledge how to update LSP related projects.
+ - Jest: Nobody knows why it should be done. Jacques mentioned that we had issues running test in the same thread. Anton mentioned that the PR introduces more changes than before. Agreed that someone should take time to try it out and learn if there are real improvements for Theia.
 
 
 # Minutes 2018-04-03
