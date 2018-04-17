@@ -8,9 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda 2018-04-17
- - Eclipse Foundation update: https://projects.eclipse.org/proposals/eclipse-theia
- - ...
+# Agenda 2018-04-24
+ - 
+
+# Minutes 2018-04-17
+ - Eclipse Foundation update: The new "Eclipse Theia" [project proposal](https://projects.eclipse.org/proposals/eclipse-theia) is now public and open for comments. It has to stay up for a minimum of two weeks. In the meantime, other activities will start, like IP and trademark checks. See [here](https://www.eclipse.org/projects/handbook/#starting) for more details about the process.
 
 # Minutes 2018-04-10
  - tslint: Agreed to go with 2 files as before in the case if new rules introduce more warnings. Simon will take care about it.
