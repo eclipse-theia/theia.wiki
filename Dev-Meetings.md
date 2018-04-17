@@ -9,7 +9,8 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda 2018-04-17
- - (your topic)
+ - Eclipse Foundation update
+ - ...
 
 # Minutes 2018-04-10
  - tslint: Agreed to go with 2 files as before in the case if new rules introduce more warnings. Simon will take care about it.
