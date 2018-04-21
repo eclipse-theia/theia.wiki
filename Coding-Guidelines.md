@@ -134,11 +134,11 @@ JSON types are not supposed to be *implementable*, but only *instantiable*. They
 export interface CompositeTreeNode extends TreeNode {
     children: ReadonlyArray<TreeNode>;
 
-    // bad - json types should not have functions
+    // bad - JSON types should not have functions
     getFirstChild(): TreeNode | undefined;
 }
 
-// good - json types can have corresponding namespaces with functions
+// good - JSON types can have corresponding namespaces with functions
 export namespace CompositeTreeNode {
     export function getFirstChild(parent: CompositeTreeNode): TreeNode | undefined {
         return parent.children[0];
@@ -146,12 +146,12 @@ export namespace CompositeTreeNode {
     ...
 }
 
-// bad - json types should not be implemented
+// bad - JSON types should not be implemented
 export class MyCompositeTreeNode implements CompositeTreeNode {
     ...
 }
 
-// good - json types can be extended
+// good - JSON types can be extended
 export interface MyCompositeTreeNode extends CompositeTreeNode {
     ...
 }
@@ -159,7 +159,11 @@ export interface MyCompositeTreeNode extends CompositeTreeNode {
 <a name="di-auxiliary-function-export"></a>
 * [4.3](#di-auxiliary-function-export) Auxiliary functions which are called from the customizable context can be exported in the corresponding namespace.
 
-This exception **should be used with caution**, in cases when an auxilary function does not have any dependencies from the DI context and not supposed to have in future. In such case putting it in the DI context is overkill. Still there should be a clear instantiation point, like a factory method in an injectable class.
+This exception **should be used with caution**, in cases when an auxilary function:
+- does not have any dependencies from the DI context and not supposed to have in future;
+- is supposed to be used in the limited scope and there is a clear instantiation point, like a factory method in an injectable class.
+
+In such case putting it in the DI context is overkill.
 
 ```ts
 @injectable()
