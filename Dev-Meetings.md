@@ -10,6 +10,10 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda 2018-04-24
  - next Theia release towards end of the month? 
+ - css:
+   - hyphen delimited vs camel case names
+   - use css modules to avoid collisions and optimize css for production?
+      - if not: `t-` vs `theia-` top-level class prefixes
  - ...
 
 # Minutes 2018-04-17
