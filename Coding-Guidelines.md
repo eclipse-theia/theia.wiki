@@ -56,8 +56,9 @@ function f(x: number, y: string): void { }
  * `else` goes on the line of the closing curly brace.
 
 ## Dependency Injection
-
+<a name="property-injection"></a>
 * [1.](#property-injection) Use the property injection over the construction injection. Adding new dependencies via the construction injection is a breaking change.
+<a name="post-construct"></a>
 * [2.](#post-construct) Use `postConstruct` to initialize an object, for example to register event listeners.
 
 ```ts
@@ -74,7 +75,7 @@ export class MyComponent {
 
 }
 ```
-
+<a name="singleton-scope"></a>
 * [3.](#singleton-scope) Make sure to add `inSingletonScope` for singleton instances, otherwise a new instance will be created on each injection request.
 
 ```ts
@@ -84,7 +85,7 @@ bind(CommandContribution).to(LoggerFrontendContribution);
 // good
 bind(CommandContribution).to(LoggerFrontendContribution).inSingletonScope();
 ```
-
+<a name="di-function-export"></a>
 * [4.](#di-function-export) Don't export functions, convert them into class methods. Functions cannot be overridden to change the behaviour or workaround a bug.
 
 ```ts
@@ -110,6 +111,7 @@ export class MyWebSocketProvider extends WebSocketProvider {
 ```
 
 **Exceptions**
+<a name="di-convenient-function-export"></a>
 * [4.1](#di-convenient-function-export) Convenient functions which are based on the stable API can be exported in the corresponding namespace. In this case clients:
    - can customize behaviour via exchanging the API implementation
    - have a choice to use convenient functions or an API directly
@@ -122,8 +124,8 @@ export namespace MonacoEditor {
     ...
 }
 ```
-
-* [4.2](di-json-function-export) The special case of [4.1](#di-convenient-function-export) is functions on a JSON type. JSON types are not supposed to be *implementable*, but only *instantiable*. They cannot have functions to avoid serialization issues.
+<a name="di-json-function-export"></a>
+* [4.2](#di-json-function-export) The special case of [4.1](#di-convenient-function-export) is functions on a JSON type. JSON types are not supposed to be *implementable*, but only *instantiable*. They cannot have functions to avoid serialization issues.
 ```ts
 export interface CompositeTreeNode extends TreeNode {
     children: ReadonlyArray<TreeNode>;
@@ -135,6 +137,7 @@ export namespace CompositeTreeNode {
     ...
 }
 ```
+<a name="di-auxiliary-function-export"></a>
 * [4.3](#di-auxiliary-function-export) Auxiliary functions which are called from the customizable context can be exported in the corresponding namespace.
 ```ts
 @injectable()
