@@ -13,7 +13,7 @@ Use 4 spaces per indentation
 * Do not use "_" as a prefix for private properties
 
 ## Types
-* Do not export `types` or `functions` unless you need to share it across multiple components
+* Do not export `types` or `functions` unless you need to share it across multiple components, [see as well](#di-function-export)
 * Do not introduce new `types` or `values` to the global namespace
 
 ## Interfaces
@@ -84,3 +84,73 @@ bind(CommandContribution).to(LoggerFrontendContribution);
 // good
 bind(CommandContribution).to(LoggerFrontendContribution).inSingletonScope();
 ```
+
+* [4.](#di-function-export) Don't export functions, convert them into class methods. Functions cannot be overridden to change the behaviour or workaround a bug.
+
+```ts
+// bad
+export function createWebSocket(url: string): WebSocket {
+   ...  
+}
+
+// good
+@injectable()
+export class WebSocketProvider {
+   protected createWebSocket(url: string): WebSocket {
+       ...
+   }
+}
+
+@injectable()
+export class MyWebSocketProvider extends WebSocketProvider {
+   protected createWebSocket(url: string): WebSocket {
+      // create a web socket with custom options
+   }
+}
+```
+
+**Exceptions**
+* [4.1](#di-convenient-function-export) Convenient functions which are based on the stable API can be exported in the corresponding namespace. In this case clients:
+   - can customize behaviour via exchanging the API implementation
+   - have a choice to use convenient functions or an API directly
+```ts
+export namespace MonacoEditor {
+    // convenient function to get a Monaco editor based on the editor manager API
+    export function getCurrent(manager: EditorManager): MonacoEditor | undefined {
+        return get(manager.currentEditor);
+    }
+    ...
+}
+```
+
+* [4.2](di-json-function-export) The special case of [4.1](#di-convenient-function-export) is functions on a JSON type. JSON types are not supposed to be *implementable*, but only *instantiable*. They cannot have functions to avoid serialization issues.
+```ts
+export interface CompositeTreeNode extends TreeNode {
+    children: ReadonlyArray<TreeNode>;
+}
+export namespace CompositeTreeNode {
+    export function is(node: TreeNode | undefined): node is CompositeTreeNode {
+        return !!node && 'children' in node;
+    }
+    ...
+}
+```
+* [4.3](#di-auxiliary-function-export) Auxiliary functions which are called from the customizable context can be exported in the corresponding namespace.
+```ts
+@injectable()
+export class DirtyDiffModel {
+    // this method can be overridden, subclasses have an access to `DirtyDiffModel.documentContentLines`
+    protected handleDocumentChanged(document: TextEditorDocument): void {
+        this.currentContent = DirtyDiffModel.documentContentLines(document);
+        this.update();
+    }
+}
+export namespace DirtyDiffModel {
+    // the auxiliary function
+    export function documentContentLines(document: TextEditorDocument): ContentLines {
+        ...
+    }
+}
+```
+
+This exception should be used with caution, in cases when an auxilary function does not have any dependencies from the DI context and not supposed to have in future. In such case putting it in the DI context is overkill. Still there should be a clear instantiation point, like a factory method in an injectable class.
