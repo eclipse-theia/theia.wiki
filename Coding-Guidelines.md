@@ -159,12 +159,6 @@ export interface MyCompositeTreeNode extends CompositeTreeNode {
 <a name="di-auxiliary-function-export"></a>
 * [4.3](#di-auxiliary-function-export) Auxiliary functions which are called from the customizable context can be exported in the corresponding namespace.
 
-This exception **should be used with caution**, in cases when an auxilary function:
-- does not have any dependencies from the DI context and not supposed to have in future;
-- is supposed to be used in the limited scope and there is a clear instantiation point, like a factory method in an injectable class.
-
-In such case putting it in the DI context is overkill.
-
 ```ts
 @injectable()
 export class DirtyDiffModel {
