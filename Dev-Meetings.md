@@ -8,13 +8,14 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda 2018-04-24
- - next Theia release towards end of the month? 
- - css:
-   - hyphen delimited vs camel case names
-   - use css modules to avoid collisions and optimize css for production?
-      - if not: `t-` vs `theia-` top-level class prefixes
- - ...
+# Agenda 2018-05-02
+ - 
+
+# Minutes 2018-04-24
+ - Next Theia release tentatively on April 30th. Will announce ~1 business day before on gitter 
+ - CSS coding guidelines discussion. see https://github.com/theia-ide/theia/issues/1462#issuecomment-383949703
+ - Eclipse Foundation move timeline: we hope this can be completed in May, or at least before EclipseCon France (June)
+
 
 # Minutes 2018-04-17
  - Eclipse Foundation update: The new "Eclipse Theia" [project proposal](https://projects.eclipse.org/proposals/eclipse-theia) is now public and open for comments. It has to stay up for a minimum of two weeks. In the meantime, other activities will start, like IP and trademark checks. See [here](https://www.eclipse.org/projects/handbook/#starting) for more details about the process.
