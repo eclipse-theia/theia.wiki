@@ -1,6 +1,6 @@
 # Purpose
 
-Developers and everyone interested meet **every Tuesday at 2pm UTC**, to discuss anything related to development of Theia. If you want to bring up a specific topic in the next meeting, please add it to the agenda below.
+Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
 
 # Meeting details 
 https://bluejeans.com/242345344
@@ -9,7 +9,11 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda 2018-05-02
- - 
+ - Should we update the year attribute in the copyright headers? Recently a few PRs flipped the year from `2017` to `2018`. Is that correct? Here is the [link](https://www.eclipse.org/projects/handbook/#ip-copyright-headers) to the Eclipse copyright headers. Alternatives:
+   - Do nothing and leave as is.
+   - Update the previous year to the current one; `2017` will become `2018`. Later, `2019`.
+   - Add the new year to have an enumeration; `2017` will become `2017, 2018`. Later, `2017, 2018, 2019`.
+   - Add the new year to have a range; `2017` will become `2017-2018`. Later, `2017-2019`.
 
 # Minutes 2018-04-24
  - Next Theia release tentatively on April 30th. Will announce ~1 business day before on gitter 
