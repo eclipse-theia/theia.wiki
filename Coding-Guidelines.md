@@ -26,7 +26,7 @@ Use 4 spaces per indentation
 * Use JSDoc style comments for `functions`, `interfaces`, `enums`, and `classes`
 
 ## Strings
-* Use "double quotes" for strings shown to the user that need to be externalized (localized)
+* Use "double quotes" for strings shown to the user that needs to be externalized (localized)
 * Use 'single quotes' otherwise 
 * All strings visible to the user need to be externalized
 
@@ -175,3 +175,7 @@ export namespace DirtyDiffModel {
     }
 }
 ```
+
+## CSS
+ - Use the `lower-case-with-dashes` format.
+ - Prefix classes with `theia` when used as global classes.
