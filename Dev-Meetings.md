@@ -9,6 +9,8 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda 2018-05-02
+*(Attention: due to holidays in Europe, this meeting is pushed back to Wednesday, same time)*
+
  - Should we update the year attribute in the copyright headers? Recently a few PRs flipped the year from `2017` to `2018`. Is that correct? Here is the [link](https://www.eclipse.org/projects/handbook/#ip-copyright-headers) to the Eclipse copyright headers. Alternatives:
    - Do nothing and leave as is.
    - Update the previous year to the current one; `2017` will become `2018`. Later, `2019`.
