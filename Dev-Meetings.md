@@ -16,8 +16,10 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - Update the previous year to the current one; `2017` will become `2018`. Later, `2019`.
    - Add the new year to have an enumeration; `2017` will become `2017, 2018`. Later, `2017, 2018, 2019`.
    - Add the new year to have a range; `2017` will become `2017-2018`. Later, `2017-2019`.
-
  - Summary of the syntax highlighting situation, decide what to do next.
+ - Discuss Electron's connection to remote:
+   - Should we version the JSON-RPC protocol in case electron.version != remoteBackend.version ?
+   - What are the best options ?
 # Minutes 2018-04-24
  - Next Theia release tentatively on April 30th. Will announce ~1 business day before on gitter 
  - CSS coding guidelines discussion. see https://github.com/theia-ide/theia/issues/1462#issuecomment-383949703
