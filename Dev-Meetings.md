@@ -20,6 +20,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - Discuss Electron's connection to remote:
    - Should we version the JSON-RPC protocol in case electron.version != remoteBackend.version ?
    - What are the best options ?
+ - Moving extensions to separate repos
 # Minutes 2018-04-24
  - Next Theia release tentatively on April 30th. Will announce ~1 business day before on gitter 
  - CSS coding guidelines discussion. see https://github.com/theia-ide/theia/issues/1462#issuecomment-383949703
