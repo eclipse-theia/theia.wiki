@@ -8,19 +8,16 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda 2018-05-02
-*(Attention: due to holidays in Europe, this meeting is pushed back to Wednesday, same time)*
+# Agenda, 2018-05-08
+ - Eclipse Foundation update
 
- - Should we update the year attribute in the copyright headers? Recently a few PRs flipped the year from `2017` to `2018`. Is that correct? Here is the [link](https://www.eclipse.org/projects/handbook/#ip-copyright-headers) to the Eclipse copyright headers. Alternatives:
-   - Do nothing and leave as is.
-   - Update the previous year to the current one; `2017` will become `2018`. Later, `2019`.
-   - Add the new year to have an enumeration; `2017` will become `2017, 2018`. Later, `2017, 2018, 2019`.
-   - Add the new year to have a range; `2017` will become `2017-2018`. Later, `2017-2019`.
- - Summary of the syntax highlighting situation, decide what to do next.
- - Discuss Electron's connection to remote:
-   - Should we version the JSON-RPC protocol in case electron.version != remoteBackend.version ?
-   - What are the best options ?
- - Timeout issues when publishing `@theia/java`; when to download/unpack the `jdt.ls` archive?
+# minutes 2018-05-02
+*(Attention: due to holidays in Europe, this meeting is pushed back to Wednesday, same time)*
+ - How should we update the year attribute in the copyright headers? Recently a few PRs flipped the year from `2017` to `2018`. Answer: Our linter rules already support the following way: Add the new year to have a range; `2017` will become `2017-2018`. Later, `2017-2019`.
+ - Syntax highlighting: try to make vscode-textmate work in F-E, using OnigurumaASM. 
+ - Discuss Electron's connection to remote B-E: Ideally we should try to use the F-E application that is served from the remote server (the same one that would be served when connecting to that B-E using a browser), instead of the local one. That avoids issues of version mismatch between the two. If we can't get that to work, then versioning the protocol might be a fallback option.
+ - Timeout issues when publishing `@theia/java`: to avoid timeout, we should try to do download jdt in npm module post-installation, instead of bundling it.
+
 # Minutes 2018-04-24
  - Next Theia release tentatively on April 30th. Will announce ~1 business day before on gitter 
  - CSS coding guidelines discussion. see https://github.com/theia-ide/theia/issues/1462#issuecomment-383949703
