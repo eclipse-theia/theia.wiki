@@ -8,8 +8,12 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-05-08
- - Eclipse Foundation update
+# Agenda, 2018-05-15
+ - 
+
+# Minutes, 2018-05-08
+ - Eclipse Foundation update: The project provisioning process is complete. See [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=533589#c4) for details
+ - next step: squash and move our theia-ide/theia repo to the Eclipse foundation organization. Will need to plan this to minimize impacts. 
 
 # minutes 2018-05-02
 *(Attention: due to holidays in Europe, this meeting is pushed back to Wednesday, same time)*
