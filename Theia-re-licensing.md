@@ -1,3 +1,5 @@
+# draft - needs review
+
 # Theia re-licensing
 
 ## Motivation
@@ -120,7 +122,7 @@ As of 2018-05-14, we obtain the following:
      1	Zate <zate75@gmail.com>
 ```
 
-Info we have about those contributors: Name, email used to contribute, GH profile, employment status
+Information about those contributors: Name, email used to contribute, GH profile, employment status currently reflected on GH
 - Pierre GOUTAGNY <pierregoutagny@gmail.com>, https://github.com/pierregoutagny, no employer listed ("Student and amateur developper")
 - Tatsuyuki Ishi <ishitatsuyuki@gmail.com>, https://github.com/ishitatsuyuki, no employer listed
 - Lucas Sindra <lucassindra01@hotmail.com>, https://github.com/lSindra, SAP
@@ -130,13 +132,13 @@ Info we have about those contributors: Name, email used to contribute, GH profil
 - David Cummings <david.a.cummings@gmail.com>, https://github.com/daveyc123, employer not listed
 - Philippe Proulx <eeppeliteloop@gmail.com>, https://github.com/eepp, Efficios
 - Stepan Samko <step.samko@gmail.com>, https://github.com/moondef, employer not listed
-- WKnight02 <wknight02@gmail.com>, personal email for Paul Marechal. This contribution was done before he was hired by Ericsson.
+- WKnight02 <wknight02@gmail.com>, personal email for Paul Marechal. This contribution was done before he started working for Ericsson.
 - Zate <zate75@gmail.com>, https://github.com/Zate, employer not listed
 
 ## Obtaining permission to re-license contributions
-We plan use email to reach-out, to those individual contributors, we need permission-from, that are not associated to TypeFox, Ericsson or Red Hat. They can then accept or decline the re-licensing of their contribution(s), by directly replying to those emails. 
+For contributions in the name of Ericsson, TypeFox and Red Hat, we will try to get blanket approval from the proper authorities within these companies.
 
-For contributions associated to TypeFox, Ericsson or Red Hat, the method is TBD, but we hope it can be a blanket permission, given by someone with the proper authority, from each company. 
+For others, We plan use email to reach-out to individual contributors, to ask for permission to re-license their work. They can then accept or decline by replying to the email. 
 
 ### emails sent:
  - none yet
