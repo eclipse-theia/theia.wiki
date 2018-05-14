@@ -1,0 +1,168 @@
+# Theia re-licensing
+
+## Motivation
+
+Theia is in the process of becoming an Eclipse Foundation project, and will then be known as [*Eclipse Theia*](https://projects.eclipse.org/projects/ecd.theia). 
+
+We will be squashing the history of the main Theia repository, [*theia-ide/theia*](https://github.com/theia-ide/theia), and moving the resulting repo under the [Eclipse GH Organization](https://github.com/eclipse). 
+
+One important preliminary step is that the code first needs to be re-licensed, from the current [Apache 2](https://www.apache.org/licenses/LICENSE-2.0), to [EPL v2](https://projects.eclipse.org/license/epl-2.0) + [GPL v2 secondary license](https://projects.eclipse.org/license/secondary-gpl-2.0-cp). 
+
+Following advice from the Eclipse Foundation, we understand that we need to gather permission from all current copyright holders, each for their respective contributions, in order to be legally allowed to keep those contributions, under the new license. 
+
+This page exists to explain and track this re-licensing process.
+
+## contributors
+A raw list of all contributors to Theia can be obtained, running the following command on the latest master branch of [*theia-ide/theia*](https://github.com/theia-ide/theia) : 
+
+```git shortlog -sne```
+
+As of 2018-05-14, this is what we get:
+```
+   417  Anton Kosiakov <anton.kosyakov@typefox.io>
+   376  Akos Kitta <kittaakos@gmail.com>
+   243  Sven Efftinge <sven.efftinge@typefox.io>
+   135  Antoine Tremblay <antoine.tremblay@ericsson.com>
+    88  akosyakov <anton.kosyakov@typefox.io>
+    77  Jan Bicker <jan.bicker@typefox.io>
+    77  Patrick-Jeffrey Pollo Guilbert <patrick.pollo.guilbert@ericsson.com>
+    63  Simon Marchi <simon.marchi@ericsson.com>
+    60  Alex Tugarev <alex.tugarev@typefox.io>
+    41  Als <alspaladin@gmail.com>
+    33  Miro Spönemann <miro.spoenemann@typefox.io>
+    25  Marc Dumais <marc.dumais@ericsson.com>
+    24  Patrick Guilbert <patrick.pollo.guilbert@ericsson.com>
+    17  Antoine Tremblay <hexa00@gmail.com>
+    17  Jan Koehnlein <jan.koehnlein@typefox.io>
+    14  Artem Zatsarynnyi <azatsary@redhat.com>
+    13  Marc-Andre Laperle <marc-andre.laperle@ericsson.com>
+    12  Patrick-Jeffrey Pollo Guilbert <epatpol@users.noreply.github.com>
+    12  elaihau <liang.huang@ericsson.com>
+    11  Pierre GOUTAGNY <pierregoutagny@gmail.com>
+     9  Jacques Bouthillier <jacques.bouthillier@ericsson.com>
+     9  guy perron <guy.perron@ericsson.com>
+     8  lmcgupe <guy.perron@ericsson.com>
+     7  Paul Maréchal <paul.marechal@ericsson.com>
+     6  Anton Kosyakov <anton.kosyakov@typefox.io>
+     6  Simon Marchi <simon.marchi@polymtl.ca>
+     6  Tatsuyuki Ishi <ishitatsuyuki@gmail.com>
+     6  marcdumais-work <marcdumais-work@users.noreply.github.com>
+     6  svenefftinge <sven.efftinge@typefox.io>
+     5  Florent BENOIT <fbenoit@redhat.com>
+     5  Gero Posmyk-Leinemann <gero.posmyk-leinemann@typefox.io>
+     4  Jacques Bouthillier <Jacques.bouthillier@ericsson.com>
+     4  William Enright <william.enright@polymtl.ca>
+     4  jbicker <jan.bicker@typefox.io>
+     3  Alspaladin <alspaladin@gmail.com>
+     3  Artem Zatsarynnyi <azatsarynnyy@codenvy.com>
+     3  Gorkem Ercan <gorkem.ercan@gmail.com>
+     3  Jan Köhnlein <jan.koehnlein@typefox.io>
+     3  Lucas Sindra <lucassindra01@hotmail.com>
+     3  Marc Khouzam <marc.khouzam@gmail.com>
+     3  Mykola Morhun <mmorhun@redhat.com>
+     2  Guy Perron <guy.perron@ericsson.com>
+     2  Oleksandr Andriienko <oandriie@redhat.com>
+     2  Remy Suen <remy.suen@gmail.com>
+     2  Tim deBoer <tim@tdeboer.ca>
+     1  David Cummings <david.a.cummings@gmail.com>
+     1  Igor Vinokur <ivinokur@redhat.com>
+     1  Marc Khouzam <marc.khouzam@ericsson.com>
+     1  Marc-André Laperle <marc-andre.laperle@ericsson.com>
+     1  Miro Spönemann <miro.spoenemann@typefox.io>
+     1  Oleksii Kurinnyi <okurinny@redhat.com>
+     1  Philippe Proulx <eeppeliteloop@gmail.com>
+     1  Stepan Samko <step.samko@gmail.com>
+     1  Vitaliy Guliy <vguliy@codenvy.com>
+     1  Vitaliy Gulyy <vgulyy@redhat.com>
+     1  WKnight02 <wknight02@gmail.com>
+     1  William Enright <william.enright@ericsson.com>
+     1  Zate <zate75@gmail.com>
+     1  hexa00 <hexa00@gmail.com>
+     1  jdhananjaya <jahnavi.dhananjaya@gmail.com>
+```
+
+## Contributors from TypeFox, Ericsson and Red Hat
+We assume that the copyright of work done by people employed or contracted by the main companies behind Theia (TypeFox, Ericsson and Red Hat), is owned by the respective company, and that blanket permission can and will be obtained, for the re-licensing of those contributions. If that holds true, we will not need to ask permission from the individual contributors, from those companies. So we can remove from the raw list, those commits that have the following emails associated: 
+
+ - all commits done with a TypeFox, Ericsson or Redhat / Codenvy email address
+
+As well as commits from the following addresses: 
+ - alspaladin@gmail.com, [Alspaladin](https://github.com/Alspaladin): listed as a TypeFox employee in GH profile
+ - kittaakos@gmail.com, [kittaakos](https://github.com/kittaakos): Akos Kitta, TypeFox employee
+ - hexa00@gmail.com, hexa00, GH account closed?: Antoine Tremblay, Ericsson employee at time of contributions
+ - epatpol@users.noreply.github.com, [epatpol](https://github.com/epatpol): Patrick-Jeffrey Pollo Guilbert: Ericsson employee at time of contributions
+ - simon.marchi@polymtl.ca, [simark](https://github.com/simark): Simon Marchi, Ericsson employee
+ - marcdumais-work@users.noreply.github.com, [marcdumais-work](https://github.com/marcdumais-work): Marc Dumais, Ericsson employee
+ - william.enright@polymtl.ca, [Nebiroth](https://github.com/Nebiroth): William Enright, Ericsson employee at time of contributions
+ - gorkem.ercan@gmail.com, [gorkem](https://github.com/gorkem): Gorkem Ercan, Red Hat employee
+ - jahnavi.dhananjaya@gmail.com, GH account removed?, Jahnavi Dhananjaya, Ericsson employee at the time of contribution
+
+
+## Individual contributors to seek permission from
+The following command, to run on the root of the main Theia repo, with latest master branch checked-out, filters-out commits emanating from TypeFox, Ericsson and Red Hat, as described in the previous section. We need to get individual permission, from the contributors that are left, after that.
+
+``` bash
+git shortlog -sne | grep -i -v "@typefox.io\|@ericsson.com\|@redhat.com\|@codenvy.com\|alspaladin@gmail.com\|kittaakos@gmail.com\|hexa00@gmail.com\|epatpol@users.noreply.github.com\|simon.marchi@polymtl.ca\|marcdumais-work@users.noreply.github.com\|william.enright@polymtl.ca\|gorkem.ercan@gmail.com\|jahnavi.dhananjaya@gmail.com"
+```
+
+As of 2018-05-14, we obtain the following: 
+```
+    11	Pierre GOUTAGNY <pierregoutagny@gmail.com>
+     6	Tatsuyuki Ishi <ishitatsuyuki@gmail.com>
+     3	Lucas Sindra <lucassindra01@hotmail.com>
+     3	Marc Khouzam <marc.khouzam@gmail.com>
+     2	Remy Suen <remy.suen@gmail.com>
+     2	Tim deBoer <tim@tdeboer.ca>
+     1	David Cummings <david.a.cummings@gmail.com>
+     1	Philippe Proulx <eeppeliteloop@gmail.com>
+     1	Stepan Samko <step.samko@gmail.com>
+     1	WKnight02 <wknight02@gmail.com>
+     1	Zate <zate75@gmail.com>
+```
+
+Info we have about those contributors: Name, email used to contribute, GH profile, employment status
+- Pierre GOUTAGNY <pierregoutagny@gmail.com>, https://github.com/pierregoutagny, no employer listed ("Student and amateur developper")
+- Tatsuyuki Ishi <ishitatsuyuki@gmail.com>, https://github.com/ishitatsuyuki, no employer listed
+- Lucas Sindra <lucassindra01@hotmail.com>, https://github.com/lSindra, SAP
+- Marc Khouzam <marc.khouzam@gmail.com>, https://github.com/marckhouzam, former Ericsson employee, but no longer at Ericsson at the time of those contributions
+- Remy Suen <remy.suen@gmail.com>, https://github.com/rcjsuen, employer not listed
+- Tim deBoer <tim@tdeboer.ca>, https://github.com/deboer-tim, IBM
+- David Cummings <david.a.cummings@gmail.com>, https://github.com/daveyc123, employer not listed
+- Philippe Proulx <eeppeliteloop@gmail.com>, https://github.com/eepp, Efficios
+- Stepan Samko <step.samko@gmail.com>, https://github.com/moondef, employer not listed
+- WKnight02 <wknight02@gmail.com>, personal email for Paul Marechal. This contribution was done before he was hired by Ericsson.
+- Zate <zate75@gmail.com>, https://github.com/Zate, employer not listed
+
+## Obtaining permission to re-license contributions
+We plan use email to reach-out, to those individual contributors, we need permission-from, that are not associated to TypeFox, Ericsson or Red Hat. They can then accept or decline the re-licensing of their contribution(s), by directly replying to those emails. 
+
+For contributions associated to TypeFox, Ericsson or Red Hat, the method is TBD, but we hope it can be a blanket permission, given by someone with the proper authority, from each company. 
+
+### emails sent:
+ - none yet
+
+### permissions obtained status
+
+Permission obtained: 
+ - none yet
+
+Permission pending: 
+- TypeFox
+- Ericsson
+- Red Hat
+- Pierre GOUTAGNY <pierregoutagny@gmail.com>
+- Tatsuyuki Ishi <ishitatsuyuki@gmail.com>
+- Lucas Sindra <lucassindra01@hotmail.com>
+- Marc Khouzam <marc.khouzam@gmail.com>
+- Remy Suen <remy.suen@gmail.com>
+- Tim deBoer <tim@tdeboer.ca>
+- David Cummings <david.a.cummings@gmail.com>
+- Philippe Proulx <eeppeliteloop@gmail.com>
+- Stepan Samko <step.samko@gmail.com>
+- WKnight02 <wknight02@gmail.com>
+- Zate <zate75@gmail.com>
+
+
+
+
+
