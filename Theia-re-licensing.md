@@ -89,15 +89,15 @@ We assume that the copyright of work done by people employed or contracted by th
  - all commits done with a TypeFox, Ericsson or Redhat / Codenvy email address
 
 As well as commits from the following addresses: 
- - alspaladin@gmail.com, [Alspaladin](https://github.com/Alspaladin): works for TypeFox according to GH profile
- - kittaakos@gmail.com, [kittaakos](https://github.com/kittaakos): Akos Kitta, works for TypeFox
- - hexa00@gmail.com, hexa00, GH account closed?: Antoine Tremblay, worked for Ericsson at time of contributions
- - epatpol@users.noreply.github.com, [epatpol](https://github.com/epatpol): Patrick-Jeffrey Pollo Guilbert: worked for Ericsson at time of contributions
- - simon.marchi@polymtl.ca, [simark](https://github.com/simark): Simon Marchi, works for Ericsson
- - marcdumais-work@users.noreply.github.com, [marcdumais-work](https://github.com/marcdumais-work): Marc Dumais, works for Ericsson
- - william.enright@polymtl.ca, [Nebiroth](https://github.com/Nebiroth): William Enright, worked for Ericsson at time of contributions
- - gorkem.ercan@gmail.com, [gorkem](https://github.com/gorkem): Gorkem Ercan, works for Red Hat
- - jahnavi.dhananjaya@gmail.com, GH account removed?, Jahnavi Dhananjaya, worked for Ericsson at the time of contribution
+ - alspaladin@gmail.com, [Alspaladin](https://github.com/Alspaladin): employed by TypeFox according to GH profile
+ - kittaakos@gmail.com, [kittaakos](https://github.com/kittaakos): Akos Kitta, employed by TypeFox
+ - hexa00@gmail.com, hexa00, GH account closed?: Antoine Tremblay, employed by Ericsson at time of contributions
+ - epatpol@users.noreply.github.com, [epatpol](https://github.com/epatpol): Patrick-Jeffrey Pollo Guilbert: employed by Ericsson at time of contributions
+ - simon.marchi@polymtl.ca, [simark](https://github.com/simark): Simon Marchi, employed by Ericsson
+ - marcdumais-work@users.noreply.github.com, [marcdumais-work](https://github.com/marcdumais-work): Marc Dumais, employed by Ericsson
+ - william.enright@polymtl.ca, [Nebiroth](https://github.com/Nebiroth): William Enright, employed by Ericsson at time of contributions
+ - gorkem.ercan@gmail.com, [gorkem](https://github.com/gorkem): Gorkem Ercan, employed by Red Hat
+ - jahnavi.dhananjaya@gmail.com, GH account removed?, Jahnavi Dhananjaya, employed by Ericsson at the time of contribution
 
 
 ## Individual contributors to seek permission from
@@ -123,17 +123,17 @@ As of 2018-05-14, we obtain the following:
 ```
 
 Information about those contributors: Name, email used to contribute, GH profile, employment status currently reflected on GH
-- Pierre GOUTAGNY <pierregoutagny@gmail.com>, https://github.com/pierregoutagny, no employer listed ("Student and amateur developper")
-- Tatsuyuki Ishi <ishitatsuyuki@gmail.com>, https://github.com/ishitatsuyuki, no employer listed
-- Lucas Sindra <lucassindra01@hotmail.com>, https://github.com/lSindra, SAP
-- Marc Khouzam <marc.khouzam@gmail.com>, https://github.com/marckhouzam, former Ericsson employee, but no longer at Ericsson at the time of those contributions
-- Remy Suen <remy.suen@gmail.com>, https://github.com/rcjsuen, employer not listed
-- Tim deBoer <tim@tdeboer.ca>, https://github.com/deboer-tim, IBM
-- David Cummings <david.a.cummings@gmail.com>, https://github.com/daveyc123, employer not listed
-- Philippe Proulx <eeppeliteloop@gmail.com>, https://github.com/eepp, Efficios
-- Stepan Samko <step.samko@gmail.com>, https://github.com/moondef, employer not listed
-- WKnight02 <wknight02@gmail.com>, personal email for Paul Marechal. This contribution was done before he started working for Ericsson.
-- Zate <zate75@gmail.com>, https://github.com/Zate, employer not listed
+- Pierre GOUTAGNY \<pierregoutagny@gmail.com\>, https://github.com/pierregoutagny, Student and amateur developper
+- Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>, https://github.com/ishitatsuyuki, employer not listed
+- Lucas Sindra \<lucassindra01@hotmail.com\>, https://github.com/lSindra, SAP
+- Marc Khouzam \<marc.khouzam@gmail.com\>, https://github.com/marckhouzam, formerly employed by Ericsson, but no longer at the time of those contributions
+- Remy Suen \<remy.suen@gmail.com\>, https://github.com/rcjsuen, employer not listed
+- Tim deBoer \<tim@tdeboer.ca\>, https://github.com/deboer-tim, IBM
+- David Cummings \<david.a.cummings@gmail.com\>, https://github.com/daveyc123, employer not listed
+- Philippe Proulx \<eeppeliteloop@gmail.com\>, https://github.com/eepp, Efficios
+- Stepan Samko \<step.samko@gmail.com\>, https://github.com/moondef, employer not listed
+- WKnight02 \<wknight02@gmail.com\>, personal email for Paul Marechal. This contribution was done before he started working for Ericsson.
+- Zate \<zate75@gmail.com\>, https://github.com/Zate, employer not listed
 
 ## Obtaining permission to re-license contributions
 For contributions in the name of Ericsson, TypeFox and Red Hat, we will try to get blanket approval from the proper authorities within these companies.
