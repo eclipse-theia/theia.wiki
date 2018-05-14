@@ -84,7 +84,7 @@ As of 2018-05-14, this is what we get:
 ```
 
 ## Contributors from TypeFox, Ericsson and Red Hat
-We assume that the copyright of work done by people employed by the main companies behind Theia, TypeFox, Ericsson and Red Hat, is owned by the respective company, and that blanket permission can be obtained, for the re-licensing of those contributions. If that holds true, we will not need to ask permission from the individual contributors, from those companies. So we can remove from the raw list, those commits that have the following emails associated: 
+We assume that the copyright of work done by people employed by the main companies behind Theia: TypeFox, Ericsson and Red Hat, is owned by the respective company. Also that blanket permission can be obtained, for the re-licensing of those contributions, from each. If that holds true, we will not need to ask permission from the individual contributors, from those companies. So we can remove from the raw list, those commits that have the following emails associated: 
 
  - all commits done with a TypeFox, Ericsson or Redhat / Codenvy email address
 
