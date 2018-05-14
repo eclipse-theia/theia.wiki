@@ -143,7 +143,7 @@ For others, We plan use email to reach-out to individual contributors, to ask fo
 ### emails sent:
  - none yet
 
-### permissions obtained status
+### permissions status
 
 Permission obtained: 
  - none yet
