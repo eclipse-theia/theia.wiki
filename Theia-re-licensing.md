@@ -89,15 +89,15 @@ We assume that the copyright of work done by people employed or contracted by th
  - all commits done with a TypeFox, Ericsson or Redhat / Codenvy email address
 
 As well as commits from the following addresses: 
- - alspaladin@gmail.com, [Alspaladin](https://github.com/Alspaladin): listed as a TypeFox employee in GH profile
- - kittaakos@gmail.com, [kittaakos](https://github.com/kittaakos): Akos Kitta, TypeFox employee
- - hexa00@gmail.com, hexa00, GH account closed?: Antoine Tremblay, Ericsson employee at time of contributions
- - epatpol@users.noreply.github.com, [epatpol](https://github.com/epatpol): Patrick-Jeffrey Pollo Guilbert: Ericsson employee at time of contributions
- - simon.marchi@polymtl.ca, [simark](https://github.com/simark): Simon Marchi, Ericsson employee
- - marcdumais-work@users.noreply.github.com, [marcdumais-work](https://github.com/marcdumais-work): Marc Dumais, Ericsson employee
- - william.enright@polymtl.ca, [Nebiroth](https://github.com/Nebiroth): William Enright, Ericsson employee at time of contributions
- - gorkem.ercan@gmail.com, [gorkem](https://github.com/gorkem): Gorkem Ercan, Red Hat employee
- - jahnavi.dhananjaya@gmail.com, GH account removed?, Jahnavi Dhananjaya, Ericsson employee at the time of contribution
+ - alspaladin@gmail.com, [Alspaladin](https://github.com/Alspaladin): works for TypeFox according to GH profile
+ - kittaakos@gmail.com, [kittaakos](https://github.com/kittaakos): Akos Kitta, works for TypeFox
+ - hexa00@gmail.com, hexa00, GH account closed?: Antoine Tremblay, worked for Ericsson at time of contributions
+ - epatpol@users.noreply.github.com, [epatpol](https://github.com/epatpol): Patrick-Jeffrey Pollo Guilbert: worked for Ericsson at time of contributions
+ - simon.marchi@polymtl.ca, [simark](https://github.com/simark): Simon Marchi, works for Ericsson
+ - marcdumais-work@users.noreply.github.com, [marcdumais-work](https://github.com/marcdumais-work): Marc Dumais, works for Ericsson
+ - william.enright@polymtl.ca, [Nebiroth](https://github.com/Nebiroth): William Enright, worked for Ericsson at time of contributions
+ - gorkem.ercan@gmail.com, [gorkem](https://github.com/gorkem): Gorkem Ercan, works for Red Hat
+ - jahnavi.dhananjaya@gmail.com, GH account removed?, Jahnavi Dhananjaya, worked for Ericsson at the time of contribution
 
 
 ## Individual contributors to seek permission from
