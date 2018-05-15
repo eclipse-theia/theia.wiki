@@ -9,7 +9,8 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-05-15
- - 
+ - Eclipse Foundation update
+ - ...
 
 # Minutes, 2018-05-08
  - Eclipse Foundation update: The project provisioning process is complete. See [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=533589#c4) for details
