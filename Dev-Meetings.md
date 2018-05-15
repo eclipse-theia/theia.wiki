@@ -16,7 +16,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - [Licence change to EPL v2 + GPL v2](https://github.com/theia-ide/theia/wiki/Theia-re-licensing) is required by the Eclipse Foundation
    - Work for the change is being tracked in the [wiki](https://github.com/theia-ide/theia/wiki/Theia-re-licensing)
  - Security advisory for deep npm dependency
-   - NPM modules are sometimes reporting security issues
+   - `npm` can now report security issues related to installed / locked dependencies.
+   - Theia indirectly includes "compromised" packages as dependencies of its own dependencies.
+   - Solution?: Find new versions for our direct dependencies that will also use more up-to-date dependencies that would fix the various security issues.
  - Theia release planning, community roadmap
    - How does the Theia community decide what will happen for the next release, where do we document what happened in the last release, when do releases happen?
    - Sven confirmed that creating release notes and publishing a release schedule makes sense
