@@ -13,8 +13,18 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Minutes, 2018-05-15
  - Eclipse Foundation update
+  - [Licence change to EPL v2 + GPL v2](https://github.com/theia-ide/theia/wiki/Theia-re-licensing) is required by the Eclipse Foundation
+  - Work for the change is being tracked in the wiki
  - Security advisory for deep npm dependency
- - ...
+  - NPM modules are sometimes reporting security issues
+ - Theia release planning, community roadmap
+  - How does the Theia community decide what will happen for the next release, where do we document what happened in the last release, when do releases happen?
+  - Sven confirmed that creating release notes and publishing a release schedule makes sense
+  - The team doesn't do regular sprints, the goal is an always-releasable trunk. Typefox uses nightlies.
+  - Does the team have long-running feature branches for more disruptive changes? Yes - goal is to make changes smaller and merge more regularly, unstable/experimental features can be disabled by default
+  - Marc and his team do tag releases every month in github, and rely on stable releases internally, but they do not do any special stabilisation work
+  - Goal setting: Marc said that there is a known set of high level goals (~1 year) but how we re-prioritise work to get towards the goal is done much more often. Sven said that he has a roughly 1 month long view of what the team will be work on, revised often.
+  - One idea: We could use github projects to schedule and plan releases. Tagging releases once a month sounds like a reasonable goal. We could also use milestones to track what went into a release, and what is planned for the next release.
 
 # Minutes, 2018-05-08
  - Eclipse Foundation update: The project provisioning process is complete. See [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=533589#c4) for details
