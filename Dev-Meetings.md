@@ -14,7 +14,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Minutes, 2018-05-15
  - Eclipse Foundation update
    - [Licence change to EPL v2 + GPL v2](https://github.com/theia-ide/theia/wiki/Theia-re-licensing) is required by the Eclipse Foundation
-   - Work for the change is being tracked in the wiki
+   - Work for the change is being tracked in the [wiki](https://github.com/theia-ide/theia/wiki/Theia-re-licensing)
  - Security advisory for deep npm dependency
    - NPM modules are sometimes reporting security issues
  - Theia release planning, community roadmap
