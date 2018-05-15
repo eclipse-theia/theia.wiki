@@ -8,7 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-05-15
+# Agenda, 2018-05-22
+ - 
+
+# Minutes, 2018-05-15
  - Eclipse Foundation update
  - Security advisory for deep npm dependency
  - ...
