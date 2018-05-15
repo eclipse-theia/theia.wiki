@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-05-15
  - Eclipse Foundation update
+ - Security advisory for deep npm dependency
  - ...
 
 # Minutes, 2018-05-08
