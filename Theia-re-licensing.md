@@ -161,7 +161,6 @@ Permission pending:
 - Lucas Sindra \<lucassindra01@hotmail.com\>
 - Marc Khouzam \<marc.khouzam@gmail.com\>
 - Remy Suen \<remy.suen@gmail.com\>
-- Tim deBoer \<tim@tdeboer.ca\>
 - David Cummings \<david.a.cummings@gmail.com\>
 - Philippe Proulx \<eeppeliteloop@gmail.com\>
 - Stepan Samko \<step.samko@gmail.com\>
@@ -169,6 +168,7 @@ Permission pending:
 
 Permission obtained: 
  - Zate \<zate75@gmail.com\>
+ - Tim deBoer \<tim@tdeboer.ca\>
 
 Permission denied: 
  - none yet
