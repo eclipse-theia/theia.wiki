@@ -141,28 +141,39 @@ For contributions in the name of Ericsson, TypeFox and Red Hat, we will try to g
 For others, We plan use email to reach-out to individual contributors, to ask for permission to re-license their work. They can then accept or decline by replying to the email. 
 
 ### emails sent:
- - none yet
+- Pierre GOUTAGNY \<pierregoutagny@gmail.com\>
+- Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>
+- Lucas Sindra \<lucassindra01@hotmail.com\>
+- Marc Khouzam \<marc.khouzam@gmail.com\>
+- Remy Suen \<remy.suen@gmail.com\>
+- Tim deBoer \<tim@tdeboer.ca\>
+- David Cummings \<david.a.cummings@gmail.com\>
+- Philippe Proulx \<eeppeliteloop@gmail.com\>
+- Stepan Samko \<step.samko@gmail.com\>
+- WKnight02 \<wknight02@gmail.com\>
+- Zate \<zate75@gmail.com\>
 
 ### permissions status
+
+Permission pending: 
+- Pierre GOUTAGNY \<pierregoutagny@gmail.com\>
+- Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>
+- Lucas Sindra \<lucassindra01@hotmail.com\>
+- Marc Khouzam \<marc.khouzam@gmail.com\>
+- Remy Suen \<remy.suen@gmail.com\>
+- Tim deBoer \<tim@tdeboer.ca\>
+- David Cummings \<david.a.cummings@gmail.com\>
+- Philippe Proulx \<eeppeliteloop@gmail.com\>
+- Stepan Samko \<step.samko@gmail.com\>
+- WKnight02 \<wknight02@gmail.com\>
+- Zate \<zate75@gmail.com\>
 
 Permission obtained: 
  - none yet
 
-Permission pending: 
-- TypeFox
-- Ericsson
-- Red Hat
-- Pierre GOUTAGNY <pierregoutagny@gmail.com>
-- Tatsuyuki Ishi <ishitatsuyuki@gmail.com>
-- Lucas Sindra <lucassindra01@hotmail.com>
-- Marc Khouzam <marc.khouzam@gmail.com>
-- Remy Suen <remy.suen@gmail.com>
-- Tim deBoer <tim@tdeboer.ca>
-- David Cummings <david.a.cummings@gmail.com>
-- Philippe Proulx <eeppeliteloop@gmail.com>
-- Stepan Samko <step.samko@gmail.com>
-- WKnight02 <wknight02@gmail.com>
-- Zate <zate75@gmail.com>
+Permission denied: 
+ - none yet
+
 
 
 
