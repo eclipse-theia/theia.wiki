@@ -166,10 +166,9 @@ Permission pending:
 - Philippe Proulx \<eeppeliteloop@gmail.com\>
 - Stepan Samko \<step.samko@gmail.com\>
 - WKnight02 \<wknight02@gmail.com\>
-- Zate \<zate75@gmail.com\>
 
 Permission obtained: 
- - none yet
+ - Zate \<zate75@gmail.com\>
 
 Permission denied: 
  - none yet
