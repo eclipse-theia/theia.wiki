@@ -122,18 +122,18 @@ As of 2018-05-14, we obtain the following:
      1	Zate <zate75@gmail.com>
 ```
 
-Information about those contributors: Name, email used to contribute, GH profile, employment status currently reflected on GH
-- Pierre GOUTAGNY \<pierregoutagny@gmail.com\>, https://github.com/pierregoutagny, Student and amateur developper
-- Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>, https://github.com/ishitatsuyuki, employer not listed
-- Lucas Sindra \<lucassindra01@hotmail.com\>, https://github.com/lSindra, SAP
-- Marc Khouzam \<marc.khouzam@gmail.com\>, https://github.com/marckhouzam, formerly employed by Ericsson, but no longer at the time of those contributions
-- Remy Suen \<remy.suen@gmail.com\>, https://github.com/rcjsuen, employer not listed
-- Tim deBoer \<tim@tdeboer.ca\>, https://github.com/deboer-tim, IBM
-- David Cummings \<david.a.cummings@gmail.com\>, https://github.com/daveyc123, employer not listed
-- Philippe Proulx \<eeppeliteloop@gmail.com\>, https://github.com/eepp, Efficios
-- Stepan Samko \<step.samko@gmail.com\>, https://github.com/moondef, employer not listed
-- WKnight02 \<wknight02@gmail.com\>, personal email for Paul Marechal. This contribution was done before he started working for Ericsson.
-- Zate \<zate75@gmail.com\>, https://github.com/Zate, employer not listed
+Information about those contributors: Name, email used to contribute, GH profile, employment status currently reflected on GH, and list of contributions
+- Pierre GOUTAGNY \<pierregoutagny@gmail.com\>, https://github.com/pierregoutagny, Student and amateur developper, contributions: https://github.com/theia-ide/theia/commits?author=pierregoutagny
+- Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>, https://github.com/ishitatsuyuki, employer not listed, contribution(s): https://github.com/theia-ide/theia/commits?author=ishitatsuyuki
+- Lucas Sindra \<lucassindra01@hotmail.com\>, https://github.com/lSindra, SAP, contribution(s): https://github.com/theia-ide/theia/commits?author=lSindra
+- Marc Khouzam \<marc.khouzam@gmail.com\>, https://github.com/marckhouzam, formerly employed by Ericsson, but no longer at the time of those contributions, contribution(s): https://github.com/theia-ide/theia/commits?author=marckhouzam
+- Remy Suen \<remy.suen@gmail.com\>, https://github.com/rcjsuen, employer not listed, contribution(s): https://github.com/theia-ide/theia/commits?author=rcjsuen
+- Tim deBoer \<tim@tdeboer.ca\>, https://github.com/deboer-tim, IBM, contribution(s): https://github.com/theia-ide/theia/commits?author=deboer-tim
+- David Cummings \<david.a.cummings@gmail.com\>, https://github.com/daveyc123, employer not listed, contribution(s): https://github.com/theia-ide/theia/commits?author=daveyc123
+- Philippe Proulx \<eeppeliteloop@gmail.com\>, https://github.com/eepp, Efficios, contribution(s): https://github.com/theia-ide/theia/commits?author=eepp
+- Stepan Samko \<step.samko@gmail.com\>, https://github.com/moondef, employer not listed, contribution(s): https://github.com/theia-ide/theia/commits?author=moondef
+- WKnight02 \<wknight02@gmail.com\>, personal email for Paul Marechal. This contribution was done before he started working for Ericsson, contribution(s): https://github.com/theia-ide/theia/commit/eb8f3a65cac71d2a37b4d80478af25d0880d00ea
+- Zate \<zate75@gmail.com\>, https://github.com/Zate, employer not listed, contribution(s): https://github.com/theia-ide/theia/commits?author=Zate
 
 ## Obtaining permission to re-license contributions
 For contributions in the name of Ericsson, TypeFox and Red Hat, we will try to get blanket approval from the proper authorities within these companies.
