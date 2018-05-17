@@ -159,7 +159,6 @@ Permission pending:
 - Pierre GOUTAGNY \<pierregoutagny@gmail.com\>
 - Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>
 - Marc Khouzam \<marc.khouzam@gmail.com\>
-- Remy Suen \<remy.suen@gmail.com\>
 - David Cummings \<david.a.cummings@gmail.com\>
 - Philippe Proulx \<eeppeliteloop@gmail.com\>
 - Stepan Samko \<step.samko@gmail.com\>
@@ -169,6 +168,7 @@ Permission obtained:
  - Zate \<zate75@gmail.com\>
  - Tim deBoer \<tim@tdeboer.ca\>
  - Lucas Sindra \<lucassindra01@hotmail.com\>
+ - Remy Suen \<remy.suen@gmail.com\>
 
 Permission denied: 
  - none yet
