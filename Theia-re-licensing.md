@@ -158,7 +158,6 @@ For others, We plan use email to reach-out to individual contributors, to ask fo
 Permission pending: 
 - Pierre GOUTAGNY \<pierregoutagny@gmail.com\>
 - Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>
-- Marc Khouzam \<marc.khouzam@gmail.com\>
 - David Cummings \<david.a.cummings@gmail.com\>
 - Philippe Proulx \<eeppeliteloop@gmail.com\>
 - Stepan Samko \<step.samko@gmail.com\>
@@ -169,6 +168,7 @@ Permission obtained:
  - Tim deBoer \<tim@tdeboer.ca\>
  - Lucas Sindra \<lucassindra01@hotmail.com\>
  - Remy Suen \<remy.suen@gmail.com\>
+ - Marc Khouzam \<marc.khouzam@gmail.com\>
 
 Permission denied: 
  - none yet
