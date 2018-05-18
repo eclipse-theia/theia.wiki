@@ -157,7 +157,6 @@ For others, We plan use email to reach-out to individual contributors, to ask fo
 Permission pending: 
 - Pierre GOUTAGNY \<pierregoutagny@gmail.com\>
 - Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>
-- David Cummings \<david.a.cummings@gmail.com\>
 - Philippe Proulx \<eeppeliteloop@gmail.com\>
 - Stepan Samko \<step.samko@gmail.com\>
 - WKnight02 \<wknight02@gmail.com\>
