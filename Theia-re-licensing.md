@@ -6,11 +6,11 @@
 
 Theia is in the process of becoming an Eclipse Foundation project, and will then be known as [*Eclipse Theia*](https://projects.eclipse.org/projects/ecd.theia). 
 
-We will be squashing the history of the main Theia repository, [*theia-ide/theia*](https://github.com/theia-ide/theia), and moving the resulting repo under the [Eclipse GH Organization](https://github.com/eclipse). From what I understand, we will preserve the current's repo history, in a way to keep it available, but not immediately visible (hidden branch?). 
+We will be squashing the history of the main Theia repository, [*theia-ide/theia*](https://github.com/theia-ide/theia), and moving the resulting repo under the [Eclipse GH Organization](https://github.com/eclipse). From what I understand, we will preserve the current's repo history, in a way to keep it available, but not immediately visible (hidden branch?). Since the GitHub repo will be moved, we will be able to preserve the issues, wiki and such, form the original project. However PRs and Issues that have links to specific commits might be broken, once we squash the history.
 
-One important preliminary step is that the code first needs to be re-licensed, from the current [Apache 2](https://www.apache.org/licenses/LICENSE-2.0), to [EPL v2](https://projects.eclipse.org/license/epl-2.0) + [GPL v2 secondary license](https://projects.eclipse.org/license/secondary-gpl-2.0-cp). 
+As far as we understand, it's not possible to move, to the Eclipse Foundation, code licensed under the [Apache 2](https://www.apache.org/licenses/LICENSE-2.0) license, like Theia currently is. Under Eclipse Cloud Development, two licenses are possible by default: [EPL v1](https://projects.eclipse.org/content/eclipse-public-license-1.0) and [EDL](https://projects.eclipse.org/content/eclipse-distribution-license-1.0-bsd). I do not remember the details (maybe someone else does?), but I know we first considered going with the ```EDL``` license, but then switched our preference to [EPL v2](https://projects.eclipse.org/license/epl-2.0) plus [GPL v2 secondary license](https://projects.eclipse.org/license/secondary-gpl-2.0-cp). See the attachment to this [bugzilla](https://bugs.eclipse.org/bugs/show_bug.cgi?id=533882) for the reasons we preferred this vs ```EPL v1```. 
 
-Following advice from the Eclipse Foundation, we understand that we need to gather permission from all current copyright holders, each for their respective contributions, in order to be legally allowed to keep those contributions, under the new license. 
+All this to say that we have to re-license Theia, before we can move to the Eclipse Foundation. Following the advice from the Eclipse Foundation, we understand that we need to gather permission from all current copyright holders, each for their respective contributions, in order to be legally allowed to keep those contributions, under the new license. 
 
 This page exists to explain and track this re-licensing process.
 
