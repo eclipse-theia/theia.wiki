@@ -147,7 +147,6 @@ For others, We plan use email to reach-out to individual contributors, to ask fo
 - Marc Khouzam \<marc.khouzam@gmail.com\>
 - Remy Suen \<remy.suen@gmail.com\>
 - Tim deBoer \<tim@tdeboer.ca\>
-- David Cummings \<david.a.cummings@gmail.com\>
 - Philippe Proulx \<eeppeliteloop@gmail.com\>
 - Stepan Samko \<step.samko@gmail.com\>
 - WKnight02 \<wknight02@gmail.com\>
@@ -173,6 +172,8 @@ Permission obtained:
 Permission denied: 
  - none yet
 
+Further action needed:
+- David Cummings \<david.a.cummings@gmail.com\> : contribution owned by BlackBerry / QNX
 
 
 
