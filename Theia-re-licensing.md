@@ -155,10 +155,9 @@ For others, We plan use email to reach-out to individual contributors, to ask fo
 ### permissions status
 
 Permission pending: 
-- Pierre GOUTAGNY \<pierregoutagny@gmail.com\>
 - Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>
 - Stepan Samko \<step.samko@gmail.com\>
-- WKnight02 \<wknight02@gmail.com\>
+
 
 Permission obtained: 
  - Zate \<zate75@gmail.com\>
@@ -167,6 +166,8 @@ Permission obtained:
  - Remy Suen \<remy.suen@gmail.com\>
  - Marc Khouzam \<marc.khouzam@gmail.com\>
  - Philippe Proulx \<eeppeliteloop@gmail.com\>
+ - WKnight02 \<wknight02@gmail.com\>
+ - Pierre GOUTAGNY \<pierregoutagny@gmail.com\>
 
 Permission denied: 
  - none yet
