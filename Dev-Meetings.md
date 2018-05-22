@@ -9,7 +9,8 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-05-22
- - 
+ - Eclipse Foundation update
+ - ...
 
 # Minutes, 2018-05-15
  - Eclipse Foundation update
