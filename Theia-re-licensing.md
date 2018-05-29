@@ -100,6 +100,12 @@ As well as commits from the following addresses:
  - jahnavi.dhananjaya@gmail.com, GH account removed?, Jahnavi Dhananjaya, employed by Ericsson at the time of contribution
 
 
+## Individual Red Hat contributors to seek permission from
+After discussions, we concluded that we should seek permission from Red Hat contributors individually, and then do a second pass for those that report that their contribution is owned by their employer, to get that permission. 
+
+...
+
+
 ## Individual contributors to seek permission from
 The following command, to run on the root of the main Theia repo, with latest master branch checked-out, filters-out commits emanating from TypeFox, Ericsson and Red Hat, as described in the previous section. We need to get individual permission, from the contributors that are left, after that.
 
