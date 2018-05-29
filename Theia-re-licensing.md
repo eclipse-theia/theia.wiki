@@ -166,7 +166,6 @@ For others, We plan use email to reach-out to individual contributors, to ask fo
 ### permissions status
 
 Permission pending (reminder sent on 2018-05-29): 
-- Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>
 - Stepan Samko \<step.samko@gmail.com\>
 
 
@@ -179,6 +178,7 @@ Permission obtained:
  - Philippe Proulx \<eeppeliteloop@gmail.com\>
  - WKnight02 \<wknight02@gmail.com\>
  - Pierre GOUTAGNY \<pierregoutagny@gmail.com\>
+ - Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>
 
 Permission denied: 
  - none yet
