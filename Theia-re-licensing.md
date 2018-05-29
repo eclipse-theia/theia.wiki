@@ -83,10 +83,12 @@ As of 2018-05-14, this is what we get:
      1  jdhananjaya <jahnavi.dhananjaya@gmail.com>
 ```
 
-## Contributors from TypeFox, Ericsson and Red Hat
-We assume that the copyright of work done by people employed by the main companies behind Theia: TypeFox, Ericsson and Red Hat, is owned by the respective company. Also that blanket permission can be obtained, for the re-licensing of those contributions, from each. If that holds true, we will not need to ask permission from the individual contributors, from those companies. So we can remove from the raw list, those commits that have the following emails associated: 
+## Contributors from TypeFox, Ericsson
+update: We will seek individual permissions from Red Hat contributors, see section just below.
 
- - all commits done with a TypeFox, Ericsson or Redhat / Codenvy email address
+We assume that the copyright of work done by people employed by the main companies behind Theia: TypeFox, Ericsson, is owned by the respective company. Also that blanket permission can be obtained, for the re-licensing of those contributions, from each. If that holds true, we will not need to ask permission from the individual contributors, from those companies. So we can remove from the raw list, those commits that have the following emails associated: 
+
+ - all commits done with a TypeFox, Ericsson
 
 As well as commits from the following addresses: 
  - alspaladin@gmail.com, [Alspaladin](https://github.com/Alspaladin): employed by TypeFox according to GH profile
@@ -96,12 +98,15 @@ As well as commits from the following addresses:
  - simon.marchi@polymtl.ca, [simark](https://github.com/simark): Simon Marchi, employed by Ericsson
  - marcdumais-work@users.noreply.github.com, [marcdumais-work](https://github.com/marcdumais-work): Marc Dumais, employed by Ericsson
  - william.enright@polymtl.ca, [Nebiroth](https://github.com/Nebiroth): William Enright, employed by Ericsson at time of contributions
- - gorkem.ercan@gmail.com, [gorkem](https://github.com/gorkem): Gorkem Ercan, employed by Red Hat
  - jahnavi.dhananjaya@gmail.com, GH account removed?, Jahnavi Dhananjaya, employed by Ericsson at the time of contribution
 
 
 ## Individual Red Hat contributors to seek permission from
 After discussions, we concluded that we should seek permission from Red Hat contributors individually, and then do a second pass for those that report that their contribution is owned by their employer, to get that permission. 
+
+ - all commits done with a Redhat / Codenvy email address
+ - gorkem.ercan@gmail.com, [gorkem](https://github.com/gorkem): Gorkem Ercan, employed by Red Hat
+
 
 ...
 
