@@ -209,7 +209,7 @@ For others, We plan use email to reach-out to individual contributors, to ask fo
 
 #### permissions status
 
-Permission pending (reminder sent on 2018-05-29): 
+Permission pending: 
 - Stepan Samko \<step.samko@gmail.com\>
 - Artem Zatsarynnyi \<azatsary@redhat.com\>
 - Florent BENOIT \<fbenoit@redhat.com\>
