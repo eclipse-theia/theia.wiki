@@ -92,7 +92,7 @@ We assume that the copyright of work done by people employed by the main compani
 
 As well as commits from the following addresses: 
  - alspaladin@gmail.com, [Alspaladin](https://github.com/Alspaladin): employed by TypeFox according to GH profile
- - kittaakos@gmail.com, [kittaakos](https://github.com/kittaakos): Akos Kitta, employed by TypeFox
+ - kittaakos@gmail.com,1405703+kittaakos@users.noreply.github.com [kittaakos](https://github.com/kittaakos): Akos Kitta, employed by TypeFox
  - hexa00@gmail.com, hexa00, GH account closed?: Antoine Tremblay, employed by Ericsson at time of contributions
  - epatpol@users.noreply.github.com, [epatpol](https://github.com/epatpol): Patrick-Jeffrey Pollo Guilbert: employed by Ericsson at time of contributions
  - simon.marchi@polymtl.ca, [simark](https://github.com/simark): Simon Marchi, employed by Ericsson
@@ -115,7 +115,7 @@ After discussions, we concluded that we should seek permission from Red Hat cont
 The following command, to run on the root of the main Theia repo, with latest master branch checked-out, filters-out commits emanating from TypeFox, Ericsson and Red Hat, as described in the previous section. We need to get individual permission, from the contributors that are left, after that.
 
 ``` bash
-git shortlog -sne | grep -i -v "@typefox.io\|@ericsson.com\|@redhat.com\|@codenvy.com\|alspaladin@gmail.com\|kittaakos@gmail.com\|hexa00@gmail.com\|epatpol@users.noreply.github.com\|simon.marchi@polymtl.ca\|marcdumais-work@users.noreply.github.com\|william.enright@polymtl.ca\|gorkem.ercan@gmail.com\|jahnavi.dhananjaya@gmail.com"
+git shortlog -sne | grep -i -v "@typefox.io\|@ericsson.com\|@redhat.com\|@codenvy.com\|alspaladin@gmail.com\|kittaakos@gmail.com\|hexa00@gmail.com\|epatpol@users.noreply.github.com\|simon.marchi@polymtl.ca\|marcdumais-work@users.noreply.github.com\|william.enright@polymtl.ca\|gorkem.ercan@gmail.com\|jahnavi.dhananjaya@gmail.com\|kittaakos@users.noreply.github.com"
 ```
 
 As of 2018-05-14, we obtain the following: 
