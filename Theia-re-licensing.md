@@ -107,12 +107,44 @@ After discussions, we concluded that we should seek permission from Red Hat cont
  - all commits done with a Redhat / Codenvy email address
  - gorkem.ercan@gmail.com, [gorkem](https://github.com/gorkem): Gorkem Ercan, employed by Red Hat
 
+``` bash
+git shortlog -sne | grep -i "@redhat.com\|@codenvy.com\|gorkem.ercan@gmail.com"
+```
 
-...
+As of 2018-05-14, we obtain the following: 
+```
+    14	Artem Zatsarynnyi \<azatsary@redhat.com\>
+     5	Florent BENOIT \<fbenoit@redhat.com\>
+     3	Artem Zatsarynnyi \<azatsarynnyy@codenvy.com\>
+     3	Gorkem Ercan \<gorkem.ercan@gmail.com\>
+     3	Mykola Morhun \<mmorhun@redhat.com\>
+     2	Oleksandr Andriienko \<oandriie@redhat.com\>
+     1	Igor Vinokur \<ivinokur@redhat.com\>
+     1	Oleksii Kurinnyi \<okurinny@redhat.com\>
+     1	Oleksii Orel \<oorel@redhat.com\>
+     1	Vitaliy Guliy \<vguliy@codenvy.com\>
+     1	Vitaliy Gulyy \<vgulyy@redhat.com\>
+     1	Vladyslav Zhukovskyi \<vzhukovs@redhat.com\>
+     1	Yevhen Vydolob \<yvydolob@redhat.com\>
+```
+
+Information about those Red Hat contributors: Name, email used to contribute, GH profile, employment status currently reflected on GH, and list of contributions
+- Artem Zatsarynnyi \<azatsary@redhat.com\> and \<azatsarynnyy@codenvy.com\>, https://github.com/azatsarynnyy, employed by Red Hat, contributions: https://github.com/theia-ide/theia/commits?author=azatsarynnyy
+- Florent BENOIT \<fbenoit@redhat.com\>, https://github.com/benoitf, employed by Red Hat, contributions: https://github.com/theia-ide/theia/commits?author=benoitf
+- Gorkem Ercan \<gorkem.ercan@gmail.com\>, https://github.com/gorkem, employed by Red Hat, contributions: https://github.com/theia-ide/theia/commits?author=gorkem
+- Mykola Morhun \<mmorhun@redhat.com\>, https://github.com/mmorhun, employed by Red Hat, contributions: https://github.com/theia-ide/theia/commits?author=mmorhun
+- Oleksandr Andriienko \<oandriie@redhat.com\>, https://github.com/AndrienkoAleksandr, employed by Red Hat, contributions: https://github.com/theia-ide/theia/commits?author=AndrienkoAleksandr
+- Igor Vinokur \<ivinokur@redhat.com\>, https://github.com/vinokurig, employed by Red Hat, contributions: https://github.com/theia-ide/theia/commits?author=vinokurig
+- Oleksii Kurinnyi \<okurinny@redhat.com\>, https://github.com/akurinnoy, employed by Red Hat, contributions: https://github.com/theia-ide/theia/commits?author=akurinnoy
+- Oleksii Orel \<oorel@redhat.com\>, https://github.com/olexii4, employed by Red Hat, contributions: https://github.com/theia-ide/theia/commits?author=olexii4
+- Vitaliy Guliy \<vguliy@codenvy.com\> and \<vgulyy@redhat.com\>, https://github.com/vitaliy-guliy, employed by Red Hat, contributions: https://github.com/theia-ide/theia/commits?author=vitaliy-guliy
+- Vladyslav Zhukovskyi \<vzhukovs@redhat.com\>, https://github.com/vzhukovskii, employed by Red Hat, contributions: https://github.com/theia-ide/theia/commits?author=vzhukovskii
+- Yevhen Vydolob \<yvydolob@redhat.com\>, https://github.com/evidolob, employed by Red Hat, contributions: https://github.com/theia-ide/theia/commits?author=evidolob
 
 
-## Individual contributors to seek permission from
-The following command, to run on the root of the main Theia repo, with latest master branch checked-out, filters-out commits emanating from TypeFox, Ericsson and Red Hat, as described in the previous section. We need to get individual permission, from the contributors that are left, after that.
+
+## Other individual contributors to seek permission from
+The following command, to run on the root of the main Theia repo, with latest master branch checked-out, filters-out commits emanating from TypeFox and Ericsson, already covered in the previous sections. We need to get individual permission, from the contributors that are left, after that.
 
 ``` bash
 git shortlog -sne | grep -i -v "@typefox.io\|@ericsson.com\|@redhat.com\|@codenvy.com\|alspaladin@gmail.com\|kittaakos@gmail.com\|hexa00@gmail.com\|epatpol@users.noreply.github.com\|simon.marchi@polymtl.ca\|marcdumais-work@users.noreply.github.com\|william.enright@polymtl.ca\|gorkem.ercan@gmail.com\|jahnavi.dhananjaya@gmail.com\|kittaakos@users.noreply.github.com"
@@ -147,11 +179,11 @@ Information about those contributors: Name, email used to contribute, GH profile
 - Zate \<zate75@gmail.com\>, https://github.com/Zate, employer not listed, contribution(s): https://github.com/theia-ide/theia/commits?author=Zate
 
 ## Obtaining permission to re-license contributions
-For contributions in the name of Ericsson, TypeFox and Red Hat, we will try to get blanket approval from the proper authorities within these companies.
+For contributions in the name of Ericsson and TypeFox, we will try to get blanket approval from the proper authorities within these companies.
 
 For others, We plan use email to reach-out to individual contributors, to ask for permission to re-license their work. They can then accept or decline by replying to the email. 
 
-### emails sent:
+#### emails sent:
 - Pierre GOUTAGNY \<pierregoutagny@gmail.com\>
 - Tatsuyuki Ishi \<ishitatsuyuki@gmail.com\>
 - Lucas Sindra \<lucassindra01@hotmail.com\>
@@ -163,10 +195,35 @@ For others, We plan use email to reach-out to individual contributors, to ask fo
 - WKnight02 \<wknight02@gmail.com\>
 - Zate \<zate75@gmail.com\>
 
-### permissions status
+- Artem Zatsarynnyi \<azatsary@redhat.com\>, \<azatsarynnyy@codenvy.com\>
+- Florent BENOIT \<fbenoit@redhat.com\>
+- Gorkem Ercan \<gorkem.ercan@gmail.com\>
+- Mykola Morhun \<mmorhun@redhat.com\>
+- Oleksandr Andriienko \<oandriie@redhat.com\>
+- Igor Vinokur \<ivinokur@redhat.com\>
+- Oleksii Kurinnyi \<okurinny@redhat.com\>
+- Oleksii Orel \<oorel@redhat.com\>
+- Vitaliy Guliy \<vguliy@codenvy.com\>, \<vgulyy@redhat.com\>
+- Vladyslav Zhukovskyi \<vzhukovs@redhat.com\>
+- Yevhen Vydolob \<yvydolob@redhat.com\>
+
+#### permissions status
 
 Permission pending (reminder sent on 2018-05-29): 
 - Stepan Samko \<step.samko@gmail.com\>
+- Artem Zatsarynnyi \<azatsary@redhat.com\>
+- Florent BENOIT \<fbenoit@redhat.com\>
+- Artem Zatsarynnyi \<azatsarynnyy@codenvy.com\>
+- Gorkem Ercan \<gorkem.ercan@gmail.com\>
+- Mykola Morhun \<mmorhun@redhat.com\>
+- Oleksandr Andriienko \<oandriie@redhat.com\>
+- Igor Vinokur \<ivinokur@redhat.com\>
+- Oleksii Kurinnyi \<okurinny@redhat.com\>
+- Oleksii Orel \<oorel@redhat.com\>
+- Vitaliy Guliy \<vguliy@codenvy.com\>
+- Vitaliy Gulyy \<vgulyy@redhat.com\>
+- Vladyslav Zhukovskyi \<vzhukovs@redhat.com\>
+- Yevhen Vydolob \<yvydolob@redhat.com\>
 
 
 Permission obtained: 
