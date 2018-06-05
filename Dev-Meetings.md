@@ -14,7 +14,18 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Minutes, 2018-06-05
  - Eclipse Foundation update: Red Hat now comfortable to give blanket permission to re-license their contributions
  - Theia release targeted for tomorrow, to give time to create/review release notes. Going forward, contributors would be encourage to add to that file as part of contributing features, so that it's almost ready, by the time we do a release. 
- - Question about using React, beyond using React DOM. e.g. could we use it instead of Phosphor? 
+ - Question about using React, beyond using React DOM. e.g. could we use it instead of Phosphor?
+ - React vs. Phosphor
+   - Q: Once we have switched to React, can we completely get rid of Phosphor?
+   - A: No. We will still use Phosphor for layouting the widgets and React for rendering a concrete widget.
+   
+
+   - Q: As an extension developer, should I use React or Phosphor. I do not want to implement the same thing twice.
+   - A: Use Phosphor for layouting but React for the components.
+
+
+   - Q: Can I use React for my widgets right now?
+   - A: Once the [[Statusbar] React migration](https://github.com/theia-ide/theia/pull/1914) PR is merged, you can use React for your components.
 
 # Minutes, 2018-05-29
  - Eclipse Foundation update
