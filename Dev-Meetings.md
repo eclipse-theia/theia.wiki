@@ -12,7 +12,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  -
 
 # Minutes, 2018-06-05
- - Eclipse Foundation update: Red Hat now comfortable to give blanket permission to re-license their contributions
+ - Eclipse Foundation update: Red Hat now comfortable to give blanket permission to re-license their contributions. Process ongoing at Ericsson. A single individual contributor has yet to respond to re-licensing request.
  - Theia release targeted for tomorrow, to give time to create/review release notes. Going forward, contributors would be encourage to add to that file as part of contributing features, so that it's almost ready, by the time we do a release. 
  - Question about using React, beyond using React DOM. e.g. could we use it instead of Phosphor?
  - React vs. Phosphor
