@@ -8,11 +8,16 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-05-29
+# Agenda, 2018-06-04
+ - Eclipse Foundation update
+ - Theia release later today
+
+# Minutes, 2018-05-29
  - Eclipse Foundation update
     - Red Hat contributors to go through same process as individual contributors, for re-licensing purposes
-    - shall we take into account branches where sizable work is ongoing? e.g. new plugin system, debug protocol. Or will that be handled with a CQ after the move to the EF? So far only master branch was considered. 
-
+    - no need to take side-branches into account, for the re-licensing. When they are ready to be merged, post-move to Eclipse Foundation, they can use the normal Eclipse process (CQ, ...)
+ - the want/need for a common way of planning/scheduling what we each work-on, was mentioned again. e.g. GitHub Projects
+ 
 
 # Minutes, 2018-05-22
  - Eclipse Foundation update: Gathering of consent for re-licensing contributions, from individual Theia contributors, is progressing well: only two out of eleven have not responded yet. In one case, for a minor documentation update, the contribution is owned by a previous employer. All others that have responded have given consent. In parallel, we are looking into getting permission for TypeFox, Ericsson and Red Hat contributions. 
