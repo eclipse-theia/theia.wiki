@@ -175,7 +175,7 @@ Permission obtained:
 Permission denied: 
  - none yet
 
-Further action needed:
+Further action potentially needed:
 - David Cummings \<david.a.cummings@gmail.com\> : contribution owned by BlackBerry / QNX
 
 
