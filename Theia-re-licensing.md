@@ -137,9 +137,9 @@ Information about those contributors: Name, email used to contribute, GH profile
 - Zate \<zate75@gmail.com\>, https://github.com/Zate, employer not listed, contribution(s): https://github.com/theia-ide/theia/commits?author=Zate
 
 ## Obtaining permission to re-license contributions
-For contributions in the name of Ericsson and TypeFox, we will try to get blanket approval from the proper authorities within these companies.
+For contributions in the name of Ericsson, TypeFox and Red Hat, we will try to get blanket approval from the proper authorities within these companies.
 
-For others, We plan use email to reach-out to individual contributors, to ask for permission to re-license their work. They can then accept or decline by replying to the email. 
+For others, we plan use email to reach-out to individual contributors, to ask for permission to re-license their work. They can then accept or decline by replying to the email. 
 
 #### emails sent:
 - Pierre GOUTAGNY \<pierregoutagny@gmail.com\>
@@ -156,9 +156,12 @@ For others, We plan use email to reach-out to individual contributors, to ask fo
 #### permissions status
 
 Permission pending: 
+- **Ericsson**: blanket permission, for all contribution made in its name
 - Stepan Samko \<step.samko@gmail.com\>
 
 Permission obtained: 
+ - **TypeFox**: blanket permission, for all contribution made in its name
+ - **Red Hat**: blanket permission, for all contribution made in its name
  - Zate \<zate75@gmail.com\>
  - Tim deBoer \<tim@tdeboer.ca\>
  - Lucas Sindra \<lucassindra01@hotmail.com\>
