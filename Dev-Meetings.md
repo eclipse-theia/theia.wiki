@@ -14,8 +14,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Minutes, 2018-06-19 
  - Eclipse Foundation update: Ericsson re-licensing permission still pending. Investigating what's the status
  - more transparent Theia planning: As a first step, we agreed to create and use GitHub milestones, on a monthly basis. Then each team would assign issues they think they can deliver, to the appropriate milestone. If an item slips, it can be pushed back to a later milestone. When we release, the list of issues associated to the milestone would be the content of the release.
- - Monthly Theia release on the last Thursday of the month. This month it will be on June 28th.
- - Theia dev discussion... 
+ - Regular Theia release on the last Thursday of each month. This month it will be on June 28th.
+ - Discussion about the "best" way developing against Theia. An issue will be open to discuss this further.
 
 # Minutes, 2018-06-12 
 note: EclipseCon France is ongoing, so many contributors might be busy. Unless someone adds an item to the agenda, we can skip?
