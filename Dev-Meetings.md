@@ -8,9 +8,14 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-06-19 
- - Eclipse Foundation update
- - Paul made an example board using GitHub Projects: https://github.com/theia-ide/theia/projects/1 - comments?
+# Agenda, 2018-06-26 
+ - 
+
+# Minutes, 2018-06-19 
+ - Eclipse Foundation update: Ericsson re-licensing permission still pending. Investigating what's the status
+ - more transparent Theia planning: As a first step, we agreed to create and use GitHub milestones, on a monthly basis. Then each team would assign issues they think they can deliver, to the appropriate milestone. If an item slips, it can be pushed back to a later milestone. When we release, the list of issues associated to the milestone would be the content of the release.
+ - Monthly Theia release on the last Thursday of the month. This month it will be on June 28th.
+ - Theia dev discussion... 
 
 # Minutes, 2018-06-12 
 note: EclipseCon France is ongoing, so many contributors might be busy. Unless someone adds an item to the agenda, we can skip?
