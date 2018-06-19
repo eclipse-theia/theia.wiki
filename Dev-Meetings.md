@@ -9,7 +9,8 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-06-19 
- - 
+ - Eclipse Foundation update
+ - Paul made an example board using GitHub Projects: https://github.com/theia-ide/theia/projects/1 - comments?
 
 # Minutes, 2018-06-12 
 note: EclipseCon France is ongoing, so many contributors might be busy. Unless someone adds an item to the agenda, we can skip?
