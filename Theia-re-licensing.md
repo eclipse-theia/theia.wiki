@@ -156,12 +156,12 @@ For others, we plan use email to reach-out to individual contributors, to ask fo
 #### permissions status
 
 Permission pending: 
-- **Ericsson**: blanket permission, for all contribution made in its name
 - Stepan Samko \<step.samko@gmail.com\>
 
 Permission obtained: 
  - **TypeFox**: blanket permission, for all contribution made in its name
  - **Red Hat**: blanket permission, for all contribution made in its name
+ - **Ericsson**: blanket permission, for all contribution made in its name
  - Zate \<zate75@gmail.com\>
  - Tim deBoer \<tim@tdeboer.ca\>
  - Lucas Sindra \<lucassindra01@hotmail.com\>
