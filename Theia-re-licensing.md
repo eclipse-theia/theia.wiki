@@ -19,63 +19,70 @@ A raw list of all contributors to Theia can be obtained, running the following c
 
 ```git shortlog -sne```
 
-As of 2018-05-14, this is what we get:
+As of 2018-06-20, this is what we get:
 ```
-   417  Anton Kosiakov <anton.kosyakov@typefox.io>
-   376  Akos Kitta <kittaakos@gmail.com>
+   434  Anton Kosiakov <anton.kosyakov@typefox.io>
+   396  Akos Kitta <kittaakos@gmail.com>
    243  Sven Efftinge <sven.efftinge@typefox.io>
    135  Antoine Tremblay <antoine.tremblay@ericsson.com>
-    88  akosyakov <anton.kosyakov@typefox.io>
-    77  Jan Bicker <jan.bicker@typefox.io>
-    77  Patrick-Jeffrey Pollo Guilbert <patrick.pollo.guilbert@ericsson.com>
-    63  Simon Marchi <simon.marchi@ericsson.com>
-    60  Alex Tugarev <alex.tugarev@typefox.io>
+    92  akosyakov <anton.kosyakov@typefox.io>
+    83  Jan Bicker <jan.bicker@typefox.io>
+    83  Simon Marchi <simon.marchi@ericsson.com>
+    78  Patrick-Jeffrey Pollo Guilbert <patrick.pollo.guilbert@ericsson.com>
+    63  Alex Tugarev <alex.tugarev@typefox.io>
     41  Als <alspaladin@gmail.com>
-    33  Miro Spönemann <miro.spoenemann@typefox.io>
-    25  Marc Dumais <marc.dumais@ericsson.com>
+    36  Miro Spönemann <miro.spoenemann@typefox.io>
+    26  Marc Dumais <marc.dumais@ericsson.com>
     24  Patrick Guilbert <patrick.pollo.guilbert@ericsson.com>
+    21  Florent BENOIT <fbenoit@redhat.com>
     17  Antoine Tremblay <hexa00@gmail.com>
     17  Jan Koehnlein <jan.koehnlein@typefox.io>
+    15  Paul Maréchal <paul.marechal@ericsson.com>
     14  Artem Zatsarynnyi <azatsary@redhat.com>
+    14  elaihau <liang.huang@ericsson.com>
     13  Marc-Andre Laperle <marc-andre.laperle@ericsson.com>
+    13  Mykola Morhun <mmorhun@redhat.com>
     12  Patrick-Jeffrey Pollo Guilbert <epatpol@users.noreply.github.com>
-    12  elaihau <liang.huang@ericsson.com>
     11  Pierre GOUTAGNY <pierregoutagny@gmail.com>
-     9  Jacques Bouthillier <jacques.bouthillier@ericsson.com>
+    11  jbicker <jan.bicker@typefox.io>
+    10  Jacques Bouthillier <jacques.bouthillier@ericsson.com>
+    10  svenefftinge <sven.efftinge@typefox.io>
      9  guy perron <guy.perron@ericsson.com>
      8  lmcgupe <guy.perron@ericsson.com>
-     7  Paul Maréchal <paul.marechal@ericsson.com>
+     7  Oleksii Orel <oorel@redhat.com>
      6  Anton Kosyakov <anton.kosyakov@typefox.io>
      6  Simon Marchi <simon.marchi@polymtl.ca>
      6  Tatsuyuki Ishi <ishitatsuyuki@gmail.com>
+     6  Yevhen Vydolob <yvydolob@redhat.com>
      6  marcdumais-work <marcdumais-work@users.noreply.github.com>
-     6  svenefftinge <sven.efftinge@typefox.io>
-     5  Florent BENOIT <fbenoit@redhat.com>
      5  Gero Posmyk-Leinemann <gero.posmyk-leinemann@typefox.io>
      4  Jacques Bouthillier <Jacques.bouthillier@ericsson.com>
+     4  Oleksii Kurinnyi <okurinny@redhat.com>
      4  William Enright <william.enright@polymtl.ca>
-     4  jbicker <jan.bicker@typefox.io>
      3  Alspaladin <alspaladin@gmail.com>
      3  Artem Zatsarynnyi <azatsarynnyy@codenvy.com>
      3  Gorkem Ercan <gorkem.ercan@gmail.com>
      3  Jan Köhnlein <jan.koehnlein@typefox.io>
      3  Lucas Sindra <lucassindra01@hotmail.com>
      3  Marc Khouzam <marc.khouzam@gmail.com>
-     3  Mykola Morhun <mmorhun@redhat.com>
      2  Guy Perron <guy.perron@ericsson.com>
      2  Oleksandr Andriienko <oandriie@redhat.com>
      2  Remy Suen <remy.suen@gmail.com>
      2  Tim deBoer <tim@tdeboer.ca>
+     2  Vitaliy Gulyy <vguliy@codenvy.com>
+     2  Vitaliy Gulyy <vgulyy@redhat.com>
+     1  Akos Kitta <1405703+kittaakos@users.noreply.github.com>
+     1  AlexTugarev <alex.tugarev@typefox.io>
      1  David Cummings <david.a.cummings@gmail.com>
      1  Igor Vinokur <ivinokur@redhat.com>
      1  Marc Khouzam <marc.khouzam@ericsson.com>
      1  Marc-André Laperle <marc-andre.laperle@ericsson.com>
      1  Miro Spönemann <miro.spoenemann@typefox.io>
-     1  Oleksii Kurinnyi <okurinny@redhat.com>
      1  Philippe Proulx <eeppeliteloop@gmail.com>
      1  Stepan Samko <step.samko@gmail.com>
+     1  Vincent Fugnitto <vincent.fugnitto@ericsson.com>
      1  Vitaliy Guliy <vguliy@codenvy.com>
-     1  Vitaliy Gulyy <vgulyy@redhat.com>
+     1  Vladyslav Zhukovskyi <vzhukovs@redhat.com>
      1  WKnight02 <wknight02@gmail.com>
      1  William Enright <william.enright@ericsson.com>
      1  Zate <zate75@gmail.com>
@@ -108,7 +115,7 @@ The following command, to run on the root of the main Theia repo, with latest ma
 git shortlog -sne | grep -i -v "@typefox.io\|@ericsson.com\|@redhat.com\|@codenvy.com\|alspaladin@gmail.com\|kittaakos@gmail.com\|hexa00@gmail.com\|epatpol@users.noreply.github.com\|simon.marchi@polymtl.ca\|marcdumais-work@users.noreply.github.com\|william.enright@polymtl.ca\|gorkem.ercan@gmail.com\|jahnavi.dhananjaya@gmail.com\|kittaakos@users.noreply.github.com"
 ```
 
-As of 2018-05-14, we obtain the following: 
+As of 2018-06-20, we obtain the following: 
 ```
     11	Pierre GOUTAGNY <pierregoutagny@gmail.com>
      6	Tatsuyuki Ishi <ishitatsuyuki@gmail.com>
