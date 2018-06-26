@@ -13,10 +13,13 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Minutes, 2018-06-26 
  - Eclipse Foundation update: Ericsson gave permission to re-license its contributions. Anton has made the "initial contribution", where the licenses are changed (see tag "eclipse_initial"). This has been submitted to the Eclipse Foundation as a CQ, as per the process. When approved, we can squash the repo into a single commit and move it under the "Eclipse" GitHub organization. Until then we can only merge contributions from TypeFox, Red Hat and Ericsson.
- - documentation: what we have in the "readme.md' for each extension is not well discoverable, ATM. In many cases it's doc that would be useful to end-users. [to be continued - marc]
+ - documentation: what we have in the "readme.md' file, for each extension, is not easy for an end-user to "discover". It was suggested to find a way to (ideally automatically) those readme files or link to them from the theia-ide.org web site. An alternative suggestion is to add this doc to the repo's wiki. "Jekyll"" and "gitbook" were mentioned as potential solutions.
+- Florent created a new Theia "generator-theia-extension but for plugin" repository. He was wondering if he should add this under the ```theia-ide``` or ```eclipse``` GitHub organization. Either would probably work, but since he's already an Eclipse contributor and the sole author, he can probably save some time by putting it under ```Eclipse``` right away. e.g. ```https://github.com/eclipse/<theia-generator-plugin>```. The documentation could be added here: 'https://github.com/theia-ide/theia-website/blob/master/doc/Authoring_Extensions.md', so it's published on ```theia-ide.org```.
+
  - Florent: Plug-in's
       - repository for generator (like https://github.com/theia-ide/generator-theia-extension but for plugin)
          - on Eclipse side ? `https://github.com/eclipse/<theia-generator-plugin>` ?
+            - -> there were no objection to add this new repo under the "eclipse" GH org. 
      - documentation: like https://github.com/theia-ide/theia-website/blob/master/doc/Authoring_Extensions.md (but Authoring_Plugins.md)
 
 
