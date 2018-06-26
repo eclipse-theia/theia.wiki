@@ -8,8 +8,12 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-06-26 
- - Eclipse Foundation update
+# Agenda, 2018-07-03
+ - 
+
+# Minutes, 2018-06-26 
+ - Eclipse Foundation update: Ericsson gave permission to re-license its contributions. Anton has made the "initial contribution", where the licenses are changed (see tag "eclipse_initial"). This has been submitted to the Eclipse Foundation as a CQ, as per the process. When approved, we can squash the repo into a single commit and move it under the "Eclipse" GitHub organization. Until then we can only merge contributions from TypeFox, Red Hat and Ericsson.
+ - documentation: what we have in the "readme.md' for each extension is not well discoverable, ATM. In many cases it's doc that would be useful to end-users. [to be continued - marc]
  - Florent: Plug-in's
       - repository for generator (like https://github.com/theia-ide/generator-theia-extension but for plugin)
          - on Eclipse side ? `https://github.com/eclipse/<theia-generator-plugin>` ?
