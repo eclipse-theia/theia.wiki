@@ -13,10 +13,6 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
       - repository for generator (like https://github.com/theia-ide/generator-theia-extension but for plugin)
          - on Eclipse side ? https://github.com/eclipse/<theia-generator-plugin> ?
 
-      - documentation
-          : page like https://github.com/theia-ide/theia-website/blob/master/doc/Authoring_Extensions.md ?
-             but for Plug-ins ?     Authoring_Plugins.md ?
- 
 
 # Minutes, 2018-06-19 
  - Eclipse Foundation update: Ericsson re-licensing permission still pending. Investigating what's the status
