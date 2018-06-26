@@ -12,7 +12,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - Eclipse Foundation update
  - Florent: Plug-in's
       - repository for generator (like https://github.com/theia-ide/generator-theia-extension but for plugin)
-         - on Eclipse side ? https://github.com/eclipse/<theia-generator-plugin> ?
+         - on Eclipse side ? `https://github.com/eclipse/<theia-generator-plugin>` ?
      - documentation: like https://github.com/theia-ide/theia-website/blob/master/doc/Authoring_Extensions.md (but Authoring_Plugins.md)
 
 
