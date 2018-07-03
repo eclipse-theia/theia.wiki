@@ -22,6 +22,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - more transparent Theia planning: As a first step, we agreed to create and use GitHub milestones, on a monthly basis. Then each team would assign issues they think they can deliver, to the appropriate milestone. If an item slips, it can be pushed back to a later milestone. When we release, the list of issues associated to the milestone would be the content of the release.
  - Regular Theia release on the last Thursday of each month. This month it will be on June 28th.
  - Discussion about the "best" way developing against Theia. An issue will be open to discuss this further.
+   - Issue now open at https://github.com/theia-ide/theia/issues/2192
 
 # Minutes, 2018-06-12 
 note: EclipseCon France is ongoing, so many contributors might be busy. Unless someone adds an item to the agenda, we can skip?
