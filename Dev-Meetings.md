@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-07-10
  - Eclipse Foundation update
+ - vacations
  - ...
 
 # Minutes, 2018-07-03
