@@ -9,7 +9,8 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-07-10
- - 
+ - Eclipse Foundation update
+ - ...
 
 # Minutes, 2018-07-03
  - Eclipse Foundation update: we were asked to remove external content from the initial submission. It's not clear if, for a [Type A](https://waynebeaton.wordpress.com/2017/01/16/eclipse-infrastructure-support-for-ip-due-due-diligence-type/) project such as Theia, we will need to submit CQs for these. TypeFox will take care of this.
