@@ -9,8 +9,8 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-07-10
- - Eclipse Foundation update
- - vacations
+ - Eclipse Foundation update: Marc will take-over providing a submission where 3rd party dependencies are removed. Will do what's possible this week, continue after 1w vacation.
+ - vacations: Sven and Marc will both be on vacation next week. If there is something needed that requires a project lead approval, please do it this week. e.g. new git repo created under the Eclipse GH org.
  - ...
 
 # Minutes, 2018-07-03
