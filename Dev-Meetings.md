@@ -8,10 +8,13 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-07-10
- - Eclipse Foundation update: Marc will take-over providing a submission where 3rd party dependencies are removed. Will do what's possible this week, continue after 1w vacation.
+# Agenda, 2018-07-17
+ - 
+
+# Minutes, 2018-07-10
+ - Eclipse Foundation update: Marc will take-over providing a submission where 3rd party dependencies are removed. Next step then is requesting permission for each dependency with CQs. Will do what's possible this week, continue after 1w vacation. 
  - vacations: Sven and Marc will both be on vacation next week. If there is something needed that requires a project lead approval, please do it this week. e.g. new git repo created under the Eclipse GH org.
- - ...
+
 
 # Minutes, 2018-07-03
  - Eclipse Foundation update: we were asked to remove external content from the initial submission. It's not clear if, for a [Type A](https://waynebeaton.wordpress.com/2017/01/16/eclipse-infrastructure-support-for-ip-due-due-diligence-type/) project such as Theia, we will need to submit CQs for these. TypeFox will take care of this.
