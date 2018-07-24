@@ -8,8 +8,8 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-07-17
- - 
+# Agenda, 2018-07-24
+ - Eclipse Foundation update
 
 # Minutes, 2018-07-10
  - Eclipse Foundation update: Marc will take-over providing a submission where 3rd party dependencies are removed. Next step then is requesting permission for each dependency with CQs. Will do what's possible this week, continue after 1w vacation. 
