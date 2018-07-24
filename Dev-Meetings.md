@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-07-24
  - Eclipse Foundation update
+ - tslint proposed new rule: Enable trailing-comma  (https://github.com/theia-ide/theia/pull/2407)
 
 # Minutes, 2018-07-10
  - Eclipse Foundation update: Marc will take-over providing a submission where 3rd party dependencies are removed. Next step then is requesting permission for each dependency with CQs. Will do what's possible this week, continue after 1w vacation. 
