@@ -8,7 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-07-24
+# Agenda, 2018-07-31
+ - 
+
+# Minutes, 2018-07-24
  - Eclipse Foundation update: modified (with 3rd party code removed) initial submission was accepted. All removed files with 3rd party content are from 3 upstream projects: vscode, monaco-typescript and webdriverio. Registered a CQ for each. See this branch: https://github.com/theia-ide/theia/commits/eclipse_foundation_submission
  - tslint proposed new rule: Enable trailing-comma  (https://github.com/theia-ide/theia/pull/2407) : no one present seems to have a strong opinion, for or against, this new rule. There are mild advantages and also mild inconvenient to it. 
 
