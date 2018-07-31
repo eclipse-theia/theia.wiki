@@ -9,6 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-07-31
+ - Eclipse Foundation update
  - How to (automatically) validate the ECA for the PRs?
      - (florent: FYI Eclipse setup webhooks ip-validation checks like https://dev.eclipse.org/eclipse-webhook/services/status_details.php?id=5b602ddee1aef)
 
