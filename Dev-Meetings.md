@@ -10,7 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-07-31
  - How to (automatically) validate the ECA for the PRs?
- -
+     - (florent: FYI Eclipse setup webhooks ip-validation checks like https://dev.eclipse.org/eclipse-webhook/services/status_details.php?id=5b602ddee1aef)
 
 # Minutes, 2018-07-24
  - Eclipse Foundation update: modified (with 3rd party code removed) initial submission was accepted. All removed files with 3rd party content are from 3 upstream projects: vscode, monaco-typescript and webdriverio. Registered a CQ for each. See this branch: https://github.com/theia-ide/theia/commits/eclipse_foundation_submission
