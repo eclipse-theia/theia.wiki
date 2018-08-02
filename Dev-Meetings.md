@@ -12,7 +12,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  -
 
 # Minutes, 2018-07-31
- - Eclipse Foundation update: Registered CQs for the Theia files that contain 3rd party content. A first pass has been done with automated tools, which seems to have strange results. We were advised to wait for assistance from the IP team. See this branch for the commits that map to the CQs: https://github.com/theia-ide/theia/commits/eclipse_foundation_submission
+ - Eclipse Foundation update: Registered CQs ([1](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=17011), [2](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=17012) and [3](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=17013)) for the Theia files that contain 3rd party content (1 CQ per upstream project). A first analysis pass has been done with automated tools, which seems to give strange results. We were advised to wait for assistance from the IP team. See this branch for the commits that map to the CQs: https://github.com/theia-ide/theia/commits/eclipse_foundation_submission 
  - How to (automatically) validate the ECA for the PRs? Once we move under the Eclipse GH org, Eclipse will setup webhooks ip-validation checks like https://dev.eclipse.org/eclipse-webhook/services/status_details.php?id=5b602ddee1aef
  - Multi-root workspaces PR: it would be valuable to have vscode compatibility for the workspace description. i.e. be able to load and save in the vscode workspace file format.
 
