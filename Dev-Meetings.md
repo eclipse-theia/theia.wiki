@@ -8,10 +8,13 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-07-31
- - Eclipse Foundation update
- - How to (automatically) validate the ECA for the PRs?
-     - (florent: FYI Eclipse setup webhooks ip-validation checks like https://dev.eclipse.org/eclipse-webhook/services/status_details.php?id=5b602ddee1aef)
+# Agenda, 2018-08-07
+ -
+
+# Minutes, 2018-07-31
+ - Eclipse Foundation update: Registered CQs for the Theia files that contain 3rd party content. A first pass has been done with automated tools, which seems to have strange results. We were advised to wait for assistance from the IP team. See this branch for the commits that map to the CQs: https://github.com/theia-ide/theia/commits/eclipse_foundation_submission
+ - How to (automatically) validate the ECA for the PRs? Once we move under the Eclipse GH org, Eclipse will setup webhooks ip-validation checks like https://dev.eclipse.org/eclipse-webhook/services/status_details.php?id=5b602ddee1aef
+ - Multi-root workspaces PR: it would be valuable to have vscode compatibility for the workspace description. i.e. be able to load and save in the vscode workspace file format.
 
 # Minutes, 2018-07-24
  - Eclipse Foundation update: modified (with 3rd party code removed) initial submission was accepted. All removed files with 3rd party content are from 3 upstream projects: vscode, monaco-typescript and webdriverio. Registered a CQ for each. See this branch: https://github.com/theia-ide/theia/commits/eclipse_foundation_submission
