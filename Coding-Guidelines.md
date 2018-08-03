@@ -26,9 +26,7 @@ Use 4 spaces per indentation
 * Use JSDoc style comments for `functions`, `interfaces`, `enums`, and `classes`
 
 ## Strings
-* Use "double quotes" for strings shown to the user that needs to be externalized (localized)
-* Use 'single quotes' otherwise 
-* All strings visible to the user need to be externalized
+* Use 'single quotes' for all strings which aren't [template literals](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
 
 ## null and undefined
 Use `undefined`, do not use `null`.
