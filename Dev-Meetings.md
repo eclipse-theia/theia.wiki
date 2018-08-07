@@ -8,8 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-08-07
- -
+# Agenda, 2018-08-14
+ - ... add your Agenda points here
+
+# Minutes, 2018-08-07
+ - Nothing to discuss. Meeting was skipped.
 
 # Minutes, 2018-07-31
  - Eclipse Foundation update: Registered CQs ([1](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=17011), [2](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=17012) and [3](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=17013)) for the Theia files that contain 3rd party content (1 CQ per upstream project). A first analysis pass has been done with automated tools, which seems to give strange results. We were advised to wait for assistance from the IP team. See this branch for the commits that map to the CQs: https://github.com/theia-ide/theia/commits/eclipse_foundation_submission 
