@@ -9,7 +9,8 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-08-14
- - ... add your Agenda points here
+ - Get rid of `ts-node`: https://github.com/theia-ide/theia/pull/2563
+ - ...
 
 # Minutes, 2018-08-07
  - Nothing to discuss. Meeting was skipped.
