@@ -12,6 +12,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - Get rid of `ts-node`: https://github.com/theia-ide/theia/pull/2563
  - ...
 
+# Agenda, 2018-08-14
+ - Postponed to next week.
+
 # Minutes, 2018-08-07
  - Nothing to discuss. Meeting was skipped.
 
