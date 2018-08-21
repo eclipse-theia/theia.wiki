@@ -8,9 +8,12 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2018-08-28
+ - <put your topic here>
+
 # Agenda, 2018-08-21
  - Get rid of `ts-node`: https://github.com/theia-ide/theia/pull/2563
- - ...
+ Nobody objected generally, Akos said he would like to be able to easily launch a single test from within VS Code (commented on the PR).
 
 # Agenda, 2018-08-14
  - Postponed to next week.
