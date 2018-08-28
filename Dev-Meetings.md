@@ -9,14 +9,14 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-08-28
- - Do we have a new `latest` release this Thursday (30.08.2018)?
- - <put your topic here>
+ - 0.3.14 release this Thursday (30.08.2018)?
+ - Eclipse Foundation update
 
-# Agenda, 2018-08-21
+# Minutes, 2018-08-21
  - Get rid of `ts-node`: https://github.com/theia-ide/theia/pull/2563
  Nobody objected generally, Akos said he would like to be able to easily launch a single test from within VS Code (commented on the PR).
 
-# Agenda, 2018-08-14
+# Minutes, 2018-08-14
  - Postponed to next week.
 
 # Minutes, 2018-08-07
