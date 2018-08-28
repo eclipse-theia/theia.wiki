@@ -9,6 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-08-28
+ - Do we have a new `latest` release this Thursday (30.08.2018)?
  - <put your topic here>
 
 # Agenda, 2018-08-21
