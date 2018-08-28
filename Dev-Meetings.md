@@ -10,7 +10,12 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-08-28
  - 0.3.14 release this Thursday (30.08.2018)
- - Eclipse Foundation update
+ - Eclipse Foundation update:
+   - 3rd party dependency CQs
+     - vscode: [resolved - license_certified](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=17011)
+     - webdriverio: [resolved - license_certified](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=17012)
+     - monaco-typescript: [resolved - license_certified](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=17013)
+     - (new CQ) npm dependencies: [ongoing](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=17349)
 
 # Minutes, 2018-08-21
  - Get rid of `ts-node`: https://github.com/theia-ide/theia/pull/2563
