@@ -8,7 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-08-28
+# Agenda, 2018-09-04
+ - 
+
+# Minutes, 2018-08-28
  - 0.3.14 release this Thursday (30.08.2018)
  - Eclipse Foundation update:
    - 3rd party dependency CQs
