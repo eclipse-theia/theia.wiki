@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-09-04
- - 
+ - Eclipse Foundation update: npm dependencies [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=17349) still being analysed by the Foundation. We provided a new dependencies zip attachment that excludes ```dev-dependencies```, that we do not distribute. 
 
 # Minutes, 2018-08-28
  - 0.3.14 release this Thursday (30.08.2018)
