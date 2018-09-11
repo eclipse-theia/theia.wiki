@@ -8,7 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-09-11
+# Agenda, 2018-09-18
+ - 
+
+# Minutes, 2018-09-11
+ - no meeting held.
  - Eclipse Foundation update: no news - Eclipse Foundation IP Team resource was OOO last week.
 
 # Minutes, 2018-09-04
