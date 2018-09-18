@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-09-18
- - 
+ - Eclipse Foundation update: CQ #17349 is "License_certified". That was the last registered CQ we have ATM.
 
 # Minutes, 2018-09-11
  - no meeting held.
