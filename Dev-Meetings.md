@@ -9,11 +9,11 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-09-25
-
  - Need for non-UI end-to-end testing (simark), https://github.com/theia-ide/theia/issues/2919
 
 # Minutes, 2018-09-18
- - Eclipse Foundation update: CQ #17349 is "License_certified". That was the last registered CQ we have ATM.
+ - Eclipse Foundation update: CQ #17349 is "License_certified". That was the last registered CQ we have ATM. 
+ - Running Electron version of Theia, connecting to a remote backend [PR](https://github.com/theia-ide/theia/pull/2340): TypeFox tentatively interested in this feature, but may not immediately have the bandwidth to continue the review. 
 
 # Minutes, 2018-09-11
  - no meeting held.
