@@ -8,8 +8,17 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-09-25
+# Minutes, 2018-09-25
  - Need for non-UI end-to-end testing (simark), https://github.com/theia-ide/theia/issues/2919
+Simon is going to try something out. Sven to lookup a framework.
+ - Theia 1.0 Plans
+Rob asked for Theia 1.0 plans. Expected something fro end of October (EclipseCon).
+Probably too soon, but we want to start the process of discussing what a 1.0 release means and how we can get there.
+Rob to create an epic ticket.
+ - Build per commit, rather than per PR (simark)
+Simon wants to use `git bisect` and is afraid that he will run into false-positives if we don't enforce testing against each commit. 
+Sven's concern is longer build times. Rob said most CI tools would cancel running builds on new commits.
+
  - Heads-up: Theia 0.3.15 release scheduled for this Thursday, September 27th, afternoon Canada time.
  - Eclipse Foundation update: (Marc) busy on other things, no significant progress in last week. Next push after this week's release. 
 
