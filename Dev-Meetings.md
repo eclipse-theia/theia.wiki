@@ -8,6 +8,9 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2018-10-02
+ ... put your items here
+
 # Minutes, 2018-09-25
  - Need for non-UI end-to-end testing (simark), https://github.com/theia-ide/theia/issues/2919
 Simon is going to try something out. Sven to lookup a framework.
