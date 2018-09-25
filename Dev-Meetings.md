@@ -10,6 +10,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-09-25
  - Need for non-UI end-to-end testing (simark), https://github.com/theia-ide/theia/issues/2919
+ - Heads-up: Theia 0.3.15 release scheduled for this Thursday, September 27th, afternoon Canada time.
+ - Eclipse Foundation update: (Marc) busy on other things, no significant progress in last week. Next push after this week's release. 
 
 # Minutes, 2018-09-18
  - Eclipse Foundation update: CQ #17349 is "License_certified". That was the last registered CQ we have ATM. 
