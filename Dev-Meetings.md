@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-10-02
  - State of debugging support. How to move forward?
+ - Eclipse Foundation move update
 
 # Minutes, 2018-09-25
  - Need for non-UI end-to-end testing (simark), https://github.com/theia-ide/theia/issues/2919
