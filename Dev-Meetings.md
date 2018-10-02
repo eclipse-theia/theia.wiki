@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-10-02
- ... put your items here
+ - State of debugging support. How to move forward?
 
 # Minutes, 2018-09-25
  - Need for non-UI end-to-end testing (simark), https://github.com/theia-ide/theia/issues/2919
