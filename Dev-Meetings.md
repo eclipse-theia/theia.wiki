@@ -13,7 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Minutes, 2018-10-02
  - State of debugging support. How to move forward? Hold meeting on Friday Oct 5th.
- - Eclipse Foundation move update
+ - Eclipse Foundation move update: need to check with Eclipse Foundation if they have the resources to help the move just before / during EclipseCon. Else we can postpone after. Will open Theia issue to track.
 
 # Minutes, 2018-09-25
  - Need for non-UI end-to-end testing (simark), https://github.com/theia-ide/theia/issues/2919
