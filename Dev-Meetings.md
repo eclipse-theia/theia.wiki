@@ -9,7 +9,10 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-10-02
- - State of debugging support. How to move forward?
+ - 
+
+# Minutes, 2018-10-02
+ - State of debugging support. How to move forward? Hold meeting on Friday Oct 5th.
  - Eclipse Foundation move update
 
 # Minutes, 2018-09-25
