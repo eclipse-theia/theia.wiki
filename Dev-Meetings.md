@@ -8,7 +8,7 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-10-02
+# Agenda, 2018-10-09
  - 
 
 # Minutes, 2018-10-02
