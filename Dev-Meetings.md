@@ -8,8 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-10-09
+# Agenda, 2018-10-16
  - 
+
+# Minutes, 2018-10-09
+ - no meeting held
 
 # Minutes, 2018-10-02
  - State of debugging support. How to move forward? Hold meeting on Friday Oct 5th.
