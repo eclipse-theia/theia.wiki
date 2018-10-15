@@ -9,7 +9,8 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-10-16
- - 
+ - Eclipse Foundation move: Registered GH issue to document, track: https://github.com/theia-ide/theia/issues/3182
+ - ...
 
 # Minutes, 2018-10-09
  - no meeting held
