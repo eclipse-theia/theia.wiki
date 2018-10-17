@@ -13,6 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Minutes, 2018-10-16
  - Eclipse Foundation move: Details documented in GH issue: https://github.com/theia-ide/theia/issues/3182
+   - `Please have a look at the issue above and raise any objection or concerns ASAP.`
    - When? Last week of October? somewhere in Oct [29, 30, 31st]? Objections?
    - Will ask for a IP scan by the Eclipse Foundation, to catch 3rd party code introduced after the initial contribution, without registering proper CQs. Going forward these should be catched during code reviews, and the CQ should be obtained before merging the PR.
    - There is probably a need for the Eclipse Foundation to periodically scan, for potential node-dependencies (non-dev) license incompatibility. When to do this exactly is TBD. Maybe before each release? (note: done once ~2 months ago, using node dependencies from master at that time).
