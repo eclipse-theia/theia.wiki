@@ -8,9 +8,17 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-10-16
- - Eclipse Foundation move: Registered GH issue to document, track: https://github.com/theia-ide/theia/issues/3182
- - ...
+# Agenda, 2018-10-23
+ - 
+
+# Minutes, 2018-10-16
+ - Eclipse Foundation move: Details documented in GH issue: https://github.com/theia-ide/theia/issues/3182
+   - When? Last week of October? somewhere in Oct [29, 30, 31st]? Objections?
+   - Will ask for a IP scan by the Eclipse Foundation, to catch 3rd party code introduced after the initial contribution, without registering proper CQs. Going forward these should be catched during code reviews, and the CQ should be obtained before merging the PR.
+   - There is probably a need for the Eclipse Foundation to periodically scan, for potential node-dependencies (non-dev) license incompatibility. When to do this exactly is TBD. Maybe before each release? (note: done once ~2 months ago, using node dependencies from master at that time).
+   - What do users need to do after the move?
+     - for a normal user, cloning a fresh copy of the repo after the move, would be simplest.
+     - for contributors that have PRs and side branches they want to keep, I think it's possible to fetch all new repo's commits in the current local repo and use cherry-pick between old and new (making sure the base is the same, so it applies correctly). For PRs created before the move, that are made from a branch in local repo, it might be necessary to re-create the branch locally on the new repo, and push that branch to the new main GH repo. 
 
 # Minutes, 2018-10-09
  - no meeting held
