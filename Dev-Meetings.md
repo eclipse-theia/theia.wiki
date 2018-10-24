@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-10-30
- - 
+ - Eclipse Foundation Legal IP Process - compliance refresher: among other things, we need to register CQs for any inclusion of 3rd party code, in Theia. This should be checked-for during reviews, and merging such contributions should be delayed until the corresponding CQ(s) is/are approved. [Here's](https://www.eclipse.org/legal/EclipseLegalProcessPoster.pdf) a poster that guides a committer through the "Legal IP Process"
 
 # Minutes, 2018-10-23
  - no meeting held. Some updates anyway:
