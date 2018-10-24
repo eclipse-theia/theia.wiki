@@ -15,7 +15,6 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - no meeting held. Some updates anyway:
  - Eclipse Foundation move: see update at top [here](https://github.com/theia-ide/theia/issues/3182)
  - Tentative Theia 0.3.16 release on Thursday, afternoon Montreal time. 
- - ...
 
 # Minutes, 2018-10-16
  - Eclipse Foundation move: Details documented in GH issue: https://github.com/theia-ide/theia/issues/3182
