@@ -8,7 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-10-23
+# Agenda, 2018-10-30
+ - 
+
+# Minutes, 2018-10-23
+ - no meeting held. Some updates anyway:
  - Eclipse Foundation move: see update at top [here](https://github.com/theia-ide/theia/issues/3182)
  - Tentative Theia 0.3.16 release on Thursday, afternoon Montreal time. 
  - ...
