@@ -8,7 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-11-06
+# Agenda, 2018-11-13
+ - 
+
+# Minutes, 2018-11-06
  - publishing Theia Plug-in API typedoc (Florent)
  - Eclipse move / IP scan update
 
