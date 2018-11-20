@@ -8,7 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-11-13
+# Agenda, 2018-11-20
+ - Eclipse move / IP scan update
+
+# Minutes, 2018-11-13
  - Eclipse move / IP scan update
  - Multi-root workspaces: keep preference, with feature disabled by default (Liang) ? 
 
