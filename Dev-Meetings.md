@@ -8,8 +8,13 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-11-20
- - Eclipse move / IP scan update
+# Agenda, 2018-11-27
+ - 
+
+# Minutes, 2018-11-20
+ - Eclipse move / IP scan update: 
+   - A [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=18227) for 3rd party copied code for vscode upstream project registered. See this [post](https://github.com/theia-ide/theia/issues/3182#issuecomment-439467567) to see the list of covered files. 
+   - A few more CQs are to be opened, for files copied from other upstream projects. In progress...
 
 # Minutes, 2018-11-13
  - Eclipse move / IP scan update
