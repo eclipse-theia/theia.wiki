@@ -9,6 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-11-27
+ - Welcome to our new [Eclipse Theia committer](https://projects.eclipse.org/projects/ecd.theia/elections/election-casey-flynn-committer-eclipse-theia): Casey Flynn !!!
  - Eclipse move / IP scan update: CQs registered for all 3rd party content found. See details of content covered in links below:
    - [vs code](https://github.com/theia-ide/theia/issues/3182#issuecomment-439467567)
    - [wjordan/browser-path](https://github.com/theia-ide/theia/issues/3182#issuecomment-441299303)
