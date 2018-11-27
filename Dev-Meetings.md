@@ -9,7 +9,14 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-11-27
- - 
+ - Eclipse move / IP scan update: CQs registered for all 3rd party content found. See details of content covered in links below:
+   - [vs code](https://github.com/theia-ide/theia/issues/3182#issuecomment-439467567)
+   - [wjordan/browser-path](https://github.com/theia-ide/theia/issues/3182#issuecomment-441299303)
+   - [Microsoft/vscode-debugadapter-node](https://github.com/theia-ide/theia/issues/3182#issuecomment-441299602) 
+   - [TypeFox/monaco-languageclient](https://github.com/theia-ide/theia/issues/3182#issuecomment-441299816)
+   - [desktop/dugite](https://github.com/theia-ide/theia/issues/3182#issuecomment-441300047)
+   - [textmate/tcl.tmbundle](https://github.com/theia-ide/theia/issues/3182#issuecomment-441300272)
+ - ...
 
 # Minutes, 2018-11-20
  - Eclipse move / IP scan update: 
