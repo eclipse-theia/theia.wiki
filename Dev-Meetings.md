@@ -17,6 +17,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - [TypeFox/monaco-languageclient](https://github.com/theia-ide/theia/issues/3182#issuecomment-441299816)
    - [desktop/dugite](https://github.com/theia-ide/theia/issues/3182#issuecomment-441300047)
    - [textmate/tcl.tmbundle](https://github.com/theia-ide/theia/issues/3182#issuecomment-441300272)
+ - Theia 0.3.17 release, tentatively this Thursday Nov 29th
  - ...
 
 # Minutes, 2018-11-20
