@@ -18,7 +18,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - [desktop/dugite](https://github.com/theia-ide/theia/issues/3182#issuecomment-441300047)
    - [textmate/tcl.tmbundle](https://github.com/theia-ide/theia/issues/3182#issuecomment-441300272)
  - Theia 0.3.17 release, tentatively this Thursday Nov 29th
- - ...
+   - Sven proposed that a pre-release testing activity occur before our releases. He will share generic portions of a test document, originally made for Gitpod.
+   - (for later) we can consider e.g. if we want pre-release code-freeze, branching-off, etc... 
+
 
 # Minutes, 2018-11-20
  - Eclipse move / IP scan update: 
