@@ -14,7 +14,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - API deprecation
   - What should be considered stable API?
   - When to remove deprecated API? right before 1.0.0?
-- Florent: move some packages from main repository (not `core packages`) to external repositories. cpp, java*, json, debug-nodejs, ?
+- Florent: move some packages from main repository (not `core packages`) to external repositories. cpp, java*, json, debug-nodejs, python, typescript ?
 
 # Agenda, 2018-11-27
  - Welcome to our new [Eclipse Theia committer](https://projects.eclipse.org/projects/ecd.theia/elections/election-casey-flynn-committer-eclipse-theia): Casey Flynn !!!
