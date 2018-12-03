@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-12-04
- - Communication and decision making.
+ - Communication and decision making. (see [Florent's comment](https://github.com/theia-ide/theia/pull/3613#discussion_r238214778))
 
 # Agenda, 2018-11-27
  - Welcome to our new [Eclipse Theia committer](https://projects.eclipse.org/projects/ecd.theia/elections/election-casey-flynn-committer-eclipse-theia): Casey Flynn !!!
