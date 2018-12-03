@@ -10,6 +10,10 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-12-04
  - Communication and decision making. (see [Florent's comment](https://github.com/theia-ide/theia/pull/3613#discussion_r238214778))
+- Using Electron 3 - is it possible to keep Node.js 8 as the baseline?
+- API deprecation
+  - What should be considered stable API?
+  - When to remove deprecated API? right before 1.0.0?
 
 # Agenda, 2018-11-27
  - Welcome to our new [Eclipse Theia committer](https://projects.eclipse.org/projects/ecd.theia/elections/election-casey-flynn-committer-eclipse-theia): Casey Flynn !!!
