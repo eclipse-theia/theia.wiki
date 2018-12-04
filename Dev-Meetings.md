@@ -15,6 +15,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
   - What should be considered stable API?
   - When to remove deprecated API? right before 1.0.0?
 - Florent: move some packages from main repository (not `core packages`) to external repositories. cpp, java*, json, debug-nodejs, python, typescript ?
+- [`named: Symbol(extPluginApi)`](https://github.com/theia-ide/theia/issues/3651) and [`Cannot find a service for the path: /services/plugin-ext`](https://github.com/theia-ide/theia/issues/2210) issues in the electron example.
 
 # Agenda, 2018-11-27
  - Welcome to our new [Eclipse Theia committer](https://projects.eclipse.org/projects/ecd.theia/elections/election-casey-flynn-committer-eclipse-theia): Casey Flynn !!!
