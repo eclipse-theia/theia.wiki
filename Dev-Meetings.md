@@ -16,6 +16,13 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
   - When to remove deprecated API? right before 1.0.0?
 - Florent: move some packages from main repository (not `core packages`) to external repositories. cpp, java*, json, debug-nodejs, python, typescript ?
 - [`named: Symbol(extPluginApi)`](https://github.com/theia-ide/theia/issues/3651) and [`Cannot find a service for the path: /services/plugin-ext`](https://github.com/theia-ide/theia/issues/2210) issues in the electron example.
+- Eclipse move / IP scan update: CQs status: we have permission to "check-in" for all pending CQs! Theia repo move can proceed!
+   - [vs code](https://github.com/theia-ide/theia/issues/3182#issuecomment-439467567): awaiting_analysis, permission to checkin under parallel IP process
+   - [wjordan/browser-path](https://github.com/theia-ide/theia/issues/3182#issuecomment-441299303): awaiting_analysis, permission to checkin under parallel IP process
+   - [Microsoft/vscode-debugadapter-node](https://github.com/theia-ide/theia/issues/3182#issuecomment-441299602): awaiting_analysis, permission to checkin under parallel IP process
+    - [TypeFox/monaco-languageclient](https://github.com/theia-ide/theia/issues/3182#issuecomment-441299816): License_certified
+   - [desktop/dugite](https://github.com/theia-ide/theia/issues/3182#issuecomment-441300047): awaiting_analysis, permission to checkin under parallel IP process
+   - [textmate/tcl.tmbundle](https://github.com/theia-ide/theia/issues/3182#issuecomment-441300272): awaiting_analysis, permission to checkin under parallel IP process
 
 # Agenda, 2018-11-27
  - Welcome to our new [Eclipse Theia committer](https://projects.eclipse.org/projects/ecd.theia/elections/election-casey-flynn-committer-eclipse-theia): Casey Flynn !!!
