@@ -8,15 +8,34 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-12-04
- - Communication and decision making. (see [Florent's comment](https://github.com/theia-ide/theia/pull/3613#discussion_r238214778))
-- Using Electron 3 - is it possible to keep Node.js 8 as the baseline? The decitions are available [here](https://github.com/theia-ide/theia/issues/3693#issuecomment-444151656).
-- API deprecation
+# Minutes, 2018-12-04
+### Communication and decision making.
+
+We agreed on taking the following actions before starting to work on something:
+ - searching / creating an issue and assign it
+ - reach out to potentially interested people though gitter or otherwise
+
+### Using Electron 3 - is it possible to keep Node.js 8 as the baseline? 
+
+We agreed on the following [here](https://github.com/theia-ide/theia/issues/3693#issuecomment-444151656).
+
+### API deprecation
   - What should be considered stable API?
   - When to remove deprecated API? right before 1.0.0?
-- Florent: move some packages from main repository (not `core packages`) to external repositories. cpp, java*, json, debug-nodejs, python, typescript ?
-- [`named: Symbol(extPluginApi)`](https://github.com/theia-ide/theia/issues/3651) and [`Cannot find a service for the path: /services/plugin-ext`](https://github.com/theia-ide/theia/issues/2210) issues in the electron example. Decision: we [disable the plug-in extension in the electron example](https://github.com/theia-ide/theia/issues/3723), and we re-enable it once we have verified it works.
-- Eclipse move / IP scan update: CQs status: we have permission to "check-in" for all pending CQs! Theia repo move can proceed!
+
+We agreed not breaking API but use a deprecation strategy where deprecated API is availbale at least for one release-cycle.
+
+### Move some packages from main repository (not `core packages`) to external repositories. cpp, java*, json, debug-nodejs, python, typescript ?
+
+We agreed on keeping everything that is used to develop Theia itself (typescript, json, nodejs debug).
+Other language features should move to separate repositories. We will eventually be able to reuse the VS Code extensions. Florent and Thomas said it is a couple of weeks away.
+
+### The plug-in extension doesn't work on Electron
+[`named: Symbol(extPluginApi)`](https://github.com/theia-ide/theia/issues/3651) and [`Cannot find a service for the path: /services/plugin-ext`](https://github.com/theia-ide/theia/issues/2210) issues in the electron example. 
+
+Decision: we [disable the plug-in extension in the electron example](https://github.com/theia-ide/theia/issues/3723), and we re-enable it once we have verified it works.
+
+### Eclipse move / IP scan update: CQs status: we have permission to "check-in" for all pending CQs! Theia repo move can proceed!
    - [vs code](https://github.com/theia-ide/theia/issues/3182#issuecomment-439467567): awaiting_analysis, permission to checkin under parallel IP process
    - [wjordan/browser-path](https://github.com/theia-ide/theia/issues/3182#issuecomment-441299303): awaiting_analysis, permission to checkin under parallel IP process
    - [Microsoft/vscode-debugadapter-node](https://github.com/theia-ide/theia/issues/3182#issuecomment-441299602): awaiting_analysis, permission to checkin under parallel IP process
@@ -24,7 +43,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - [desktop/dugite](https://github.com/theia-ide/theia/issues/3182#issuecomment-441300047): awaiting_analysis, permission to checkin under parallel IP process
    - [textmate/tcl.tmbundle](https://github.com/theia-ide/theia/issues/3182#issuecomment-441300272): awaiting_analysis, permission to checkin under parallel IP process
 
-# Agenda, 2018-11-27
+# Minutes, 2018-11-27
  - Welcome to our new [Eclipse Theia committer](https://projects.eclipse.org/projects/ecd.theia/elections/election-casey-flynn-committer-eclipse-theia): Casey Flynn !!!
  - Eclipse move / IP scan update: CQs registered for all 3rd party content found. See details of content covered in links below:
    - [vs code](https://github.com/theia-ide/theia/issues/3182#issuecomment-439467567)
