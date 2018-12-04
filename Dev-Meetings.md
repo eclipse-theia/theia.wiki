@@ -15,7 +15,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
   - What should be considered stable API?
   - When to remove deprecated API? right before 1.0.0?
 - Florent: move some packages from main repository (not `core packages`) to external repositories. cpp, java*, json, debug-nodejs, python, typescript ?
-- [`named: Symbol(extPluginApi)`](https://github.com/theia-ide/theia/issues/3651) and [`Cannot find a service for the path: /services/plugin-ext`](https://github.com/theia-ide/theia/issues/2210) issues in the electron example.
+- [`named: Symbol(extPluginApi)`](https://github.com/theia-ide/theia/issues/3651) and [`Cannot find a service for the path: /services/plugin-ext`](https://github.com/theia-ide/theia/issues/2210) issues in the electron example. Decision: we [disable the plug-in extension in the electron example](https://github.com/theia-ide/theia/issues/3723), and we re-enable it once we have verified it works.
 - Eclipse move / IP scan update: CQs status: we have permission to "check-in" for all pending CQs! Theia repo move can proceed!
    - [vs code](https://github.com/theia-ide/theia/issues/3182#issuecomment-439467567): awaiting_analysis, permission to checkin under parallel IP process
    - [wjordan/browser-path](https://github.com/theia-ide/theia/issues/3182#issuecomment-441299303): awaiting_analysis, permission to checkin under parallel IP process
