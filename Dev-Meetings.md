@@ -10,7 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-12-04
  - Communication and decision making. (see [Florent's comment](https://github.com/theia-ide/theia/pull/3613#discussion_r238214778))
-- Using Electron 3 - is it possible to keep Node.js 8 as the baseline?
+- Using Electron 3 - is it possible to keep Node.js 8 as the baseline? The decitions are available [here](https://github.com/theia-ide/theia/issues/3693#issuecomment-444151656).
 - API deprecation
   - What should be considered stable API?
   - When to remove deprecated API? right before 1.0.0?
