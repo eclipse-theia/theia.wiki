@@ -8,6 +8,12 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2018-12-11
+
+ - Florent: CQs on new dependencies introduced in codebase (I saw like for example new Xterm, new electron but no CQs https://dev.eclipse.org/ipzilla/query.cgi)
+ - Florent: E2E tests 
+
+
 # Minutes, 2018-12-04
 ### Communication and decision making.
 
