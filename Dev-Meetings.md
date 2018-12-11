@@ -9,9 +9,9 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2018-12-11
-
  - Florent: CQs on new dependencies introduced in codebase (I saw like for example new Xterm, new electron but no CQs https://dev.eclipse.org/ipzilla/query.cgi)
  - Florent: E2E tests 
+ - Committer election ongoing for 3 contributors: Anatolii Bazko, Vitaliy Guliy and Simon Marchi. 
  - Eclipse Foundation move: the following new items could push-back our repo's move after the holidays, unless resolved in the next few days: 
     - Following expressed concern over one of our npm dependency having potentially GPL code, we opened a [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18491) to confirm if it's ok to use `node-origuma`. Analysis ongoing.
     - It was brought-up, on a PR, that we have no process to deal with new or updated production npm dependencies. It may be necessary to register CQs for these also, not just when we copy code. I have asked clarifications from the Foundation about this. If it's required, we may need to register CQs for all new/modified such dependencies, since the initial contribution scan from the summer.
