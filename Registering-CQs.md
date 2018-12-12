@@ -12,7 +12,7 @@ Outside of a few simple cases like the one above, many contributions will end-up
 Assuming the upstream project is not hosted at the Eclipse Foundation, etc. (see .pdf for details about when it's not necessary to register a CQ) and that the license is an approved one:
 
 This case corresponds to this, from the PDF:
-  - Page 2 -> Everything else -> project is not Eclipse Foundation one -> license is approved (EPL1).
+  - Page 2 -> Everything else -> project is not Eclipse Foundation one -> license is approved (EPL1, Apache2, ...).
  
 ![image](https://user-images.githubusercontent.com/25749063/48223505-3aa69d80-e365-11e8-8efb-0730dd16717d.png)
 
