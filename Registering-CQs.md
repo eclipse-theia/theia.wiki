@@ -39,3 +39,12 @@ src/node/foo.ts
 e.g. a PR adds a new npm dependency in one of Eclipse Theia's package.json, or updates the version of such a dependency.
 
 TBD, clarifying this topic with the Eclipse Foundation 
+
+
+# Case: new or updated test/build dependency
+
+Once we are solidly tracking/updating our `production dependencies`, a lower-priority aspect will be to also track our non-production dependencies. These are dependencies that we do not publish but use to build and test our project. 
+
+For these, the effort should be lower, since "These are processed as Workswith; and as a result, no IP review is involved." 
+
+More info [here](https://wiki.eclipse.org/Development_Resources/IP/Test_and_Build_Dependencies)
