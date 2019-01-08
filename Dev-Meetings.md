@@ -8,7 +8,7 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2018-12-18
+# Agenda, 2019-01-08
 - Eclipse Foundation Move / IP issues: Discussion started with Gunnar, to confirm our prerequisite dependencies are correctly identified. 
 
 # Minutes, 2018-12-18
