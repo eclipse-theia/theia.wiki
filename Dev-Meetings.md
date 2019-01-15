@@ -16,6 +16,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - Anton: usage `Logger` over `console` in Theia repo - motivated by https://github.com/theia-ide/theia/pull/4049#discussion_r247438908
   - Add a logging namespace to be imported, basically doing the same thing as the `console` namespace. This avoids the DI overhead, we just need to import it. Add a tslint rule printing warnings when `console` is used (to allow people building with debug traces that should be removed?)
 - Anton: Should we update major version for breaking changes? - https://github.com/theia-ide/theia/issues/4034#issuecomment-454099723
+  - will discuss this in the linked issue 
 - Anton: When prefixing properties with `_` is allowed?
 - Rob: Theia release next week pending debug fixes?
   - We plan do the monthly release a bit early this month, tentatively on Jan 22nd. Will sync-up on spectrum to coordinate.
