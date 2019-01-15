@@ -13,6 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - Anton: usage `Logger` over `console` in Theia repo - motivated by https://github.com/theia-ide/theia/pull/4049#discussion_r247438908
 - Anton: Should we update major version for breaking changes? - https://github.com/theia-ide/theia/issues/4034#issuecomment-454099723
 - Anton: When prefixing properties with `_` is allowed?
+- Rob: Theia release next week pending debug fixes?
 - ...
 
 # Agenda, 2019-01-08
