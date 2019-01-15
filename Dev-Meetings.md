@@ -11,6 +11,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-01-15
 - Eclipse Foundation Move / IP issues: Discussion started with Gunnar, to confirm our prerequisite dependencies are correctly identified. 
 - Anton: usage `Logger` over `console` in Theia repo - motivated by https://github.com/theia-ide/theia/pull/4049#discussion_r247438908
+- Anton: Should we update major version for breaking changes? - https://github.com/theia-ide/theia/issues/4034#issuecomment-454099723
 - ...
 
 # Agenda, 2019-01-08
