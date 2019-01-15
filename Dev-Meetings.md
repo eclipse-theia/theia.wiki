@@ -14,6 +14,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
   - I will register a new CQ to cover all our npm production dependencies, as they are today (the previous one was from ~6 months ago and many things have changed). Assuming we can find an efficient way to keep these dependencies up-to-date as they evolve, CQ-wise, we should be good-to-go. 
   - See this [PR comment](https://github.com/theia-ide/theia/pull/4065#issuecomment-454372231) for more details
 - Anton: usage `Logger` over `console` in Theia repo - motivated by https://github.com/theia-ide/theia/pull/4049#discussion_r247438908
+  - Add a logging namespace to be imported, basically doing the same thing as the `console` namespace. This avoids the DI overhead, we just need to import it. Add a tslint rule printing warnings when `console` is used (to allow people building with debug traces that should be removed?)
 - Anton: Should we update major version for breaking changes? - https://github.com/theia-ide/theia/issues/4034#issuecomment-454099723
 - Anton: When prefixing properties with `_` is allowed?
 - Rob: Theia release next week pending debug fixes?
