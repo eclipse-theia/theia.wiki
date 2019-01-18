@@ -1,4 +1,4 @@
-How to test:
+**How to test**:
 - [build Theia from sources](https://github.com/theia-ide/theia/blob/master/doc/Developing.md#quick-start)
 - create `plugins` folder under Theia repo folder
 - download an extension (vsix file) from [VS Code Marketplace](https://marketplace.visualstudio.com/vscode) to `plugins` folder:
@@ -8,7 +8,7 @@ How to test:
 - check that the extension is installed, `View` main menu -> `Plugins`
 - test functionality of the extension
 
-If something does not work:
+**If something does not work**:
 - file an issue
 - mention which extension
 - what does not work
