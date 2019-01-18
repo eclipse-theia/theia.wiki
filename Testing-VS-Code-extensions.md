@@ -13,4 +13,4 @@
 - mention which extension
 - what does not work
   - always check your expectations with what VS Code does
-- check browser console and server logs for errors and warnings, if there are some mention them in the issue as well
+- check browser console and server logs for errors and warnings. If there are some, mention them in the issue as well
