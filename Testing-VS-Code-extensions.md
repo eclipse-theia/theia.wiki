@@ -10,6 +10,7 @@
 
 **If something does not work**:
 - file an issue
+   - please check first that there is no similar issue already
 - mention which extension
 - what does not work
   - always check your expectations with what VS Code does
