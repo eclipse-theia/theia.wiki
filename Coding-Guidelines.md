@@ -10,7 +10,9 @@ Use 4 spaces per indentation
 * Use lower case, dash-separated file names (e.g. `document-provider.ts`)
 * Name files after the main Type it exports
 * Add architectural types to the file name separated by a dot. (e.g. `file-navigator.plugin.ts`) 
-* Do not use "_" as a prefix for private properties
+* Do not use "_" as a prefix for private properties, exceptions:
+  * you want to expose a property through get/set and use underscore for the internal field
+  * you need to attach internal data to user visible JSON objects
 
 ## Types
 * Do not export `types` or `functions` unless you need to share it across multiple components, [see as well](#di-function-export)
