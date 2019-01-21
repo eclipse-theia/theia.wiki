@@ -52,6 +52,7 @@ grep "\"adapters" `find packages -name package.json`
 # if there are changes, update list below
 
 # list of the path where the Adapters are saved:
+# note: this assumes each DA is in "unzipped" form. It it's not the case, we need to unzip it/them manually so it/they will be analysed correctly when submitted as part of the CQ.
 DAlist="./packages/debug-nodejs/download ./packages/java-debug/download"
 
 # Find the extensions where a Language Server is Downloaded/used under that extension (vs through the normal yarn install,
