@@ -38,7 +38,41 @@ src/node/foo.ts
 
 e.g. a PR adds a new npm dependency in one of Eclipse Theia's package.json, or updates the version of such a dependency.
 
-TBD, clarifying this topic with the Eclipse Foundation 
+Current Way: for production/runtime dependencies, it's necessary to analyse license compatibility of the dependencies themselves (as defined in our various package.json files) and as well as their own recursive runtime dependencies. Here are some rough instructions on how to generate the archive/zip to be attached to the CQ: 
+
+```
+git clone https://github.com/theia-ide/theia.git && cd theia
+yarn install --production
+
+# find node_modules folders other than the main one in the root
+npmlist=`find . -name node_modules | grep -v "^./node_modules"`
+
+# Find the extensions where a Debug adapters is Downloaded/used (defined in an "adapters" section in package.json)
+grep "\"adapters" `find packages -name package.json`
+# if there are changes, update list below
+
+# list of the path where the Adapters are saved:
+DAlist="./packages/debug-nodejs/download ./packages/java-debug/download"
+
+# Find the extensions where a Language Server is Downloaded/used under that extension (vs through the normal yarn install,
+# that installs under the root node_modules) Such LS can be defined under the "ls" section in package.json
+grep "\"ls" `find packages -name package.json`
+# if there are changes, update list below
+# note: only npm modules are of interest here. If the LS is not a npm module, it should be registered in its own, different CQ. e.g. jdt.ls
+# note: "typescript-language-server" is already taken into account since it's in the root node_modules
+
+# list of the path where the Language Servers are saved:
+LSlist=""
+
+# result: root npm_modules folder as well as any other we find elsewhere in the repo. Also we include the 
+# Debug Adapters that are used as plugins:
+tar czvf theia-npm-prod-dependencies.tar.gz ./node_modules $npmlist $DAlist $LSlist
+
+
+```
+
+
+TBD, clarifying this topic with the Eclipse Foundation. We may have a simplified way to do this in the near future. 
 
 
 # Case: new or updated test/build dependency
