@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-01-22
 - Anton: end-to-end testing
+- Anton: documenting URI usage, in coding guidelines? docs?
 - ...
 
 # Agenda, 2019-01-15
