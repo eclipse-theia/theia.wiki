@@ -11,6 +11,12 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-01-22
 - Anton: automated end-to-end testing, how? when?
 - Anton: documenting URI usage, in coding guidelines? docs?
+- 0.3.19 release today? Everything good for ARM? 
+- Eclipse Foundation move / CQ handling
+  - I had the meeting last week with Sharon and Wayne of the Eclipse Foundation to discuss the way forward. They clarified one important aspect: contrary to our latest theory, publishing "latest" to NPM, as we currently do monthly, does count as an Eclipse release, with everything this entails, IP-wise. Our "next" builds can fall under the ["nightly and integration builds"](https://www.eclipse.org/projects/dev_process/#6_4_Releases) exception, and so would not require IP certification. However no Eclipse project is allowed to consume such non-official builds. So IIUC, once we move the repo, we will need to be IP certified before we can do the monthly releases. 
+  - About the way forward, on how to handle our new/updated production NPM dependencies: Sharon and Wayne asked some questions related to our project, to try to understand the challenges we face in this area. They will take this information to drive internal discussions, and to come-back with a proposed way forward, ETA beginning of ~next~ this week (has not happened yet).
+  - In the meantime: I suggest that we follow the current suggested process as best we can. This will help show its limitations. The bottleneck is our production NPM dependencies, that we were told requires an "overall" CQ for any change (add new dep, new version of existing dep), in which we attach the whole set of such dependencies and their own recursive dependencies, so they can be analysed as a whole. We should wait for the CQ to be approved or to be given "check-in" permission at least, before merging. 
+  - Longstanding [nsfw memory leak](https://github.com/Axosoft/nsfw/issues/48) has been fixed upstream. When there's a new release, we should pick it up ASAP.
 - ...
 
 # Agenda, 2019-01-15
