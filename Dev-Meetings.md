@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-01-22
-- Anton: end-to-end testing
+- Anton: automated end-to-end testing, how? when?
 - Anton: documenting URI usage, in coding guidelines? docs?
 - ...
 
