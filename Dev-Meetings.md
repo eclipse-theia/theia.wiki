@@ -8,6 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2019-01-22
+- Anton: end-to-end testing
+- ...
+
 # Agenda, 2019-01-15
 - Eclipse Foundation Move / IP issues: 
   - Discussion started with Gunnar, to confirm our npm prerequisite dependencies are correctly identified. Update: We confirmed that our production npm dependencies are "prereq", according to the Eclipse Foundation definition. With that confirmed, the Foundation has discussed about adapting their process to make it easier for project like ours to respect the IP process. A meeting is scheduled later today so we can learn about the proposed changes.
