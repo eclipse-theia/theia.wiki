@@ -76,7 +76,7 @@ tar czvf theia-npm-prod-dependencies.tar.gz ./node_modules $npmlist $DAlist $LSl
 TBD, clarifying this topic with the Eclipse Foundation. We may have a simplified way to do this in the near future. 
 
 
-# Case: new or updated test/build dependency (dev-dependencies)
+# Case: new or updated test/build dependency (e.g. dev-dependencies)
 
 These are dependencies that are not distributed, but used only to build and test our project. They map to the "dev-dependencies" field in our various `package.json` files.
 
