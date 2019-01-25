@@ -76,10 +76,38 @@ tar czvf theia-npm-prod-dependencies.tar.gz ./node_modules $npmlist $DAlist $LSl
 TBD, clarifying this topic with the Eclipse Foundation. We may have a simplified way to do this in the near future. 
 
 
-# Case: new or updated test/build dependency
+# Case: new or updated test/build dependency (dev-dependencies)
 
-Once we are solidly tracking/updating our `production dependencies`, a lower-priority aspect will be to also track our non-production dependencies. These are dependencies that we do not publish but use to build and test our project. 
+These are dependencies that are not distributed, but used only to build and test our project. They map to the "dev-dependencies" field in our various `package.json` files.
 
 For these, the effort should be lower, since "These are processed as Workswith; and as a result, no IP review is involved." 
 
 More info [here](https://wiki.eclipse.org/Development_Resources/IP/Test_and_Build_Dependencies)
+
+1) navigate to our [project page](https://projects.eclipse.org/projects/ecd.theia) and log-in
+2) On the right side of the page, under "Intellectual Property", chose "Create a Contribution Questionnaire"
+3) type of contribution: "Third-Party Code Request"
+4) Fill-in first page:
+  - name: 'Build- and test-only NPM dependencies for Eclipse Theia'
+5) go to next page
+  - Due Diligence: "Type A"
+  - Description: This is an umbrella CQ for build and test dependencies
+
+  Then for each dev-dependency we seek approval-for, add an entry like this: 
+```
+name: <dev-dependency name>
+url: <repo URL>
+license: <license>
+version: <version> and later versions
+```
+  - Cryptography: answer depending on case
+  - License: dependencies license(s). if more than 1, chose "Other Licenses" and list them in the next field.
+  - Distribution: "both source and binary"? 
+  - Modified: Unmodified
+
+6) Click continue and submit CQ
+7) For 'build/test' CQ, no source code needs be attached. If the tool still asks for an attachment, you can attach something to it will be satisfied. It can be an empty archive or an Eclipse logo, for example
+
+
+Such CQs registered so far: 
+ - https://dev.eclipse.org/ipzilla/show_bug.cgi?id=18832
