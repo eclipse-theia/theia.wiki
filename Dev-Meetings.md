@@ -8,6 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2019-01-29
+- Florent: code formatting rules (enforcer ?)
+Many PR have slight changes around code format, like spaces around brackets, on imports, etc and many users are changing it so it's creating unwanted code changes on PR reviews. Could we use some code formatter on build time to make code consistent across all people / editors.
+
 # Agenda, 2019-01-22
 - Anton: automated end-to-end testing, how? when?
 - Anton: documenting URI usage, in coding guidelines? docs?
