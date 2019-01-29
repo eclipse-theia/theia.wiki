@@ -1,8 +1,8 @@
-This is an effort to have a central place to guide committers register CQs for the project, instead of having these instructions in some PR. There are many cases to cover, and the goal is not to re-write the Eclipse Foundation documentation on this subject. Consult the `.pdf` below to confirm in which scenario a specific case falls under.
+This is an effort to have a central place to guide committers who need to register CQs for the project, instead of having these instructions in some PR. There are many cases to cover, and the goal is not to re-write the Eclipse Foundation documentation on this subject. Consult the `.pdf` below to confirm in which scenario a specific case falls under.
 
 [Eclipse Foundation Legal Process Poster(.pdf)](https://www.eclipse.org/legal/EclipseLegalProcessPoster.pdf)
 
-Note in many (probably most) cases it's not necessary to register a CQ for a contribution/PR; e.g. completely original content written by a committer or someone from the same company, containing no cryptography, the whole being under the project's license.
+Note in many (probably most) cases it's not necessary to register a CQ for a contribution/PR; e.g. completely original content written by a committer or someone from the same company, containing no cryptography, the whole thing being under the project's license and introducing no new dependencies (prereq or workswith).
 
 Outside of a few simple cases like the one above, many contributions will end-up falling under the "Everything else" blue box on page 1 of the above `.pdf`.
 
