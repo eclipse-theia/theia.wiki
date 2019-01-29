@@ -36,6 +36,8 @@ src/node/foo.ts
 
 # Case: new or updated production dependency
 
+Note: Register CQ with `Due Diligence: "Type A"`
+
 e.g. a PR adds a new npm dependency in one of Eclipse Theia's package.json, or updates the version of such a dependency.
 
 Current Way: for production/runtime dependencies, it's necessary to analyse license compatibility of the dependencies themselves (as defined in our various package.json files) and as well as their own recursive runtime dependencies. Here are some rough instructions on how to generate the archive/zip to be attached to the CQ: 
