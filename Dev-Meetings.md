@@ -14,8 +14,11 @@ Many PR have slight changes around code format, like spaces around brackets, on 
    - https://github.com/google/ts-style
    - https://github.com/vvakame/typescript-formatter
    - other idea ?
+- Eclipse Foundation move / CQ handling: 
+  - No news yet from the Foundation about a way forward. 
+  - CQ [#18717](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=18717): Opened 2 weeks ago. Had to be updated a couple of times following more NPM dependency changes. Multiple PRs now waiting for this CQ's approval before they can be "legally" merged. Gorkem and Marc have followed-up with Foundation.
 
-# Agenda, 2019-01-22
+# Minutes, 2019-01-22
 - Anton: automated end-to-end testing, how? when?
 - Anton: documenting URI usage, in coding guidelines? docs?
 - 0.3.19 release today? Everything good for ARM? 
