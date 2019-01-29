@@ -36,12 +36,30 @@ src/node/foo.ts
 
 # Case: new or updated production dependency
 
-Note: Register CQ with `Due Diligence: "Type A"`
+e.g. a PR adds a new production (i.e. non-"dev-dependency") npm dependency in one of Eclipse Theia's package.json, or updates the version of such a dependency.
 
-e.g. a PR adds a new npm dependency in one of Eclipse Theia's package.json, or updates the version of such a dependency.
+Current Way: for production/runtime dependencies, it's necessary to analyse license compatibility of the dependencies themselves (as defined in our various package.json files) and as well as their own recursive runtime dependencies. 
 
-Current Way: for production/runtime dependencies, it's necessary to analyse license compatibility of the dependencies themselves (as defined in our various package.json files) and as well as their own recursive runtime dependencies. Here are some rough instructions on how to generate the archive/zip to be attached to the CQ: 
+1) navigate to our [project page](https://projects.eclipse.org/projects/ecd.theia) and log-in
+2) On the right side of the page, under "Intellectual Property", chose "Create a Contribution Questionnaire"
+3) type of contribution: `Third-Party Code Request`
+4) Fill-in first page:
+  - Name and Version of the Library: `Theia npm node` click "Continue"
+5)
+  - Due Diligence Type: `Type A`
+  - description: `This is a request for all of the production node.js/NPM dependencies for Eclipse Theia`
+  - cryptography: `A few of the npm dependencies look like they might becryptography-related: bcrypt-pbkdf,crypt, cryptiles,crypto-browserify,crypto-random-string,https-browserify`
+  - License: `--- Other Licenses ---`
+  - Other Licenses: `MIT AND BSD-3-Clause AND ISC AND Apache-2.0 AND BSD-2-Clause
+AND Zlib AND X11 AND (BSD-3-Clause OR AFL-2.1) AND CC-By-4.0 AND CC`
+  - Distribution: `Both Source and Binary`
+  - Modified: `Unmodified (Usual Case)`
 
+6) Click continue and submit CQ
+7) We then need to attach add an attachment to the CQ. See instructions below to generate this archive
+
+
+Here are some rough instructions on how to generate the archive/zip to be attached to the CQ: 
 ```
 git clone https://github.com/theia-ide/theia.git && cd theia
 yarn install --production
