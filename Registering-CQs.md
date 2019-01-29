@@ -56,7 +56,7 @@ AND Zlib AND X11 AND (BSD-3-Clause OR AFL-2.1) AND CC-By-4.0 AND CC`
   - Modified: `Unmodified (Usual Case)`
 
 6) Click continue and submit CQ
-7) We then need to attach add an attachment to the CQ. See instructions below to generate this archive
+7) We then need to add an attachment to the CQ. See instructions below to generate this archive
 
 
 Here are some rough instructions on how to generate the archive/zip to be attached to the CQ: 
