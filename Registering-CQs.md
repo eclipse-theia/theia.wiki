@@ -34,7 +34,7 @@ src/node/foo.ts
 
 
 
-# Case: new or updated production dependency
+# Case: new or updated NPM production dependency
 
 e.g. a PR adds a new production (i.e. non-"dev-dependency") npm dependency in one of Eclipse Theia's package.json, or updates the version of such a dependency.
 
