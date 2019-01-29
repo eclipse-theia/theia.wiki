@@ -48,7 +48,7 @@ Current Way: for production/runtime dependencies, it's necessary to analyse lice
 5)
   - Due Diligence Type: `Type A`
   - description: `This is a request for all of the production node.js/NPM dependencies for Eclipse Theia`
-  - cryptography: `A few of the npm dependencies look like they might becryptography-related: bcrypt-pbkdf,crypt, cryptiles,crypto-browserify,crypto-random-string,https-browserify`
+  - cryptography: `A few of the npm dependencies look like they might be cryptography-related: bcrypt-pbkdf,crypt, cryptiles,crypto-browserify,crypto-random-string,https-browserify`
   - License: `--- Other Licenses ---`
   - Other Licenses: `MIT AND BSD-3-Clause AND ISC AND Apache-2.0 AND BSD-2-Clause
 AND Zlib AND X11 AND (BSD-3-Clause OR AFL-2.1) AND CC-By-4.0 AND CC`
