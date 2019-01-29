@@ -67,7 +67,7 @@ yarn install --production
 # find node_modules folders other than the main one in the root
 npmlist=`find . -name node_modules | grep -v "^./node_modules"`
 
-# Find the extensions where a Debug adapters is Downloaded/used (defined in an "adapters" section in package.json)
+# Find the extensions where a Debug Adapter is Downloaded/used (defined in an "adapters" section in package.json)
 grep "\"adapters" `find packages -name package.json`
 # if there are changes, update list below
 
