@@ -8,6 +8,9 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2019-02-12
+ - Migration to VS Code built-in extension: Che would like to have separately downloadable components for extensions with installable prerequisites.
+
 # Agenda, 2019-02-05
  - Reminder for all committers and contributors: if not already done, sign the updated ECA. Go to your Eclipse profile, then to the "Eclipse Contributor Agreement" tab. Heads-up: we will need to watch-out, during code reviews, for expired ECA from committers and frequent contributors. (From memory, I think the deadline to re-sign the ECA is March 1st 2019 - since I have re-signed, the date is no longer displayed)
  - Eclipse Foundation move / CQ handling: 
