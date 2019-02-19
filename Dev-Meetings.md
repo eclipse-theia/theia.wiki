@@ -9,8 +9,8 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-02-19
- - Eclipse Foundation move: no progress, we are still blocked updating [CQ 18717](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18717) to remove dependency to GPL content.
- - 
+ - Eclipse Foundation move: no progress, we are still blocked updating PR to remove dependency to GPL content, to be able to progress with [CQ 18717](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18717) .
+ - ...
 
 # Minutes, 2019-02-12
  - Migration to VS Code built-in extension: Che would like to have separately downloadable components for extensions with installable prerequisites.
