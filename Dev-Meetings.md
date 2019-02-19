@@ -10,7 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-02-19
  - Eclipse Foundation move: no progress, we are still blocked updating PR to remove dependency to GPL content, to be able to progress with [CQ 18717](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18717) .
- - Florent: Travis CI is red
+ - Florent: Travis CI is red (see https://github.com/theia-ide/theia/issues/4371)
  - ...
 
 # Minutes, 2019-02-12
