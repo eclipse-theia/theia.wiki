@@ -8,7 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-02-12
+# Agenda, 2019-02-19
+ - Eclipse Foundation move: no progress, we are still blocked updating [CQ 18717](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18717) to remove dependency to GPL content.
+ - 
+
+# Minutes, 2019-02-12
  - Migration to VS Code built-in extension: Che would like to have separately downloadable components for extensions with installable prerequisites.
  - Rob: Move to Electron 3.0
  - Rob: dugite embedded git licence concerns
