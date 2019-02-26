@@ -8,7 +8,12 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-02-19
+# Agenda, 2019-02-26
+ - 0.4.0 release this Thursday, with some breaking changes. See CHANGELOG.md for more details.
+ - Eclipse Foundation move: NPM [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18717) is unblocked, now that the GPL-licensed dependency was removed (thanks Akos). CQ still being analysed. 
+ - ...
+
+# Minutes, 2019-02-19
  - Eclipse Foundation move: no progress, we are still blocked updating PR to remove dependency to GPL content, to be able to progress with [CQ 18717](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18717) .
  - Florent: Travis CI is red (see https://github.com/theia-ide/theia/issues/4371)
  - ...
