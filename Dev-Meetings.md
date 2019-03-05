@@ -8,10 +8,17 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-02-26
+# Agenda, 2019-03-05
+ - Eclipse Foundation move / IP: 
+   - Latest news from Sharon about "NPM Technology and IP Clearance": `How can we handle IP Requests in the ever changing NPM world in order to ensure license compliance while Eclipse projects can continue to develop?  @Gorkem Ercan we do have something in mind which is very similar to what you have suggested!  More to come on this soon.`
+     - for reference, here is Gorkem's suggestion: `would it be possible for us to submit a single update for the dependency version updates periodically for instance quarterly? And submit CQ for new dependencies only. `
+   - "pilot" about using `package-lock.json` when opening `npm production dependencies` CQs: we are trying tool [synp](https://www.npmjs.com/package/synp) to translate `yarn.lock` to `package-lock.json`. Submitted a couple of such translated files for 2 of our repos. Waiting for Foundation analysis. If deemed successful, we would no longer need to attach the zip containing our `node_modules` folder and could instead attach `package-lock.json`.
+ - ...
+
+# Minutes, 2019-02-26
  - 0.4.0 release this Thursday, with some breaking changes. See CHANGELOG.md for more details.
  - Eclipse Foundation move: NPM [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18717) is unblocked, now that the GPL-licensed dependency was removed (thanks Akos). CQ still being analysed. 
- - ...
+ - What's going-on with the Theia Developers Conference? No recent updates on [spectrum](https://spectrum.chat/theia/theiadevcon/theia-developer-conference-april-9-11-2019-ericsson-stockholm~cff4efd8-80d2-4a93-94b3-063914b4446b.)
 
 # Minutes, 2019-02-19
  - Eclipse Foundation move: no progress, we are still blocked updating PR to remove dependency to GPL content, to be able to progress with [CQ 18717](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18717) .
