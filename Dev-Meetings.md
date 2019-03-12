@@ -8,7 +8,7 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-03-05
+# Agenda, 2019-03-12
  - Eclipse Foundation move / IP: 
    - new issue with NPM production dependencies CQ: some LGPL content is downloaded by the `electron` package during post-install. We will ask the board for an exception, if necessary, so we can continue to use Electron. More details on [spectrum](https://spectrum.chat/theia/dev/cq-issue-lgpl-content-distributed-with-electron~65c94009-dd54-44f2-9811-2dd04d5ffd83)
    - a few of our pending CQs were recently approved: [18334](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18334), [](), [18337](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18337), [18454](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18454), [18832](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18832)
