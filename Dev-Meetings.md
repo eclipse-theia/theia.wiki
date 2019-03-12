@@ -10,6 +10,12 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-03-05
  - Eclipse Foundation move / IP: 
+   - new issue with NPM production dependencies CQ: some LGPL content is downloaded by the `electron` package during post-install. We will ask the board for an exception, if necessary, so we can continue to use Electron. More details on [spectrum](https://spectrum.chat/theia/dev/cq-issue-lgpl-content-distributed-with-electron~65c94009-dd54-44f2-9811-2dd04d5ffd83)
+   - a few of our pending CQs were recently approved: [18334](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18334), [](), [18337](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18337), [18454](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18454), [18832](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=18832)
+
+
+# Minutes, 2019-03-05
+ - Eclipse Foundation move / IP: 
    - Latest news from Sharon about "NPM Technology and IP Clearance": `How can we handle IP Requests in the ever changing NPM world in order to ensure license compliance while Eclipse projects can continue to develop?  @Gorkem Ercan we do have something in mind which is very similar to what you have suggested!  More to come on this soon.`
      - for reference, here is Gorkem's suggestion: `would it be possible for us to submit a single update for the dependency version updates periodically for instance quarterly? And submit CQ for new dependencies only. `
    - "pilot" about using `package-lock.json` when opening `npm production dependencies` CQs: we are trying tool [synp](https://www.npmjs.com/package/synp) to translate `yarn.lock` to `package-lock.json`. Submitted a couple of such translated files for 2 of our repos. Waiting for Foundation analysis. If deemed successful, we would no longer need to attach the zip containing our `node_modules` folder and could instead attach `package-lock.json`.
