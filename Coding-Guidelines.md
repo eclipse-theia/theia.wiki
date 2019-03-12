@@ -13,6 +13,7 @@ Use 4 spaces per indentation
 * Do not use "_" as a prefix for private properties, exceptions:
   * you want to expose a property through get/set and use underscore for the internal field
   * you need to attach internal data to user visible JSON objects
+* Names of events follow the `on[Will|Did]VerbNoun?` pattern. The name signals if the event is going to happen (onWill) or already happened (onDid), what happened (verb), and the context (noun) unless obvious from the context.
 
 ## Types
 * Do not export `types` or `functions` unless you need to share it across multiple components, [see as well](#di-function-export)
