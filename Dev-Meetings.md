@@ -13,7 +13,7 @@ note: Until the end of the month, the meetings will be 1h later than usual in No
 
  - Eclipse Foundation move / IP: 
    - Electron LGPL content: We were asked to create a separate CQ for Electron and provide some basic information about its usefulness in Theia. We will go forward to ask the Eclipse Foundation board to approve our continuying usage of Electron. See: [spectrum discussion](https://spectrum.chat/theia/dev/cq-issue-lgpl-content-distributed-with-electron~65c94009-dd54-44f2-9811-2dd04d5ffd83) and new [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19253)
-  - CQs recently approved: [18523](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=18523), [18336](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=18336)
+   - CQs recently approved: [18523](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=18523), [18336](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=18336)
 
 
 # Minutes, 2019-03-12
