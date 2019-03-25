@@ -11,6 +11,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-03-26
 
  - Anton: simplify API docs generation
+ - Anton: not clear how to CQ prod dependencies, see https://github.com/theia-ide/theia/pull/4680#issuecomment-476174121
 
 # Agenda, 2019-03-19
 note: Until the end of the month, the meetings will be 1h later than usual in North America (we went to daylight saving before Europe). 
