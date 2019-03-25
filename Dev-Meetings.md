@@ -8,6 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2019-03-26
+
+ - Anton: simplify API docs generation
+
 # Agenda, 2019-03-19
 note: Until the end of the month, the meetings will be 1h later than usual in North America (we went to daylight saving before Europe). 
 
