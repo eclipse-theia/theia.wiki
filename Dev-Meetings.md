@@ -9,11 +9,16 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-03-26
+note: Until the end of the month, the meetings will be 1h later than usual in North America (we went to daylight saving before Europe). 
 
  - Anton: simplify API docs generation
  - Anton: not clear how to CQ prod dependencies, see https://github.com/theia-ide/theia/pull/4680#issuecomment-476174121
+ - Eclipse Foundation move / IP: 
+   - Electron [CQ #19253](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19253): license_certified! As we had noticed, Electron was already granted an exception by the Eclipse Foundation board a while ago, which is now extended to Theia as well.
+   - NPM production dependencies [CQ #18717](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=18717): Progressing. A few more false-positives were found; responded this morning. Hopefully on the verge of being license_certified.
 
-# Agenda, 2019-03-19
+
+# Minutes, 2019-03-19
 note: Until the end of the month, the meetings will be 1h later than usual in North America (we went to daylight saving before Europe). 
 
  - Eclipse Foundation move / IP: 
