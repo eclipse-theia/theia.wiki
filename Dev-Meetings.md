@@ -16,6 +16,7 @@ note: Until the end of the month, the meetings will be 1h later than usual in No
  - Eclipse Foundation move / IP: 
    - Electron [CQ #19253](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19253): license_certified! As we had noticed, Electron was already granted an exception by the Eclipse Foundation board a while ago, which is now extended to Theia as well.
    - NPM production dependencies [CQ #18717](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=18717): Progressing. A few more false-positives were found; responded this morning. Hopefully on the verge of being license_certified.
+ - Next release on Thursday, March 28th.  
 
 
 # Minutes, 2019-03-19
