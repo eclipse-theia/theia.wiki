@@ -8,7 +8,8 @@ Use 4 spaces per indentation
 * Use camelCase for `property` names and `local variables`
 * Use whole words in names when possible
 * Use lower case, dash-separated file names (e.g. `document-provider.ts`)
-* Name files after the main Type it exports
+* Name files after the main Type it exports to easy file search by a type name
+* Give unique names to types and files to avoid duplicate records in file and type search
 * Add architectural types to the file name separated by a dot. (e.g. `file-navigator.plugin.ts`) 
 * Do not use "_" as a prefix for private properties, exceptions:
   * you want to expose a property through get/set and use underscore for the internal field
