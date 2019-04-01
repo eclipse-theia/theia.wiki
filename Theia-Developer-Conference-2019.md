@@ -25,7 +25,7 @@ Submit an abstract for a [presentation](https://docs.google.com/forms/d/1EpFRHG1
 
 
 ## About us
-This conference is organized by some of companies that are contributing the most actively to the Theia platform:
+This conference is organized by companies that are among the most active, contributing to the Theia platform and eco-system:
  - [Ericsson](https://www.ericsson.com/en)
  - [Red Hat](https://www.redhat.com/en)
  - [TypeFox](https://typefox.io/)
