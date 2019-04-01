@@ -1,7 +1,7 @@
 # Theia Developer Conference 
 This is Work-in-progress. A web page is being setup that will have more in-dept information about the conference; this here is just a minimal place-holder, in the meantime.
 
-Do you have an idea for the conference that you'd like to present? See the [Call for content](#Call-for-content) section below.
+Do you have an idea for a talk, that you'd like to present at the conference? See the [Call for content](#Call-for-content) section below.
 
 ## What?
 We’d like to invite you to an in-depth Theia event, where Theia is the central meat and bones. There will be the expected traditional presentations about "core" Theia subjects, but also [unconference-type](https://en.wikipedia.org/wiki/Unconference) discussions. 
