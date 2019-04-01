@@ -21,7 +21,7 @@ Cost: Free
 TDB
 
 ## Call for content
-Submit an abstract for a [presentation](https://docs.google.com/forms/d/1EpFRHG1duzmQ4I9TbB6hSzYpSBq03FXt3EOKBzmwXwA/edit)
+Submit an abstract for a [presentation](https://docs.google.com/forms/d/1EpFRHG1duzmQ4I9TbB6hSzYpSBq03FXt3EOKBzmwXwA)
 
 
 ## About us
