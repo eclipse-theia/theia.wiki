@@ -9,6 +9,15 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-03-26
+ - Eclipse Foundation move / IP: We received the Eclipse Foundation proposal to lower our project's time spent on registering CQs for production NPM dependencies: "ECD Theia Intellectual Property Clearance Approach (Experimental)". 
+   - In short is seems to suggest that we would analyse new/updated 3rd party dependencies ourselves, using suggested tools and the Foundation's acceptable licenses white-list. 
+   - Note: It looks like the suggested "self-analysis" tool concerns itself only with dependencies that have changed, contrary to the previous "full scan every time" method. So it will be important to do it every time.
+   - CQs for things other than 3rd party dependencies are un-affected. i.e. Still need CQs for e.g. external contribution >= 1000 LoC, for copied code from another project, ...
+   - I am giving the suggested tools a try; will report back and update our related [wiki](https://github.com/theia-ide/theia/wiki/Registering-CQs) page. 
+ - CQs for built-in VS Code extensions? (Anton, Florent, Thomas). [Issue](https://github.com/theia-ide/theia/issues/3956)
+ - ...
+
+# Minutes, 2019-03-26
 note: Until the end of the month, the meetings will be 1h later than usual in North America (we went to daylight saving before Europe). 
 
  - Anton: simplify API docs generation
