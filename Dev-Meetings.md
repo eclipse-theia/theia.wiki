@@ -16,6 +16,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - CQs for things other than 3rd party dependencies are un-affected. i.e. Still need CQs for e.g. external contribution >= 1000 LoC, for copied code from another project, ...
    - I am giving the suggested tools a try; will report back and update our related [wiki](https://github.com/theia-ide/theia/wiki/Registering-CQs) page. 
  - CQs for built-in VS Code extensions? (Anton, Florent, Thomas). [Issue](https://github.com/theia-ide/theia/issues/3956)
+   - Thomas confirms this is time-critical for Red Hat; CQs can take a while to sort-out, so it would be better not to wait too much
  - ...
 
 # Minutes, 2019-03-26
