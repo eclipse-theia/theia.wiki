@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-04-02
  - Meeting time: [We propose to switch to 2PM UTC starting next week](https://github.com/theia-ide/theia/issues/4786), until October/November when we switch back to "normal time".
+ - Announced the [Call for content](https://spectrum.chat/theia/theiadevcon/call-for-content~833e2d9c-5a92-42b2-ab46-63b33dfc443d) for the upcoming Theia Developer Conference
  - Eclipse Foundation move / IP: We received the Eclipse Foundation proposal to lower our project's time spent on registering CQs for production NPM dependencies: "ECD Theia Intellectual Property Clearance Approach (Experimental)". 
    - In short is seems to suggest that we would analyse new/updated 3rd party dependencies ourselves, using suggested tools and the Foundation's acceptable licenses white-list. 
    - Note: It looks like the suggested "self-analysis" tool concerns itself only with dependencies that have changed, contrary to the previous "full scan every time" method. So it will be important to do it every time.
