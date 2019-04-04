@@ -11,7 +11,7 @@ We’d like to invite you to an in-depth Theia event, where Theia is the central
 ## When/where?
 Dates: June 4th and 5th 2019
 
-Venue: Ericsson HQ, Kista. Access is easy as it is very close to the airport (by taxi or coaches) and Stockholm city (by metro). 
+Venue: Ericsson HQ, Stockholm Sweden. Access is easy as it is very close to the airport (by taxi or coaches) and Stockholm city (by metro). 
 
 Accomodations: TBD
 
