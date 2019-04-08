@@ -34,11 +34,12 @@ src/node/foo.ts
 
 # Case: new or updated NPM production dependency
 
-## [WIP] - Using the new "ECD Theia Intellectual Property Clearance, Approach (Experimental)"
-The foundation has proposed a new process, where we will be able to check for license compatibility of 3rd party dependencies without the need for a CQ. 
+## [WIP] - New "ECD Theia Intellectual Property Clearance, Approach (Experimental)"
+The foundation has proposed a new, less rigid process, where we will be able, in some/most cases, to self-check, for license compatibility of 3rd party dependencies, without the need for a CQ. 
 
-If we are not able to complete the license check on our own or have doubts, we can register a CQ to ask the Foundation's IP team to help. Worst case, we can follow the old process - see [Fallback: old process]() section.
+If we are not able to complete the license check on our own or have doubts, we can register a CQ to ask the Foundation's IP Team for help. Worst case, we can follow the old process - see [Fallback: old process]() section below.
 
+See below for the [ECD Theia Intellectual Property Clearance Approach (Experimental)](https://github.com/theia-ide/theia/wiki/Registering-CQs#ecd-theia-intellectual-property-clearance-approach-experimental), to see the text provided by the Foundation. This can be referred-to for the principles. Here we'll try to apply this, in a practical way. 
 
 ### Tools needed
 [ClearlyDefined](https://clearlydefined.io/workspace) web tool
@@ -67,8 +68,6 @@ In ClearlyDefined, check for the new version of the dependency: type "nsfw" in t
 [ClearlyDefined detailed results for nsfw v1.22](https://clearlydefined.io/definitions/npm/npmjs/-/nsfw/1.2.2)
 
 Conclusion: Looks good!
-
-
 
 
 ## Fallback: old process 
