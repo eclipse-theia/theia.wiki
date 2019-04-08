@@ -32,9 +32,44 @@ LICENSE.txt
 src/node/foo.ts
 ```
 
-
-
 # Case: new or updated NPM production dependency
+
+If it's about an existing dependency being updated to a new version: if we can determine that the update only covers bugfixes (i.e. patchlevel release, versus the version we already use): nothing more to do. 
+
+## [WIP] - Using the new "ECD Theia Intellectual Property Clearance, Approach (Experimental)"
+The foundation has proposed a new process, where we will be able to check for license compatibility of 3rd party dependencies without the need for a CQ. 
+
+If we are not able to complete the license check on our own or have doubts, we can register a CQ to ask the Foundation's IP team to help. Worst case, we can follow the old process - see [Fallback: old process]() section.
+
+### Tools needed
+[ClearlyDefined web tool](https://clearlydefined.io/workspace)
+
+### HOWTO
+At a minimum the new or updated dependency should be checked on its own (vs checking the whole recursive set of production dependencies that also includes the new one). 
+
+Using the `ClearlyDefined` workspace link above, enter the name of your dependency; if recognized there should be an auto-complete, that suggests potentially different versions of that dependency. Chose the one we want to add or update. 
+
+In the "Workspace", the chosen dependency will be listed. On the right side, there are buttons. Click on the magnifier glass (tooltip: "dig into this definition"). In the "Licensed" section, look at fields `Declared` and `Discovered`. 
+
+Verify that all licenses in the fields above are part of Foundation's the approved "Third Party Content Licenses" [list](https://www.eclipse.org/legal/licenses.php#approved). 
+
+If all licenses are approved: Assuming we have no reason to think that this information is incorrect or incomplete, we're done. 
+else: open a CQ and ask for help, about what to do with the non-approved license(s).
+
+### Example
+In a recent example, we switched from `vscode/nsfw v1.0.17` to `Axosoft/nsfw v1.22`. 
+
+In ClearlyDefined, check for the new version of the dependency: type "nsfw" in the text field. Many versions of this package will be suggested, as completions. In this case, select "npm/npmjs/-/nsfw/1.2.2". Then click on the magnifier glass button to see details. In the "Licensed" section: 
+- Declared: MIT
+- Discovered: MIT
+[ClearlyDefined detailed results for nsfw v1.22](https://clearlydefined.io/definitions/npm/npmjs/-/nsfw/1.2.2)
+
+Conclusion: Looks good!
+
+
+
+
+## Fallback: old process 
 
 e.g. a PR adds a new production (i.e. non-"dev-dependency") npm dependency in one of Eclipse Theia's package.json, or updates the version of such a dependency.
 
