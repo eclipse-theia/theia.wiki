@@ -39,7 +39,7 @@ The foundation has proposed a new, less rigid process, where we will be able, in
 
 If we are not able to complete the license check on our own or have doubts, we can register a CQ to ask the Foundation's IP Team for help. Worst case, we can follow the old process - see [Fallback: old process]() section below.
 
-See below for the [ECD Theia Intellectual Property Clearance Approach (Experimental)](https://github.com/theia-ide/theia/wiki/Registering-CQs#ecd-theia-intellectual-property-clearance-approach-experimental), to see the text provided by the Foundation. This can be referred-to for the principles. Here we'll try to apply this, in a practical way. 
+See below for the to see the wording provided by the Foundation: [ECD Theia Intellectual Property Clearance Approach (Experimental)](https://github.com/theia-ide/theia/wiki/Registering-CQs#ecd-theia-intellectual-property-clearance-approach-experimental). This can be referred-to for the principles. Here we'll try to apply this, in a practical way. 
 
 ### Tools needed
 [ClearlyDefined](https://clearlydefined.io/workspace) web tool
