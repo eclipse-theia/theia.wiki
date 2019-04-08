@@ -18,7 +18,7 @@ Note in many (probably most) cases it's not necessary to register a CQ for a con
 Outside of a few simple cases like the one above, many contributions will end-up falling under the "Everything else" blue box on page 1 of the above `.pdf`.
 
 
-# Case: 3rd party project code copied/forked from another project, into Eclipse Theia (maintained by us)
+## Case: 3rd party project code copied/forked from another project, into Eclipse Theia (maintained by us)
 
 Assuming the upstream project is not hosted at the Eclipse Foundation, etc. (see .pdf for details about when it's not necessary to register a CQ) and that the license is an approved one:
 
@@ -43,21 +43,21 @@ LICENSE.txt
 src/node/foo.ts
 ```
 
-# Case: new or updated NPM production dependency
+## Case: new or updated NPM production dependency
 
-## [WIP] - New "ECD Theia Intellectual Property Clearance, Approach (Experimental)"
+### [WIP] - New "ECD Theia Intellectual Property Clearance, Approach (Experimental)"
 The foundation has proposed a new, less rigid process, where we will be able, in some/most cases, to self-check, for license compatibility of 3rd party dependencies, without the need for a CQ. 
 
 If we are not able to complete the license check on our own or have doubts, we can register a CQ to ask the Foundation's IP Team for help. Worst case, we can follow the old process - see [Fallback: old process]() section below.
 
 See below for the to see the wording provided by the Foundation: [ECD Theia Intellectual Property Clearance Approach (Experimental)](https://github.com/theia-ide/theia/wiki/Registering-CQs#ecd-theia-intellectual-property-clearance-approach-experimental). This can be referred-to for the principles. Here we'll try to apply this, in a practical way. 
 
-### Tools needed
+#### Tools needed
 [ClearlyDefined](https://clearlydefined.io/workspace) web tool
 
 Eclipse Foundation approved ["Third Party Content Licenses"](https://www.eclipse.org/legal/licenses.php#approved) list.
 
-### HOWTO
+#### HOWTO
 At a minimum the new or updated dependency should be checked on its own (vs checking the whole recursive set of production dependencies that also includes the new one). 
 
 Using the `ClearlyDefined` workspace link above, enter the name of your dependency; if recognized there should be an auto-complete, that suggests potentially different versions of that dependency. Chose the one we want to add or update. 
@@ -81,7 +81,7 @@ In ClearlyDefined, check for the new version of the dependency: type "nsfw" in t
 Conclusion: Looks good!
 
 
-## Fallback: old process 
+### Fallback: old process 
 
 e.g. a PR adds a new production (i.e. non-"dev-dependency") npm dependency in one of Eclipse Theia's package.json, or updates the version of such a dependency.
 
@@ -143,7 +143,7 @@ tar czvf theia-npm-prod-dependencies.tar.gz ./node_modules $npmlist $DAlist $LSl
 TBD, clarifying this topic with the Eclipse Foundation. We may have a simplified way to do this in the near future. 
 
 
-# Case: new or updated test/build dependency (e.g. devDependencies)
+## Case: new or updated test/build dependency (e.g. devDependencies)
 
 These are dependencies that are not distributed, but used only to build and test our project. They map to the "devDependencies" field in our various `package.json` files.
 
