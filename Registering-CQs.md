@@ -54,7 +54,7 @@ In the "Workspace", the chosen dependency will be listed. On the right side, the
 Verify that all licenses in the fields above are part of Foundation's the approved "Third Party Content Licenses" [list](https://www.eclipse.org/legal/licenses.php#approved). 
 
 If all licenses are approved: Assuming we have no reason to think that this information is incorrect or incomplete, we're done. 
-else: open a CQ and ask for help, about what to do with the non-approved license(s).
+else: open a CQ and ask for help, about what to do with the non-approved license(s) or other issue(es) noticed.
 
 ### Example
 In a recent example, we switched from `vscode/nsfw v1.0.17` to `Axosoft/nsfw v1.22`. 
