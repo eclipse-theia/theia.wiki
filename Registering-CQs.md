@@ -1,3 +1,14 @@
+##### Shortcuts
+I want to...
+
+[Borrow some code from another project, for us to maintain](#case-3rd-party-project-code-copiedforked-from-another-project-into-eclipse-theia-maintained-by-us)  
+[Add or update a production dependency](#case-new-or-updated-npm-production-dependency)  
+[Add a test or build dependency](#case-new-or-updated-testbuild-dependency-eg-devdependencies)  
+
+
+
+# Dealing with Intellectual Property
+
 This is an effort to have a central place to guide committers who need to register CQs for the project, instead of having these instructions in some PR. There are many cases to cover, and the goal is not to re-write the Eclipse Foundation documentation on this subject. Consult the `.pdf` below to confirm in which scenario a specific case falls under.
 
 [Eclipse Foundation Legal Process Poster(.pdf)](https://www.eclipse.org/legal/EclipseLegalProcessPoster.pdf)
