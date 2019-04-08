@@ -39,6 +39,7 @@ The foundation has proposed a new process, where we will be able to check for li
 
 If we are not able to complete the license check on our own or have doubts, we can register a CQ to ask the Foundation's IP team to help. Worst case, we can follow the old process - see [Fallback: old process]() section.
 
+
 ### Tools needed
 [ClearlyDefined](https://clearlydefined.io/workspace) web tool
 
@@ -167,3 +168,40 @@ version: <version> and later versions
 
 Such CQs registered so far: 
  - https://dev.eclipse.org/ipzilla/show_bug.cgi?id=18832
+
+
+
+# References
+
+## ECD Theia Intellectual Property Clearance Approach (Experimental)
+
+### Project Licensed Content
+
+CQs required based on Due Diligence Process  (contributions >1K LOCS, Content to move to Eclipse, Initial Contributions, etc.)
+
+### Third Party Content (Modified)
+
+Modifications are performed under the third party license; CQ required.
+
+### Third Party Dependencies (Non-Modified)
+
+The Project will use tooling to run and analyze the applicable license(s) of third party content required for project releases.  The applicable license(s) must conform to the White List as per [1].
+
+Should the project be unclear of applicable licensing and/or the license is not contained in the White List, the project will raise an IP Request (CQ) seeking assistance from the IP Team.  
+
+Please note “No Assertion” and/or “Unknown” license information is not sufficient license terms.  Further, WTFPL will be distributed subject to the MIT.
+
+The project must perform this exercise each time a new dependency is introduced and/or when the dependency version rev is greater than a service revision.  The project may use the output of Yarn Lock, package-lock.json, npm-shrinkwarp.json to confirm applicable licensing of javascript third party content.  Package-lock.json and npm-shrinkwrap.json may be used in conjunction with ClearyDefined [2].  For non javascript content, the project may use scan code [3].
+
+### PRIOR TO RELEASE:
+
+The project will enter necessary CQs to receive final IP clearance prior to a project release.  This clearance will be a gate to releases.
+
+
+[1] https://www.eclipse.org/legal/licenses.php#approved
+
+[2] https://clearlydefined.io/workspace
+
+[3] https://github.com/nexB/scancode-toolkit
+
+```
