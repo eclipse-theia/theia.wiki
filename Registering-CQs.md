@@ -34,8 +34,6 @@ src/node/foo.ts
 
 # Case: new or updated NPM production dependency
 
-If it's about an existing dependency being updated to a new version: if we can determine that the update only covers bugfixes (i.e. patchlevel release, versus the version we already use): nothing more to do. 
-
 ## [WIP] - Using the new "ECD Theia Intellectual Property Clearance, Approach (Experimental)"
 The foundation has proposed a new process, where we will be able to check for license compatibility of 3rd party dependencies without the need for a CQ. 
 
