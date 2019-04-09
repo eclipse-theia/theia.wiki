@@ -8,7 +8,16 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-04-02
+# Agenda, 2019-04-09
+note: the meeting is now at 2PM UTC
+
+- Eclipse IP / Move:
+  - [CQ #19512](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512), about confirming license compatibility for our [built-in VS Code extensions](https://github.com/theia-ide/vscode-builtin-extensions), is `license_certified`.
+  - Here is the new high-level approach, proposed by the Foundation, on how to deal with IP clearance for our project. The interesting change is for the non-modified Third-Party dependencies: [ECD Theia Intellectual Property Clearance Approach (Experimental)](https://github.com/theia-ide/theia/wiki/Registering-CQs#ecd-theia-intellectual-property-clearance-approach-experimental). 
+
+
+
+# Minutes, 2019-04-02
  - Meeting time: [We propose to switch to 2PM UTC starting next week](https://github.com/theia-ide/theia/issues/4786), until October/November when we switch back to "normal time".
  - Announced the [Call for content](https://spectrum.chat/theia/theiadevcon/call-for-content~833e2d9c-5a92-42b2-ab46-63b33dfc443d) for the upcoming Theia Developer Conference
  - Eclipse Foundation move / IP: We received the Eclipse Foundation proposal to lower our project's time spent on registering CQs for production NPM dependencies: "ECD Theia Intellectual Property Clearance Approach (Experimental)". 
