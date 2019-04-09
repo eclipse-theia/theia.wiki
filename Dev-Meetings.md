@@ -11,6 +11,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-04-09
 note: the meeting is now at 2PM UTC
 
+- Uni Sayo has been elected as committer!
 - Eclipse IP / Move:
   - [CQ #19512](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512), about confirming license compatibility for our [built-in VS Code extensions](https://github.com/theia-ide/vscode-builtin-extensions), is `license_certified`.
   - Here is the new high-level approach, proposed by the Foundation, on how to deal with IP clearance for our project. The interesting change is for the non-modified Third-Party dependencies: [ECD Theia Intellectual Property Clearance Approach (Experimental)](https://github.com/theia-ide/theia/wiki/Registering-CQs#ecd-theia-intellectual-property-clearance-approach-experimental). 
