@@ -16,4 +16,4 @@
   - always check your expectations with what VS Code does
 - check browser console and server logs for errors and warnings. If there are some, mention them in the issue as well
 
-<sup>1</sup>Alternatively, you can use the command "Deploy plugin by id" from the command palette. When asked for a parameter, enter the following: "vscode:extension/<exension id>". "<extension id> stands for the "Unique Identifiere" from the extension homepage in the VS Code Marketplace.
+<sup>1</sup>Alternatively, you can use the command "Deploy plugin by id" from the command palette. When asked for a parameter, enter the following: ```vscode:extension/<exension id>```. "\<extension id\>" stands for the "Unique Identifier" from the extension homepage in the VS Code Marketplace.
