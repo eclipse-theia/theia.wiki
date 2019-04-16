@@ -8,7 +8,17 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-04-09
+# Agenda, 2019-04-16
+ - Eclipse IP / Move:
+   - New development about [CQ #19512](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512), about confirming license compatibility for our [built-in VS Code extensions](https://github.com/theia-ide/vscode-builtin-extensions): we noticed an LGPL-licensed library is used as a dev-dependency by the built-in `git VS Code` extension. So this CQ back to being under analysis. 
+   - new Foundation-proposed process for `License Certification` of `production dependencies`: I (Marc) had a hands-on session with Sharon about using the [ClearlyDefined web tool](https://clearlydefined.io/workspace) to do our own License Certification. It's relatively quick and painless, and in case of doubt we can ask for help. 
+      - The idea is that we would use this tool, whenever we have a new or updated production dependency, to try and catch suspicious licenses being pulled-in. One week before a release, we would fill-in the Foundation's "paperwork" and they would also check for anything we missed.
+      - Hopefully they have time to finish their checks before the release date, but if not we can still proceed, but with the (small, managed) risk of needing to take action if we missed something.
+      - `I think it would be good to have a volunteer or two, from the group of committers, that can ramp-up about this tool/process, with my help, so that I do not become the bottleneck. Maybe Florent would be a good candidate?`
+
+
+
+# Minutes, 2019-04-09
 note: the meeting is now at 2PM UTC
 
 - Uni Sayo has been elected as committer!
