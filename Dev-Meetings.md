@@ -11,11 +11,14 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-04-16
  - Eclipse IP / Move:
    - New development about [CQ #19512](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512), about confirming license compatibility for our [built-in VS Code extensions](https://github.com/theia-ide/vscode-builtin-extensions): we noticed an LGPL-licensed library is used as a dev-dependency by the [built-in git VS Code](https://www.npmjs.com/package/@theia/vscode-builtin-git) extension. So this CQ back to being under analysis. More related info [here](https://github.com/theia-ide/theia/issues/3956#issuecomment-481786164) and below.
+     - We do not, at this time, reference these built-in extensions from the Theia repo, so this does not yet affect our project. However it will affects Che and potentially other projects under the Foundation, that will need the built-in extensions to be `license_certified` before they are allowed to use them. So it would be good to have someone from Red Hat be involved as well.
    - new Foundation-proposed process for `License Certification` of `production dependencies`: I (Marc) had a hands-on session with Sharon about using the [ClearlyDefined web tool](https://clearlydefined.io/workspace) to do our own License Certification. It's relatively quick and painless, and in case of doubt we can ask for help. 
       - The idea is that we would use this tool, whenever we have a new or updated production dependency, to try and catch suspicious licenses being pulled-in. One week before a release, we would fill-in the Foundation's "paperwork" and they would also check for anything we missed.
       - Hopefully they have time to finish their checks before the release date, but if not we can still proceed, but with the (small, managed) risk of needing to take action if we missed something.
-      - `I think it would be good to have a volunteer or two, from the group of committers, that can ramp-up about this tool/process, with my help, so that I do not become the bottleneck. Maybe Florent would be a good candidate?`
+      - `I think it would be good to have a volunteer or two, from the group of committers, that can ramp-up about this tool/process, with my help, so that I do not become the bottleneck. Maybe Florent would be a good candidate?` 
+        - `Florent and Sven volunteered!`
    - The move of our main repo to an Eclipse-Foundation controlled GH Org: was briefly discussed with Sharon and Wayne. We can go ahead when we want, but we should give a bit of a heads-up to the repo's users, that will need to take action after the move (new repo with all new SHAs). We should also confirm before that we are satisfied that the new License Certification process is good/light enough not to be an huge impediment. Shall we go ahead? Maybe "soak" the new process for this month first?
+     - no objection to the plan to try the new "self-license-certification" process for a month or so and schedule the move soon after the May release.
 
 
 # Minutes, 2019-04-09
