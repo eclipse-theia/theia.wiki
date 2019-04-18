@@ -19,6 +19,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
         - `Florent and Sven volunteered!`
    - The move of our main repo to an Eclipse-Foundation controlled GH Org: was briefly discussed with Sharon and Wayne. We can go ahead when we want, but we should give a bit of a heads-up to the repo's users, that will need to take action after the move (new repo with all new SHAs). We should also confirm before that we are satisfied that the new License Certification process is good/light enough not to be an huge impediment. Shall we go ahead? Maybe "soak" the new process for this month first?
      - no objection to the plan to try the new "self-license-certification" process for a month or so and schedule the move soon after the May release.
+     - Q: why do we need to collapse the repo's history when moving to the Foundation? A: (Marc's interpretation) The Foundation analysed our repo at a specific point (tag: eclipse_initial). There might be some unwanted content/licenses before that point and so it would be a risk to keep that history. The "collapse" will affect the commits from the initial one in the repo up-until the commit with `eclipse_initial` tag: all of these will be squashed into a single commit. Every commit after that point will be kept but will change SHA.
+     - more details [here](https://wiki.eclipse.org/Social_Coding/Hosting_a_Project_at_GitHub#Collapsing_History) and [here](https://wiki.eclipse.org/GitHub)
 
 
 # Minutes, 2019-04-09
