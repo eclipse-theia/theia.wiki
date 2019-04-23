@@ -8,7 +8,13 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-04-16
+# Agenda, 2019-04-23
+ - `0.6.0` release: I (Marc) started with the [paperwork](https://projects.eclipse.org/projects/ecd.theia/releases/0.6.0) too late for our usual "last Thursday of the month" release. Aiming for Tuesday April 30th instead, though I had to set May 1st as the official date for the tool to accept (1 week hardcoded period for release reviews).
+ - Eclipse IP / Move: 
+   - [CQ #19512](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512), about confirming license compatibility for our [built-in VS Code extensions](https://github.com/theia-ide/vscode-builtin-extensions): I received no feedback from Red Hat about the preferred way forward. Technically this CQ does not need to be resolved immediately or before the monthly release since this content is not yet used. We can put it on ice until it's needed by someone. 
+ - Reminder:  `New or updated 3rd party production dependencies`: we no longer need CQs for most cases, but there is still an analysis to be done. Please ping me (`@marcdumais-work`) in the PR and wait for feedback before merging (should not delay for long vs a CQ).
+
+# Minutes, 2019-04-16
  - Eclipse IP / Move:
    - New development about [CQ #19512](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512), about confirming license compatibility for our [built-in VS Code extensions](https://github.com/theia-ide/vscode-builtin-extensions): we noticed an LGPL-licensed library is used as a dev-dependency by the [built-in git VS Code](https://www.npmjs.com/package/@theia/vscode-builtin-git) extension. So this CQ back to being under analysis. More related info [here](https://github.com/theia-ide/theia/issues/3956#issuecomment-481786164) and below.
      - We do not, at this time, reference these built-in extensions from the Theia repo, so this does not yet affect our project. However it will affects Che and potentially other projects under the Foundation, that will need the built-in extensions to be `license_certified` before they are allowed to use them. So it would be good to have someone from Red Hat be involved as well.
