@@ -13,17 +13,17 @@ This is an effort to have a central place to guide committers who need to regist
 
 [Eclipse Foundation Legal Process Poster(.pdf)](https://www.eclipse.org/legal/EclipseLegalProcessPoster.pdf)
 
-Note in many (probably most) cases it's not necessary to register a CQ for a contribution/PR; e.g. completely original content written by a committer or someone from the same company, containing no cryptography, the whole thing being under the project's license and introducing no new dependencies (prereq or workswith).
+Note in many (probably most) cases it's not necessary to register a CQ for a contribution/PR; e.g. completely original content written by a committer or someone from the same company, containing no cryptography, the whole thing being under the project's licence and introducing no new dependencies (prereq or workswith).
 
 Outside of a few simple cases like the one above, many contributions will end-up falling under the "Everything else" blue box on page 1 of the above `.pdf`.
 
 
 ## Case: 3rd party project code copied/forked from another project, into Eclipse Theia (maintained by us)
 
-Assuming the upstream project is not hosted at the Eclipse Foundation, etc. (see .pdf for details about when it's not necessary to register a CQ) and that the license is an approved one:
+Assuming the upstream project is not hosted at the Eclipse Foundation, etc. (see .pdf for details about when it's not necessary to register a CQ) and that the licence is an approved one:
 
 This case corresponds to this, from the PDF:
-  - Page 2 -> Everything else -> project is not Eclipse Foundation one -> license is approved (EPL1, Apache2, ...).
+  - Page 2 -> Everything else -> project is not Eclipse Foundation one -> licence is approved (EPL1, Apache2, ...).
  
 ![image](https://user-images.githubusercontent.com/25749063/48223505-3aa69d80-e365-11e8-8efb-0730dd16717d.png)
 
@@ -37,25 +37,25 @@ This case corresponds to this, from the PDF:
   - contribution record: URL of the upstream repo we copied from
  - Authors: original authors if known. e.g. paste one copyright notice
 5) Click continue and submit CQ
-6) We then need to attach the copied code (from original project) to the CQ, as a zip or tar archive. It should contain only the copied file(s) as well as file(s) containing potentially relevant license info. e.g. if we copied file `foo.ts` from directory `src/node` and there is not relevant license-related file in `src`, we could create the following archive to attach to the PR:
+6) We then need to attach the copied code (from original project) to the CQ, as a zip or tar archive. It should contain only the copied file(s) as well as file(s) containing potentially relevant licence info. e.g. if we copied file `foo.ts` from directory `src/node` and there is not relevant licence-related file in `src`, we could create the following archive to attach to the PR:
 ```
-LICENSE.txt
+licence.txt
 src/node/foo.ts
 ```
 
 ## Case: new or updated NPM production dependency
 
 ### [WIP] - New "ECD Theia Intellectual Property Clearance, Approach (Experimental)"
-The foundation has proposed a new, less rigid process, where we will be able, in some/most cases, to self-check, for license compatibility of 3rd party dependencies, without the need for a CQ. 
+The foundation has proposed a new, less rigid process, where we will be able, in some/most cases, to self-check, for licence compatibility of 3rd party dependencies, without the need for a CQ. 
 
-If we are not able to complete the license check on our own or have doubts, we can register a CQ to ask the Foundation's IP Team for help. Worst case, we can follow the old process - see [Fallback: old process]() section below.
+If we are not able to complete the licence check on our own or have doubts, we can register a CQ to ask the Foundation's IP Team for help. Worst case, we can follow the old process - see [Fallback: old process]() section below.
 
 See below for the to see the wording provided by the Foundation: [ECD Theia Intellectual Property Clearance Approach (Experimental)](https://github.com/theia-ide/theia/wiki/Registering-CQs#ecd-theia-intellectual-property-clearance-approach-experimental). This can be referred-to for the principles. Here we'll try to apply this, in a practical way. 
 
 #### Tools needed
 [ClearlyDefined](https://clearlydefined.io/workspace) web tool
 
-Eclipse Foundation approved ["Third Party Content Licenses"](https://www.eclipse.org/legal/licenses.php#approved) list.
+Eclipse Foundation approved ["Third Party Content licences"](https://www.eclipse.org/legal/licences.php#approved) list.
 
 [synp](https://www.npmjs.com/package/synp): tool used to create a `package-lock.json`, needed by `ClearlyDefined`, from our `yarn.lock`:
 ```
@@ -63,21 +63,96 @@ npm install -g synp
 ```
 
 #### HOWTO
+
+1) Quick assessment considering only one or a few new/updated production dependencies in isolation
+
+mkdir /tmp/a; cd /tmp/a
+npm init -y
+npm install getmac@1.4.6 --save-dep
+rm -rf node_modules/ package-lock.json
+yarn install --production
+synp -s yarn.lock 
+
+2) Deeper assessment considering the whole repo's production dependencies
+In this case we consider the new/updated dependency(ies), along with all others in the whole repo. 
+
+Starting with the baseline (e.g. PR) to analyse, we want to install production dependencies for the repo and generate a `package-lock.json` from our `yarn.lock`. For example, taken from a recent PR:
+
+```
+# Checkout PR
+git checkout --track upstream/env-methods
+
+# clean state
+git clean -fdx
+
+# install only prod dependencies
+yarn install --production
+
+# create package-lock.json from yarn.lock, required by ClearlyDefined
+synp -s yarn.lock
+```
+
+3) Analyse packages licences
+
+Using a file explorer, drag-and-drop the generated `package-lock.json` into the [ClearlyDefined workspace](https://clearlydefined.io/workspace). Sort packages by licence:
+
+![clearlydefined - start-with-package-lock-json](https://user-images.githubusercontent.com/25749063/56672265-2260db80-6684-11e9-9f97-d4db5b353a18.gif)
+
+Going down the list, check the licence of all packages against the Foundation's approved list
+A few quick rules-of-thumb, when encountering a mix of licences for a given component:
+  - a "mix" of approved licences is ok: e.g. MIT AND Apache 2
+  - an approved licence "OR" and non-approved one is also ok. e.g. GPL2 or MIT
+  - an approved licence "AND" a non-approved one is NOT OK. e.g.  GPL2 AND MIT
+
+![clearlydefined-checking-licences](https://user-images.githubusercontent.com/25749063/56673194-d31baa80-6685-11e9-811e-71958ba3409a.gif)
+
+Special case: licence reported as "NOASSERTION": 
+Towards the end of the list, there might be some components reported having licence "NOASSERTION". This means we need to dig a bit deeper to find the applicable licence(s) ourselves. For each "NOASSERTION", do: 
+- on ClearlyDefined, click on the component's version to open the NPM page for it and note if a licence is reported there (coming from package.json)
+  - click on the "github" link to be taken to the component's GH repo. 
+     - check for a licencE file: Note any licence declared there
+     - check the README for licence info: Note any licence mentioned there
+     - If still not sure, check some source code files: Note any licence mentioned there
+
+Let's see some live examples:
+
+Package: `error 7.0.2` :
+
+![clearlydefined-noassert-investigation-error-2](https://user-images.githubusercontent.com/25749063/56680129-a15e1000-6694-11e9-8ea1-e2f3e7404928.gif)
+
+
+Package: `regenerator-transform 0.10.1` :
+
+![clearlydefined-noassert-investigation-regenerator-transform](https://user-images.githubusercontent.com/25749063/56679371-e97c3300-6692-11e9-9f59-98195e7e579e.gif)
+
+
+Package: `string-template 0.2.1` :
+
+![clearlydefined-noassert-investigation-string-template](https://user-images.githubusercontent.com/25749063/56679565-5f809a00-6693-11e9-8eba-94959cf46e2b.gif)
+
+
+Package: `umd-compat-loader 2.1.1` :
+
+![clearlydefined-noassert-investigation-umd-compat-loader](https://user-images.githubusercontent.com/25749063/56679832-f51c2980-6693-11e9-8e9d-ab401044e834.gif)
+
+
+
+---------------
 At a minimum the new or updated dependency should be checked on its own (vs checking the whole recursive set of production dependencies that also includes the new one). 
 
 Using the `ClearlyDefined` workspace link above, enter the name of your dependency; if recognized there should be an auto-complete, that suggests potentially different versions of that dependency. Chose the one we want to add or update. 
 
-In the "Workspace", the chosen dependency will be listed. On the right side, there are buttons. Click on the magnifier glass (tooltip: "dig into this definition"). In the "Licensed" section, look at fields `Declared` and `Discovered`. 
+In the "Workspace", the chosen dependency will be listed. On the right side, there are buttons. Click on the magnifier glass (tooltip: "dig into this definition"). In the "licenced" section, look at fields `Declared` and `Discovered`. 
 
-Verify that all licenses in the fields above are part of Foundation's the approved ["Third Party Content Licenses"](https://www.eclipse.org/legal/licenses.php#approved) list. 
+Verify that all licences in the fields above are part of Foundation's the approved ["Third Party Content licences"](https://www.eclipse.org/legal/licences.php#approved) list. 
 
-If all licenses are approved: Assuming we have no reason to think that this information is incorrect or incomplete, we're done. 
-else: open a CQ and ask for help, about what to do with the non-approved license(s) or other issue(es) noticed.
+If all licences are approved: Assuming we have no reason to think that this information is incorrect or incomplete, we're done. 
+else: open a CQ and ask for help, about what to do with the non-approved licence(s) or other issue(es) noticed.
 
 ### Example
 In a recent example, we switched from `vscode/nsfw v1.0.17` to `Axosoft/nsfw v1.22`. 
 
-In ClearlyDefined, check for the new version of the dependency: type "nsfw" in the text field. Many versions of this package will be suggested, as completions. In this case, select "npm/npmjs/-/nsfw/1.2.2". Then click on the magnifier glass button to see details. In the "Licensed" section: 
+In ClearlyDefined, check for the new version of the dependency: type "nsfw" in the text field. Many versions of this package will be suggested, as completions. In this case, select "npm/npmjs/-/nsfw/1.2.2". Then click on the magnifier glass button to see details. In the "licenced" section: 
 - Declared: MIT
 - Discovered: MIT
 
@@ -90,7 +165,7 @@ Conclusion: Looks good!
 
 e.g. a PR adds a new production (i.e. non-"dev-dependency") npm dependency in one of Eclipse Theia's package.json, or updates the version of such a dependency.
 
-Current Way: for production/runtime dependencies, it's necessary to analyse license compatibility of the dependencies themselves (as defined in our various package.json files) and as well as their own recursive runtime dependencies. 
+Current Way: for production/runtime dependencies, it's necessary to analyse licence compatibility of the dependencies themselves (as defined in our various package.json files) and as well as their own recursive runtime dependencies. 
 
 1) navigate to our [project page](https://projects.eclipse.org/projects/ecd.theia) and log-in
 2) On the right side of the page, under "Intellectual Property", chose "Create a Contribution Questionnaire"
@@ -101,8 +176,8 @@ Current Way: for production/runtime dependencies, it's necessary to analyse lice
   - Due Diligence Type: `Type A`
   - description: `This is a request for all of the production node.js/NPM dependencies for Eclipse Theia`
   - cryptography: `A few of the npm dependencies look like they might be cryptography-related: bcrypt-pbkdf,crypt, cryptiles,crypto-browserify,crypto-random-string,https-browserify`
-  - License: `--- Other Licenses ---`
-  - Other Licenses: `MIT AND BSD-3-Clause AND ISC AND Apache-2.0 AND BSD-2-Clause
+  - licence: `--- Other licences ---`
+  - Other licences: `MIT AND BSD-3-Clause AND ISC AND Apache-2.0 AND BSD-2-Clause
 AND Zlib AND X11 AND (BSD-3-Clause OR AFL-2.1) AND CC-By-4.0 AND CC`
   - Distribution: `Both Source and Binary`
   - Modified: `Unmodified (Usual Case)`
@@ -169,11 +244,11 @@ More info [here](https://wiki.eclipse.org/Development_Resources/IP/Test_and_Buil
 ```
 name: <dev-dependency name>
 url: <repo URL>
-license: <license>
+licence: <licence>
 version: <version> and later versions
 ```
   - Cryptography: answer depending on case
-  - License: dependencies license(s). if more than 1, chose "Other Licenses" and list them in the next field.
+  - licence: dependencies licence(s). if more than 1, chose "Other licences" and list them in the next field.
   - Distribution: "both source and binary"? 
   - Modified: Unmodified
 
@@ -190,30 +265,30 @@ Such CQs registered so far:
 
 ## ECD Theia Intellectual Property Clearance Approach (Experimental)
 
-### Project Licensed Content
+### Project licenced Content
 
 CQs required based on Due Diligence Process  (contributions >1K LOCS, Content to move to Eclipse, Initial Contributions, etc.)
 
 ### Third Party Content (Modified)
 
-Modifications are performed under the third party license; CQ required.
+Modifications are performed under the third party licence; CQ required.
 
 ### Third Party Dependencies (Non-Modified)
 
-The Project will use tooling to run and analyze the applicable license(s) of third party content required for project releases.  The applicable license(s) must conform to the White List as per [1].
+The Project will use tooling to run and analyze the applicable licence(s) of third party content required for project releases.  The applicable licence(s) must conform to the White List as per [1].
 
-Should the project be unclear of applicable licensing and/or the license is not contained in the White List, the project will raise an IP Request (CQ) seeking assistance from the IP Team.  
+Should the project be unclear of applicable licencing and/or the licence is not contained in the White List, the project will raise an IP Request (CQ) seeking assistance from the IP Team.  
 
-Please note “No Assertion” and/or “Unknown” license information is not sufficient license terms.  Further, WTFPL will be distributed subject to the MIT.
+Please note “No Assertion” and/or “Unknown” licence information is not sufficient licence terms.  Further, WTFPL will be distributed subject to the MIT.
 
-The project must perform this exercise each time a new dependency is introduced and/or when the dependency version rev is greater than a service revision.  The project may use the output of Yarn Lock, package-lock.json, npm-shrinkwarp.json to confirm applicable licensing of javascript third party content.  Package-lock.json and npm-shrinkwrap.json may be used in conjunction with ClearyDefined [2].  For non javascript content, the project may use scan code [3].
+The project must perform this exercise each time a new dependency is introduced and/or when the dependency version rev is greater than a service revision.  The project may use the output of Yarn Lock, package-lock.json, npm-shrinkwarp.json to confirm applicable licencing of javascript third party content.  Package-lock.json and npm-shrinkwrap.json may be used in conjunction with ClearyDefined [2].  For non javascript content, the project may use scan code [3].
 
 ### PRIOR TO RELEASE:
 
 The project will enter necessary CQs to receive final IP clearance prior to a project release.  This clearance will be a gate to releases.
 
 
-[1] https://www.eclipse.org/legal/licenses.php#approved
+[1] https://www.eclipse.org/legal/licences.php#approved
 
 [2] https://clearlydefined.io/workspace
 
