@@ -66,12 +66,14 @@ npm install -g synp
 
 1) Quick assessment considering only one or a few new/updated production dependencies in isolation
 
+```
 mkdir /tmp/a; cd /tmp/a
 npm init -y
 npm install getmac@1.4.6 --save-dep
 rm -rf node_modules/ package-lock.json
 yarn install --production
 synp -s yarn.lock 
+```
 
 2) Deeper assessment considering the whole repo's production dependencies
 In this case we consider the new/updated dependency(ies), along with all others in the whole repo. 
@@ -98,7 +100,7 @@ Using a file explorer, drag-and-drop the generated `package-lock.json` into the 
 
 ![clearlydefined - start-with-package-lock-json](https://user-images.githubusercontent.com/25749063/56672265-2260db80-6684-11e9-9f97-d4db5b353a18.gif)
 
-Going down the list, check the license of all packages against the Foundation's approved list
+Going down the list, check the license of all packages against the Foundation's approved list. 
 A few quick rules-of-thumb, when encountering a mix of licenses for a given component:
   - a "mix" of approved licenses is ok: e.g. MIT AND Apache 2
   - an approved license "OR" and non-approved one is also ok. e.g. GPL2 or MIT
