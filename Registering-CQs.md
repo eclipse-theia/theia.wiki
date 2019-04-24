@@ -66,6 +66,7 @@ npm install -g synp
 
 1) Quick assessment considering only one or a few new/updated production dependencies in isolation
 
+Here's an example where `getmac@1.4.6` was added as a dependency
 ```
 mkdir /tmp/a; cd /tmp/a
 npm init -y
@@ -74,6 +75,7 @@ rm -rf node_modules/ package-lock.json
 yarn install --production
 synp -s yarn.lock 
 ```
+Then proceed to `step 3` below, with the analysis of the obtained `package-lock.json`
 
 2) Deeper assessment considering the whole repo's production dependencies
 In this case we consider the new/updated dependency(ies), along with all others in the whole repo. 
