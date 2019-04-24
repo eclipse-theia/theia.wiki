@@ -57,6 +57,11 @@ See below for the to see the wording provided by the Foundation: [ECD Theia Inte
 
 Eclipse Foundation approved ["Third Party Content Licenses"](https://www.eclipse.org/legal/licenses.php#approved) list.
 
+[synp](https://www.npmjs.com/package/synp): tool used to create a `package-lock.json`, needed by `ClearlyDefined`, from our `yarn.lock`:
+```
+npm install -g synp
+```
+
 #### HOWTO
 At a minimum the new or updated dependency should be checked on its own (vs checking the whole recursive set of production dependencies that also includes the new one). 
 
