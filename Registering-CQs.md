@@ -64,7 +64,7 @@ npm install -g synp
 
 #### HOWTO
 
-1) Quick assessment considering only one or a few new/updated production dependencies in isolation
+1) Quick assessment considering only one or a few new/updated production dependencies + their own dependencies, in isolation from Theia
 
 Here's an example where `getmac@1.4.6` was added as a dependency
 ```
@@ -95,6 +95,7 @@ yarn install --production
 # create package-lock.json from yarn.lock, required by ClearlyDefined
 synp -s yarn.lock
 ```
+Then proceed to `step 3` below, with the analysis of the obtained `package-lock.json`
 
 3) Analyse packages licenses
 
