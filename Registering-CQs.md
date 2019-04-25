@@ -112,7 +112,7 @@ A few quick rules-of-thumb, when encountering a mix of licenses for a given comp
 ![clearlydefined-checking-licenses](https://user-images.githubusercontent.com/25749063/56673194-d31baa80-6685-11e9-811e-71958ba3409a.gif)
 
 Special case: license reported as "NOASSERTION": 
-Towards the end of the list, there might be some packages reported having license "NOASSERTION". This means the license is undetermined and that we need to dig a bit deeper to find the applicable license(s) ourselves. 
+Towards the end of the sorted list, there might be some packages reported having license "NOASSERTION". This means the license is undetermined and that we need to dig a bit deeper to find the applicable license(s) ourselves. 
 
 To make our life easier, we have this [spreadsheet](https://docs.google.com/spreadsheets/d/1MkyBBn_yzn92FSJid1Y8kpTmDMd0p7tBAm-cMLYM_xo/), where we can document "NOASSERTION" packages that we have investigated in the past. So check there, and if a "NOASSERTION" package of the same name and version is already investigated, you can re-use the conclusion. Else proceed with the checks below and add this new package/version to the spreadsheet.
 
