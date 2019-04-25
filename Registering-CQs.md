@@ -105,20 +105,26 @@ Using a file explorer, drag-and-drop the generated `package-lock.json` into the 
 
 Going down the list, check the license of all packages against the Foundation's approved list. 
 A few quick rules-of-thumb, when encountering a mix of licenses for a given component:
-  - a "mix" of approved licenses is ok: e.g. MIT AND Apache 2
+  - a "mix" of approved licenses is ok: e.g. (MIT AND Apache 2), (MIT OR Apache 2)
   - an approved license "OR" and non-approved one is also ok. e.g. GPL2 or MIT
   - an approved license "AND" a non-approved one is NOT OK. e.g.  GPL2 AND MIT
 
 ![clearlydefined-checking-licenses](https://user-images.githubusercontent.com/25749063/56673194-d31baa80-6685-11e9-811e-71958ba3409a.gif)
 
 Special case: license reported as "NOASSERTION": 
-Towards the end of the list, there might be some packages reported having license "NOASSERTION". This means the license is undetermined and that we need to dig a bit deeper to find the applicable license(s) ourselves. For each one, we need to.
+Towards the end of the list, there might be some packages reported having license "NOASSERTION". This means the license is undetermined and that we need to dig a bit deeper to find the applicable license(s) ourselves. 
+
+To make our life easier, we have this [spreadsheet](https://docs.google.com/spreadsheets/d/1MkyBBn_yzn92FSJid1Y8kpTmDMd0p7tBAm-cMLYM_xo/), where we can document "NOASSERTION" packages that we have investigated in the past. So check there, and if a "NOASSERTION" package of the same name and version is already investigated, you can re-use the conclusion. Else proceed with the checks below and add this new package/version to the spreadsheet.
+
+Investigating "NOASSERTION" packages:
+For each one, we need to:
 - click on the package's version, besides its name, to open the NPM page for it and note if a license is mentioned
 - click on the "github" link to be taken to the component's GH repo. 
 - check for a license file: Note any license mentioned there
 - check the README for license info: Note any license mentioned there
 - check the package.json: Note any license mentioned there
 - If still not sure, check some source code files: Note any license mentioned there
+- Add this package/version to the [spreadsheet](https://docs.google.com/spreadsheets/d/1MkyBBn_yzn92FSJid1Y8kpTmDMd0p7tBAm-cMLYM_xo/) . If required request write permission through Google Docs or ping `@marcdumais-work`.
 
 Note: If we can't determine the license for one of the packages using the strategy above, we need to ask for help from the Foundation.
 
