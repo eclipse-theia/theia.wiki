@@ -8,7 +8,17 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-04-23
+# Agenda, 2019-04-30
+ - `0.6.0` release: later today, afternoon Montreal time.
+   - We wanted to release using the Eclipse process, but will not be able-to this month - see below.
+ - Eclipse IP / Move: 
+   - Electron IP clearing: our recent switch to Electron 3.x has triggered an investigation by the Eclipse board. They asked for some re-assurances that the Electron-bundled `libffmpeg` shared/dynamic library does not contain proprietary codecs, subject to patents. We were asked to help making that determination as well as to help find a way to test for this in the future. 
+   - We have been able to confirm that `libffmpeg` does indeed contain such proprietary codecs, such as `H.264`.
+   - The Electron project has been asked about this in the past. They do provide a download for a standalone `libffmpeg` in which the proprietary codecs are not present. But so far no obvious way to replace the default version of the library with the wanted one. 
+   - Until this is addressed, Theia can't be "IP certified" and so we can't technically release, under the Foundation. 
+   - After discussion with Sharon and Wayne, we can for this month, release like we had been doing so far, outside the Foundation. In the meantime the investigation continues. 
+
+# Minutes, 2019-04-23
  - `0.6.0` release: I (Marc) started with the [paperwork](https://projects.eclipse.org/projects/ecd.theia/releases/0.6.0) too late for our usual "last Thursday of the month" release. Aiming for Tuesday April 30th instead, though I had to set May 1st as the official date for the tool to accept (1 week hardcoded period for release reviews).
    - Bugzilla to track the release: [here](https://bugs.eclipse.org/bugs/show_bug.cgi?id=546663)
  - Eclipse IP / Move: 
