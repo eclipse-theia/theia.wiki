@@ -9,6 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-04-30
+ - Code Freeze (topic suggested by Anton)
  - `0.6.0` release: later today, afternoon Montreal time.
    - We wanted to release using the Eclipse process, but will not be able-to this month - see below.
  - Eclipse IP / Move: 
