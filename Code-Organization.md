@@ -4,6 +4,8 @@ The code is fully implemented in [TypeScript](https://github.com/microsoft/types
   - may use code from: `common`
 - `-node`: Source code that requires [`nodejs`](https://nodejs.org) APIs
   - may use code from: `common`
+- `-electron-node`: Electron specific source code that requires [`nodejs`](https://nodejs.org) APIs
+  - may use code from: `common`
 - `-electron-browser`: Source code that requires the [Electron renderer-process](https://github.com/atom/electron/tree/master/docs#modules-for-the-renderer-process-web-page) APIs
   - may use code from: `common`, `browser`, `node`
 - `-electron-main`: Source code that requires the [Electron main-process](https://github.com/atom/electron/tree/master/docs#modules-for-the-main-process) APIs
