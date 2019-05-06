@@ -8,7 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-04-30
+
+# Agenda, 2019-05-07
+ - no meeting this week. see: https://spectrum.chat/theia/dev/may-7th-dev-meeting~71d2172c-a10f-407a-958f-429e8b695605
+
+# Minutes, 2019-04-30
  - Code Freeze (topic suggested by Anton)
    - we do not have a pre-release code-freeze ATM, though individual committers can use their judgement as to whether it's risky to merge a given patch shortly before a release, and if so decide to postpone until the release is done.
  - `0.6.0` release: later today, afternoon Montreal time.
