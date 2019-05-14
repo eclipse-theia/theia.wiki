@@ -8,8 +8,15 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2019-05-14
+ - New committer nominations coming soon from Red Hat (Thomas, ...)
+ - (Ericsson) a new coop student joined our Theia team for the summer (at least): Naxin. He has started to ramp-up and work on a few PRs
+ - Bugfix release `0.6.1` published last week, containing this [fix](https://github.com/theia-ide/theia/commit/15eb077b1e6bbb0a4060b8ac402a2a447d7825ae), on top of `0.6.0`. The fix is also in master, and will be automatically included in `0.7.0`.
+ - Eclipse IP / Move: 
+   - Electron proprietary codec in `libffmpeg` issue: With Gorkem's help, we will present to the Eclipse Board our solution to exclude the version of `libffmpeg` that contains proprietary codecs, in development and in eventual application packagings. 
+   - Next IP issue to tackle: LGPL-licensed library pulled as dependency by built-in VS Code git extension: [CQ 19512](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512). Shall we ask the Eclipse Board for an exception? Can we live without this extension and keep using Theia's version? 
 
-# Agenda, 2019-05-07
+# Minutes, 2019-05-07
  - no meeting this week. see: https://spectrum.chat/theia/dev/may-7th-dev-meeting~71d2172c-a10f-407a-958f-429e8b695605
 
 # Minutes, 2019-04-30
