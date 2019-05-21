@@ -11,7 +11,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-05-21
  - Welcome to newly elected committer Thomas Mäder!
  - Eclipse IP / Move: 
-    - Electron proprietary codec in `libffmpeg` issue: we have provided the details of our proposed solution, to avoid distributing the version of `libffmpeg` that has proprietary codecs, to the Eclipse Foundation Board, for the May meeting. 
+    - [Electron] proprietary codecs in `libffmpeg`: we have provided the details to the Eclipse Foundation Board, of our proposed solution to avoid distributing the version of `libffmpeg` that has proprietary codecs. IIUC this will be presented at the May Board meeting (this week?). 
+ - Release of Theia `0.7.0` tentatively scheduled for Thursday next week (May 30th).
 
 
 # Minutes, 2019-05-14
