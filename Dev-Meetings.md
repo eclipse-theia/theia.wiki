@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-05-21
- - Welcome to newly elected committed Thomas Mäder!
+ - Welcome to newly elected committer Thomas Mäder!
  - Eclipse IP / Move: 
     - Electron proprietary codec in `libffmpeg` issue: we have provided the details of our proposed solution, to avoid distributing the version of `libffmpeg` that has proprietary codecs, to the Eclipse Foundation Board, for the May meeting. 
 
