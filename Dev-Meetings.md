@@ -8,7 +8,13 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-05-14
+# Agenda, 2019-05-21
+ - Welcome to newly elected committed Thomas Mäder!
+ - Eclipse IP / Move: 
+    - Electron proprietary codec in `libffmpeg` issue: we have provided the details of our proposed solution, to avoid distributing the version of `libffmpeg` that has proprietary codecs, to the Eclipse Foundation Board, for the May meeting. 
+
+
+# Minutes, 2019-05-14
  - New committer nominations coming soon from Red Hat (Thomas, ...)
  - (Ericsson) a new coop student joined our Theia team for the summer (at least): Naxin. He has started to ramp-up and work on a few PRs
  - Bugfix release `0.6.1` published last week, containing this [fix](https://github.com/theia-ide/theia/commit/15eb077b1e6bbb0a4060b8ac402a2a447d7825ae), on top of `0.6.0`. The fix is also in master, and will be automatically included in `0.7.0`.
