@@ -11,10 +11,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-05-28
  - Eclipse IP / Move: 
    - Electron proprietary codec in `libffmpeg` issue: The measures we have taken to make sure we do not distribute the version of `libffmpeg` that has proprietary codecs have been presented to the Eclipse Board. I understand that they accepted our library replacement strategy. I was asked by Sharon to open a new CQ for this and describe what we have done. Here it is: [CQ #19939](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19939)
-
- - Electron long startup time: we (Ericsson) have noticed that Theia Electron applications take longer to start vs browser applications. We would like to improve on that. See the following issue where we can discuss this: [#5284](https://github.com/theia-ide/theia/issues/5284)
    - Akos and Alex are helping close the couple of remaining small IP issues, from our main/initial [Theia CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=16798#c19). 
    - along with resolving the `libffmpeg` problem, it's looking good to finalize the move to the Eclipse Foundation in time for next month's release, baring new surprises. 
+ - Electron long startup time: we (Ericsson) have noticed that Theia Electron applications take longer to start vs browser applications. We would like to improve on that. See the following issue where we can discuss this: [#5284](https://github.com/theia-ide/theia/issues/5284)
 
 
 # Minutes, 2019-05-21
