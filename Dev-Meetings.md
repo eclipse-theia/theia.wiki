@@ -8,7 +8,14 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-05-28
+# Agenda, 2019-06-11
+ - 
+
+
+# Agenda, 2019-06-04
+ - no meeting today, as a large portion of contributors are at TheiaDevCon.
+
+# Minutes, 2019-05-28
  - Eclipse IP / Move: 
    - Electron proprietary codec in `libffmpeg` issue: The measures we have taken to make sure we do not distribute the version of `libffmpeg` that has proprietary codecs have been presented to the Eclipse Board. I understand that they accepted our library replacement strategy. I was asked by Sharon to open a new CQ for this and describe what we have done. Here it is: [CQ #19939](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19939)
    - Akos and Alex are helping close the couple of remaining small IP issues, from our main/initial [Theia CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=16798#c19). 
