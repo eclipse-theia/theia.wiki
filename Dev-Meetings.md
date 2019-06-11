@@ -29,7 +29,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - The [call for papers](https://www.eclipsecon.org/europe2019/cfp) for [eclipsecon Europe 2019](https://www.eclipsecon.org/europe2019) is open until July 15th. Early bird starts on July 1st.
 
 
-# Agenda, 2019-06-04
+# Minutes, 2019-06-04
  - no meeting today, as a large portion of contributors are at TheiaDevCon.
 
 # Minutes, 2019-05-28
