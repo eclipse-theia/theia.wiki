@@ -9,13 +9,25 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-06-11
- - [Anton]: election of Igor Vinokur, Oleksii Kurinnyi and Roman Nikitenko as Committers
+ - QA for PRs: 
+   - more focus on "testing before merging". Automated tests do not help that much for new features. 
+   - for submission of "core" contributions, e.g. that affect architecture, please make sure to involve the right people and only merge after they give the "OK". 
+   - in the future, if a PR causes serious issues after merge, we have the option of reverting the commit(s) and ask the submitter to work on it some more, fix issues. It's suggested that a if it takes more than 2 days of work to fix, or if submitter can't work on it right away, reverting would be a good option. 
+   - Maybe the Red Hat QA team could help as well with PR testing? 
+ - We have 3 new commiters: Igor Vinokur, Oleksii Kurinnyi and Roman Nikitenko.
  - [git] Anton is working on a PR, aiming to fix ~10 git issues: [rework scm, recover git extension](https://github.com/theia-ide/theia/pull/5416). Will need community help to review/test. 
  - Eclipse IP / Move:
    - libffmpeg proprietary codecs: need to wrap-up a few things at Board request [CQ #19939](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19939)
    - Git VS Code built-in extension LGPL dependency: Sharon [suggests](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512#c15) we can go ahead and ask the Eclipse Board for an exception. Will need to open a CQ for the dependency (jschardet) and provide justifications. 
       - "Regarding jschardet, we have confirmed VS Code has a strong and unavoidable requirement for the jschardet dependency." - I think someone was looking-into replacing `jschardet`: should we instead do as Sharon suggests and and ask for an exception? Too late for June, so we can aim for July.
  - TheiaDevCon: quick impressions? 
+   - overall positive comments from committers that attended. Surprising good turnout, with diversity of companies, specially when taking into account that we were late in organizing the event and that there was almost no marketing or publicity done.
+ - Theia 1.0 
+   - Rob will create a wiki where we can document what we would each want done before "1.0". 
+   - We will be looking for ideas but as well for people/companies to commit to doing some part of that work.
+   - The move to the Eclipse Foundation is one such prerequisite, mentioned at TheiaDevCon. Looks good to complete it this summer.
+ - The [call for papers](https://www.eclipsecon.org/europe2019/cfp) for [eclipsecon Europe 2019](https://www.eclipsecon.org/europe2019) is open until July 15th. Early bird starts on July 1st.
+
 
 # Agenda, 2019-06-04
  - no meeting today, as a large portion of contributors are at TheiaDevCon.
