@@ -9,8 +9,12 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-06-11
- - Anton: election of Igor Vinokur as Committer
-
+ - [Anton]: election of Igor Vinokur, Oleksii Kurinnyi and Roman Nikitenko as Committers
+ - [git] Anton is working on a PR, aiming to fix ~10 git issues: [rework scm, recover git extension](https://github.com/theia-ide/theia/pull/5416). Will need community help to review/test. 
+ - Eclipse IP / Move:
+   - libffmpeg proprietary codecs: need to wrap-up a few things at Board request [CQ #19939](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19939)
+   - Git VS Code built-in extension LGPL dependency: Sharon [suggests](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512#c15) we can go ahead and ask the Eclipse Board for an exception. Will need to open a CQ for the dependency (jschardet) and provide justifications. 
+      - "Regarding jschardet, we have confirmed VS Code has a strong and unavoidable requirement for the jschardet dependency." - I think someone was looking-into replacing `jschardet`: should we instead do as Sharon suggests and and ask for an exception? Too late for June, so we can aim for July.
 
 # Agenda, 2019-06-04
  - no meeting today, as a large portion of contributors are at TheiaDevCon.
