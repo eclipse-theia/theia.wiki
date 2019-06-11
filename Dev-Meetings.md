@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-06-11
- - 
+ - Anton: election of Igor Vinokur as Committer
 
 
 # Agenda, 2019-06-04
