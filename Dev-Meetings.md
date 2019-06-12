@@ -8,6 +8,9 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2019-18-11
+ - Anton: get rid of Sinon see https://github.com/theia-ide/theia/issues/5429
+
 # Agenda, 2019-06-11
  - QA for PRs: 
    - more focus on "testing before merging". Automated tests do not help that much for new features. 
