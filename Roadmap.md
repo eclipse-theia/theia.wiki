@@ -1,0 +1,24 @@
+# The Theia Roadmap for Version 1.0
+
+Features for consideration before a version 1.0 release can be reached for Theia.
+
+We are considering a target release date for Version 1.0 of December 2019.
+
+|                              |Feature                                    |Likelihood|Owner     |
+|:----------------------------:| ------------------------------------------|----------|----------|
+|:black_square_button:         |Stable, Documented APIs                    |Must      |          |
+|:black_square_button:         |Developer Documentation                    |Must      |          |
+|:black_square_button:         |User Documentation                         |Must      |          |
+|:running:                     |VS Code Extension Support                  |Must      |          |
+|:running:                     |Eclipse Foundation Move/Hosting            |Should    |          |
+|:black_square_button:         |Vanilla Electron Releases                  |Should    |@ARMMbed  |
+
+## Key
+
+|Symbol                        |Status             |
+|:----------------------------:|-------------------|
+|:black_square_button:         |Not Started        |
+|:running:                     |In Progress        |
+|:negative_squared_cross_mark: |Cancelled          |
+|:heavy_check_mark:            |Complete           |
+|:white_check_mark:            |Partially Complete |
