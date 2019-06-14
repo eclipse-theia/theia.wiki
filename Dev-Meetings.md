@@ -10,7 +10,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-18-11
  - Anton: get rid of Sinon see https://github.com/theia-ide/theia/issues/5429
- - Rob: v1.0 roadmap
+ - Rob: v1.0 [roadmap](https://github.com/theia-ide/theia/wiki/Roadmap)
+   - Features / owners
+   - Tracking using projects / issues
 
 # Agenda, 2019-06-11
  - QA for PRs: 
