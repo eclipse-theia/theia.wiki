@@ -8,11 +8,12 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-18-11
+# Agenda, 2019-06-18
  - Anton: get rid of Sinon see https://github.com/theia-ide/theia/issues/5429
  - Rob: v1.0 [roadmap](https://github.com/theia-ide/theia/wiki/Roadmap)
    - Features / owners
    - Tracking using projects / issues
+ - Eclipse IP / Move: no progress this week, Marc busy with internal tasks
 
 # Minutes, 2019-06-11
  - QA for PRs: 
