@@ -14,7 +14,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - Features / owners
    - Tracking using projects / issues
 
-# Agenda, 2019-06-11
+# Minutes, 2019-06-11
  - QA for PRs: 
    - more focus on "testing before merging". Automated tests do not help that much for new features. 
    - for submission of "core" contributions, e.g. that affect architecture, please make sure to involve the right people and only merge after they give the "OK". 
