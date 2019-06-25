@@ -13,7 +13,15 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - VS Code built-in extensions CQ: git extension's usage of LGPL-licensed `jschardet`: Gorkem presented the case to the last Eclipse Board Meeting, and it was approved (`license_certified`). So it should now be possible to have [CQ#19512](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512) approved as well, covering usage of VS Code build-in extensions by our project as well as Che's and other Eclipse Foundation projects. For more details, here's the `jschardet` [CQ#20251](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20251)
    - Theia main CQ [#16798](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=16798): the few remaining requests from Sharon have been done. Status: `approved`.\
  - Theia `0.8.0` release tentatively on June 27th. Anything that should be included? 
-   - "fix the workspace pref not being applied on change", see [#5498](https://github.com/theia-ide/theia/pull/5498) : can someone review? 
+   - "fix the workspace pref not being applied on change", see [#5498](https://github.com/theia-ide/theia/pull/5498) : can someone review?
+ - `yarn.lock`:
+   - Somewhat of an opinionated matter, but should we either remove the lock file, and/or add tests not using it?
+   - Motives:
+     - Lock files are only effective inside our main repo, it has _no authority_ over dependents.
+     - When doing a CQ for a dependency pinned in our lock file, dependents may pull something else.
+     - Lock files ensure that our CI is not failing, but why do we have a CI in the first place?
+     Answer: To catch issues. What good is it if our repository is fine but dependents not?
+     - Lock files are good when making an application/product, but when working on libraries (software meant for reuse) some communities recommend not using it (e.g. Python).
 
 # Minutes, 2019-06-18
  - Anton: get rid of Sinon see https://github.com/theia-ide/theia/issues/5429
