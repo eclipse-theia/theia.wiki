@@ -8,12 +8,26 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-06-18
+# Agenda, 2019-06-25
+ - 
+
+# Minutes, 2019-06-18
  - Anton: get rid of Sinon see https://github.com/theia-ide/theia/issues/5429
+   - There have been issues with Sinon tests because they mock internal APIs and end-up failing if the corresponding implementation changes. 
+   - Avoid using Simon for new tests, limit use to public APIs. 
  - Rob: v1.0 [roadmap](https://github.com/theia-ide/theia/wiki/Roadmap)
    - Features / owners
    - Tracking using projects / issues
+     - should break-down big topics to increase chances that someone will commit to them
+   Documentation
+     - need a mix of documenting APIs in the code with JSDoc and higher-level documents like guides
+     - a blog is in the works for the Theia web site, as part of the update, ETA end of August
+     - Rob had a very good list of "often asked questions" related to missing documentation
  - Eclipse IP / Move: no progress this week, Marc busy with internal tasks
+ - Next week's meeting
+   - There is a Che face-to-face, so attendance from Red Hat could be low
+   - Anton on Vacation next week
+   - Montreal contributors are off on June 24th and July 1st
 
 # Minutes, 2019-06-11
  - QA for PRs: 
