@@ -20,11 +20,37 @@ Use 4 spaces per indentation
 * Do not export `types` or `functions` unless you need to share it across multiple components, [see as well](#di-function-export)
 * Do not introduce new `types` or `values` to the global namespace
 
-## Interfaces
+## Interfaces/Symbols
 
- * Do not use I prefix for interfaces.
- * Use Impl suffix for implementation of interfaces with the same name.
- * See #624 for the discussion on this.
+<a name="interfaces-no-i-prefix"></a>
+* [1.](#interfaces-no-i-prefix) Do not use `I` prefix for interfaces. Use `Impl` suffix for implementation of interfaces with the same name. See [624](https://github.com/theia-ide/theia/issues/624) for the discussion on this.
+<a name="classes-over-interfaces"></a>
+* [2.](#classes-over-interfaces) Use classes instead of interfaces + symbols when possible to avoid boilerplate.
+
+```ts
+// bad
+export const TaskDefinitionRegistry = Symbol('TaskDefinitionRegistry');
+export interface TaskDefinitionRegistry {
+    register(definition: TaskDefinition): void;
+}
+export class TaskDefinitionRegistryImpl implements TaskDefinitionRegistry {
+    register(definition: TaskDefinition): void {
+    }
+}
+bind(TaskDefinitionRegistryImpl).toSelf().inSingletonScope();
+bind(TaskDefinitionRegistry).toService(TaskDefinitionRegistryImpl);
+
+// good
+export class TaskDefinitionRegistry {
+    register(definition: TaskDefinition): void {
+    }
+}
+bind(TaskDefinitionRegistry).toSelf().inSingletonScope();
+```
+
+**Exceptions**
+<a name="remote-interfaces"></a>
+* [2.1](#remote-interfaces) Remote services should be declared as an interface + a symbol.
 
 ## Comments
 * Use JSDoc style comments for `functions`, `interfaces`, `enums`, and `classes`
