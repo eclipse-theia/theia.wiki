@@ -28,6 +28,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
      - Lock files ensure that our CI is not failing, but why do we have a CI in the first place?
      Answer: To catch issues. What good is it if our repository is fine but dependents not?
      - Lock files are good when making an application/product, but when working on libraries (software meant for reuse) some communities recommend not using it (e.g. Python).
+     - should be discussed more widely before taking a decision to change the current setup
 
 # Minutes, 2019-06-18
  - Anton: get rid of Sinon see https://github.com/theia-ide/theia/issues/5429
