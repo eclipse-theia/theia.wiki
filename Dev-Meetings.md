@@ -12,6 +12,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - Anton: ideas to improve PR review? https://github.com/theia-ide/theia/pull/5616
  - Eclipse IP / Move:
    - VS Code built-in extensions [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512)  ( #19512) is officially approved (license_certified). 
+   - __next step: do the July release as per the Eclipse Foundation process__
 
 
 # Minutes, 2019-06-25
