@@ -69,7 +69,7 @@ bind(TaskDefinitionRegistry).toSelf().inSingletonScope();
 
 **Exceptions**
 <a name="remote-interfaces"></a>
-* [2.1](#remote-interfaces) Remote services should be declared as an interface + a symbol.
+* [2.1](#remote-interfaces) Remote services should be declared as an interface + a symbol in order to be used in the frontend and backend.
 
 ## Comments
 * Use JSDoc style comments for `functions`, `interfaces`, `enums`, and `classes`
