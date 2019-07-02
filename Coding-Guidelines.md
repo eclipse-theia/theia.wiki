@@ -2,19 +2,38 @@
 Use 4 spaces per indentation
 
 ## Names
-* Use PascalCase for `type` names
-* Use PascalCase for `enum` values
-* Use camelCase for `function` and `method` names
-* Use camelCase for `property` names and `local variables`
-* Use whole words in names when possible
-* Use lower case, dash-separated file names (e.g. `document-provider.ts`)
-* Name files after the main Type it exports to easy file search by a type name
-* Give unique names to types and files to avoid duplicate records in file and type search
-* Add architectural types to the file name separated by a dot. (e.g. `file-navigator.plugin.ts`) 
-* Do not use "_" as a prefix for private properties, exceptions:
-  * you want to expose a property through get/set and use underscore for the internal field
-  * you need to attach internal data to user visible JSON objects
-* Names of events follow the `on[Will|Did]VerbNoun?` pattern. The name signals if the event is going to happen (onWill) or already happened (onDid), what happened (verb), and the context (noun) unless obvious from the context.
+<a name="pascalcase-type"></a>
+* [1.](#pascalcase-type) Use PascalCase for `type` names
+<a name="pascalcase-enum"></a>
+* [2.](#pascalcase-enum) Use PascalCase for `enum` values
+<a name="camelcase-fn"></a>
+* [3.](#camelcase-fn)  Use camelCase for `function` and `method` names
+<a name="camelcase-var"></a>
+* [4.](#camelcase-var)  Use camelCase for `property` names and `local variables`
+<a name="whole-words-names"></a>
+* [5.](#whole-words-names) Use whole words in names when possible
+<a name="lower-case-names"></a>
+* [6.](#lower-case-names) Use lower case, dash-separated file names (e.g. `document-provider.ts`)
+<a name="file-name"></a>
+* [7.](#file-name) Name files after the main Type it exports to easy file search by a type name
+<a name="unique-names"></a>
+* [8.](#unique-names) Give unique names to types and files to avoid duplicate records in file and type search. Use specific names to achieve it.
+```ts
+// bad
+export interface TitleButton {}
+
+// good
+export interface QuickInputTitleButton {}
+```
+<a name="no_underscore_private"></a>
+* [9.](#no_underscore_private) Do not use "_" as a prefix for private properties, exceptions:
+<a name="underscore_accessors"></a>
+  * [9.1](#underscore_accessors) you want to expose a property through get/set and use underscore for the internal field
+<a name="underscore_json"></a>
+  * [9.2](#underscore_json) you need to attach internal data to user visible JSON objects
+<a name="event_names"></a>
+
+* [10.](#event_names) Names of events follow the `on[Will|Did]VerbNoun?` pattern. The name signals if the event is going to happen (onWill) or already happened (onDid), what happened (verb), and the context (noun) unless obvious from the context.
 
 ## Types
 * Do not export `types` or `functions` unless you need to share it across multiple components, [see as well](#di-function-export)
