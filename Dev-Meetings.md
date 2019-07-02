@@ -10,8 +10,11 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-07-02
  - Anton: ideas to improve PR review? https://github.com/theia-ide/theia/pull/5616
+ - Eclipse IP / Move:
+   - VS Code built-in extensions [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512)  ( #19512) is officially approved (license_certified). 
 
-# Agenda, 2019-06-25
+
+# Minutes, 2019-06-25
  - Eclipse IP / Move:
    - VS Code built-in extensions CQ: git extension's usage of LGPL-licensed `jschardet`: Gorkem presented the case to the last Eclipse Board Meeting, and it was approved (`license_certified`). So it should now be possible to have [CQ#19512](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512) approved as well, covering usage of VS Code build-in extensions by our project as well as Che's and other Eclipse Foundation projects. For more details, here's the `jschardet` [CQ#20251](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20251)
    - Theia main CQ [#16798](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=16798): the few remaining requests from Sharon have been done. Status: `approved`.\
