@@ -13,7 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - Eclipse IP / Move:
    - VS Code built-in extensions [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512)  ( #19512) is officially approved (license_certified). 
    - __next step: do the July release as per the Eclipse Foundation process__
-
+ - Current UI / Integration test suite, based on WDIO: what's the status of the potential replacement, based on [Cypress](https://www.cypress.io/), that is/was being looked-into by Red Hat? 
 
 # Minutes, 2019-06-25
  - Eclipse IP / Move:
