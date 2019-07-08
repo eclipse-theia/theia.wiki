@@ -32,8 +32,26 @@ export interface QuickInputTitleButton {}
 <a name="underscore_json"></a>
   * [9.2](#underscore_json) you need to attach internal data to user visible JSON objects
 <a name="event_names"></a>
-
 * [10.](#event_names) Names of events follow the `on[Will|Did]VerbNoun?` pattern. The name signals if the event is going to happen (onWill) or already happened (onDid), what happened (verb), and the context (noun) unless obvious from the context.
+<a name="unique-context-keys"></a>
+* [11.](#unique-context-keys) Give unique names to keybinding contexts and keys to avoid collisions at runtime. Use specific names to achieve it.
+```ts
+// bad
+export namespace TerminalSearchKeybindingContext {
+    export const disableSearch = 'hideSearch';
+}
+
+// good
+export namespace TerminalSearchKeybindingContext {
+    export const disableSearch = 'terminalHideSearch';
+}
+
+// bad
+const terminalFocusKey = this.contextKeyService.createKey<boolean>('focus', false);
+
+// good
+const terminalFocusKey = this.contextKeyService.createKey<boolean>('terminalFocus', false);
+```
 
 ## Types
 * Do not export `types` or `functions` unless you need to share it across multiple components, [see as well](#di-function-export)
