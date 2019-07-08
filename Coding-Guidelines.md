@@ -226,3 +226,56 @@ export namespace DirtyDiffModel {
 ## CSS
  - Use the `lower-case-with-dashes` format.
  - Prefix classes with `theia` when used as global classes.
+
+## React
+<a name="no-bind-fn-in-event-handlers"></a>
+* [1.](#no-bind-fn-in-event-handlers) Do not bind functions in event handlers.
+  - Extract a react component if you want to pass state to an event handler function.
+
+> Why? Because it creates a new instance of event handler function on each render and breaks React element caching leading to rerendering and bad performance.
+
+```ts
+// bad
+class MyWidget extends ReactWidget {
+  render(): React.ReactNode {
+    return <div onClick={this.onClickDiv.bind(this)} />;
+  }
+
+  protected onClickDiv(): void {
+    // do stuff
+  }
+}
+
+// bad
+class MyWidget extends ReactWidget {
+  render(): React.ReactNode {
+    return <div onClick={() => this.onClickDiv()} />;
+  }
+
+  protected onClickDiv(): void {
+    // do stuff
+  }
+}
+
+// very bad
+class MyWidget extends ReactWidget {
+  render(): React.ReactNode {
+    return <div onClick={this.onClickDiv} />;
+  }
+
+  protected onClickDiv(): void {
+    // do stuff, no `this` access
+  }
+}
+
+// good
+class MyWidget extends ReactWidget {
+  render(): React.ReactNode {
+    return <div onClick={this.onClickDiv} />
+  }
+
+  protected onClickDiv = () => {
+    // do stuff, can access `this`
+  }
+}
+```
