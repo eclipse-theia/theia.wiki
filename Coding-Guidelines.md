@@ -13,6 +13,13 @@ Use 4 spaces per indentation
 <a name="whole-words-names"></a>
 * [5.](#whole-words-names) Use whole words in names when possible
 <a name="lower-case-names"></a>
+```ts
+// bad
+const termWdgId = 1;
+
+// good
+const terminalWidgetId = 1;
+```
 * [6.](#lower-case-names) Use lower case, dash-separated file names (e.g. `document-provider.ts`)
 <a name="file-name"></a>
 * [7.](#file-name) Name files after the main Type it exports to easy file search by a type name
