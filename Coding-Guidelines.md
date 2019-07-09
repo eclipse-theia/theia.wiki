@@ -304,3 +304,21 @@ class MyWidget extends ReactWidget {
   }
 }
 ```
+
+## URI/Path
+<a name="uri-over-path"></a>
+* [1.](#uri-over-path) Pass URIs between frontend and backend, never paths.
+> Why? Frontend and backend can have different operating systems leading to incompatibilities between paths. URIs are normalized in order to be os-agnostic.
+<a name="frontend-fs-path"></a>
+* [2.](#frontend-fs-path) Use `FileSystem.getFsPath` to get a path on the frontend from a URI.
+<a name="backend-fs-path"></a>
+* [3.](#backend-fs-path) Use `File.getFsPath` to get a path on the backend from a URI. Never use it on the frontend.
+<a name="uri-scheme"></a>
+* [4.](#explicit-uri-scheme) Always define an explicit scheme for a URI. 
+> Why? A URI without scheme will fall back to `file` scheme for now, in the future it will lead to a runtime error.
+<a name="frontend-path"></a>
+* [5.](#frontend-path) Use `Path` Theia API to manipulate paths on the frontend. Don't use Node.js APIs like `path` module. Also see [the code organization guideline](https://github.com/theia-ide/theia/wiki/Code-Organization).
+<a name="backend-fs"></a>
+* [6.](#backend-fs) On the backend, prefer Node.js APIS to manipulate the file system, like `fs` and `fs-extra` modules, over `FileSystem` Theia API.
+> Why? `FileSystem` is a service to expose file system capabilities to the frontend. It's aligned with expectations and requirements on the frontend. Using it on the backend is overkill in the most cases.
+
