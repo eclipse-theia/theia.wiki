@@ -312,7 +312,7 @@ class MyWidget extends ReactWidget {
 <a name="frontend-fs-path"></a>
 * [2.](#frontend-fs-path) Use `FileSystem.getFsPath` to get a path on the frontend from a URI.
 <a name="backend-fs-path"></a>
-* [3.](#backend-fs-path) Use `File.getFsPath` to get a path on the backend from a URI. Never use it on the frontend.
+* [3.](#backend-fs-path) Use `FileUri.fsPath` to get a path on the backend from a URI. Never use it on the frontend.
 <a name="uri-scheme"></a>
 * [4.](#explicit-uri-scheme) Always define an explicit scheme for a URI. 
 > Why? A URI without scheme will fall back to `file` scheme for now, in the future it will lead to a runtime error.
@@ -321,4 +321,3 @@ class MyWidget extends ReactWidget {
 <a name="backend-fs"></a>
 * [6.](#backend-fs) On the backend, prefer Node.js APIS to manipulate the file system, like `fs` and `fs-extra` modules, over `FileSystem` Theia API.
 > Why? `FileSystem` is a service to expose file system capabilities to the frontend. It's aligned with expectations and requirements on the frontend. Using it on the backend is overkill in the most cases.
-
