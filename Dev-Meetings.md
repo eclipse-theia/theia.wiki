@@ -8,10 +8,19 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-07-09
+
+# Agenda, 2019-07-16
+ - 
+
+
+# Minutes, 2019-07-09
  - [proposal]: It would be nice to have a [stale bot](https://github.com/apps/stale) for the GH issues with the [`question`](https://github.com/theia-ide/theia/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion) label; I always feel uncomfortable when to close them. There is already a [task](https://github.com/theia-ide/theia/issues/3563) for it. (@kittaakos)
  - A committer election for Yukun Wang is ongoing. Current committers can check their email for the Eclipse Foundation notification for this election.
  - Radim Hopp (Red Hat QE lead for Eclipse Che) will present the efforts going on at Red Hat towards a UI/e2e test suite for Che, which includes Theia. What they are doing, lessons learned, etc.
+   - slides [here](https://redhat.slides.com/rhopp/testing-of-eclipse-che-5?token=0ynYGk2Z#/)
+   - [takeaway] it seems Cypress would not help us much vs current wdio test suite.
+   - [takeaway] integration tests should cover basic scenarios, leaving exhaustive tests at the unit level
+ - Paul's suggestion to do integration tests at the Theia API level: Anton has a WIP/PoC PR: [frontend api tests](https://github.com/theia-ide/theia/pull/5654) to play with the idea. Paul had a quick look and will go deeper once back from vacation in ~1 week.
 
 
 # Minutes, 2019-07-02
