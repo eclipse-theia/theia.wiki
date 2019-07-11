@@ -23,7 +23,7 @@ cd vscode-extension-samples/webview-sample/ && npm i && npm run compile
  - Start Theia and open a workspace on the sample. In this case, it is `path/to/the/vscode-extension-samples/webview-sample/`.
  - <kbd>F1</kbd> > `Hosted Plugin: Start Instance`. Your instance will open in a new window on port `3030`.
  - Try the extension.
-   - For instance, with the `webview-sample`, <kbd>F1</kbd> > `Cat Codinng: Start cat coding session` > 🐈
+   - For instance, with the `webview-sample`, <kbd>F1</kbd> > `Cat Coding: Start cat coding session` > 🐈
 
 ----
 
