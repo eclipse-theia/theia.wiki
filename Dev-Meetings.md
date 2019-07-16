@@ -16,7 +16,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - [0.9.0 Release](https://projects.eclipse.org/projects/ecd.theia/releases/0.9.0)
    - [Release Review](https://projects.eclipse.org/projects/ecd.theia/reviews/0.9.0-release-review)
    - [bugzilla to track this release](https://bugs.eclipse.org/bugs/show_bug.cgi?id=546663)
-   - AOB
+ - AOB
 
 # Minutes, 2019-07-09
  - [proposal]: It would be nice to have a [stale bot](https://github.com/apps/stale) for the GH issues with the [`question`](https://github.com/theia-ide/theia/issues?q=is%3Aopen+is%3Aissue+label%3Aquestion) label; I always feel uncomfortable when to close them. There is already a [task](https://github.com/theia-ide/theia/issues/3563) for it. (@kittaakos)
