@@ -8,9 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2019-07-23
+ -
 
-# Agenda, 2019-07-16
- - [stale bot]: ready to try it on the `theia-apps` repo: committed the [config file](https://github.com/theia-ide/theia-apps/pull/201) for [probot](https://github.com/probot/probot), just need to install the integration on the org and enable on this specific repo. Objections? If it works well, we can consider if we want to enable the integration on our main repo.
+# Minutes, 2019-07-16
+ - [stale bot]: ready to try it on the `theia-apps` repo: committed the [config file](https://github.com/theia-ide/theia-apps/pull/201) for [probot stale](https://probot.github.io/apps/stale/), just need to install the integration on the org and enable on this specific repo. Objections? If it works well, we can consider if we want to enable the integration on our main repo.
  - The videos for TheiaDevCon 2019 talks are now available on the `Eclipse Theia` [youtube channel](https://www.youtube.com/channel/UCXu7pV552EkR99mCzjwGvTQ/videos)
  - Theia July release, `0.9.0`: will attempt to do it under the Eclipse Foundation. Additions to the release documentation are welcome. Took inspiration from what's in CHANGELOG.md for the content of the release, but there was not much in there. 
    - [0.9.0 Release](https://projects.eclipse.org/projects/ecd.theia/releases/0.9.0)
