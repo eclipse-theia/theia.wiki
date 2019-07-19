@@ -321,6 +321,9 @@ class MyWidget extends ReactWidget {
 <a name="backend-fs"></a>
 * [6.](#backend-fs) On the backend, prefer Node.js APIS to manipulate the file system, like `fs` and `fs-extra` modules, over `FileSystem` Theia API.
 > Why? `FileSystem` is a service to expose file system capabilities to the frontend. It's aligned with expectations and requirements on the frontend. Using it on the backend is overkill in the most cases.
+<a name="use-long-name"></a>
 * [7.](#use-long-name) Use `LabelProvider.getLongName(uri)` to get a human readable representation of a full path. Don't use `uri.toString()` or `uri.path.toString()`.
+<a name="use-short-name"></a>
 * [8.](#use-short-name) Use `LabelProvider.getName(uri)` to get a human readable representation of a simple file name.
+<a name="use-icon"></a>
 * [9.](#use-icon) Use `LabelProvider.getIcon(uri)` to get a proper file icon.
