@@ -10,13 +10,15 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-07-23
  - Che 7: https://github.com/theia-ide/theia/pull/5772#issuecomment-514117967
+   - ok for this time but in the future an alternative should be used instead of creating a product-specific branch in the main Theia repo (e.g. do it in a fork)
  - [stale bot] we are trying it on the [theia-apps](https://github.com/theia-ide/theia-apps) repo. See current config [here](https://github.com/theia-ide/theia-apps/blob/master/.github/stale.yml)
    - each repo may need a different config. In this one both issues and PRs are covered ATM
    - created a [no-stale](https://github.com/theia-ide/theia-apps/blob/master/.github/stale.yml#L30) label and added it to the stale bot config. It can be used on issues/PRs, so that the bot will ignore them
    - To avoid a lot of issues being marked as stale very quickly, it's possible to start with one label, like `question`, and slowly add labels that the bot will handle. 
  - Theia July release, `0.9.0`: The Eclipse Foundation review will not be completed in time for Thursday July 25th. We can proceed with the release outside the Foundation or wait for the review, scheduled for August 7th. Is anyone eagerly waiting for `0.9.0`? 
-   - This is a punctual problem: Release reviews now only need to be done once a year, so once we pass this one, as long as we maintain good compliance with IP processes, we will not need to worry about this for a while. 
-   - We were asked to do a few things before we are allowed to release as part of the Foundation: 
+   - _Conclusion: we'll release `0.9.0` as scheduled this Thursday and do `0.10.0` next month as per the Foundation process, after the release review is passed._
+   - Note regarding the release review: This is a punctual problem; release reviews now only need to be done once a year, so once we pass this one, as long as we maintain good compliance with IP processes, we will not need to worry about this for a while. 
+ - We were asked to do a few things before we are allowed to release as part of the Foundation: 
      - [Done] "Grant the Eclipse Webmaster (@eclipsewebmaster) administrator privileges on the Git repository;"
      - [WDYT?] "Commit to moving the repository before September 15;"
      - [ONGOING] "Ensure that the Git Repository conforms to all Eclipse Foundation branding guidelines; and"
