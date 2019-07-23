@@ -10,7 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-07-23
  - Che 7: https://github.com/theia-ide/theia/pull/5772#issuecomment-514117967
-   - ok for this time but in the future an alternative should be used instead of creating a product-specific branch in the main Theia repo (e.g. do it in a fork)
+   - _Conclusion: ok for this time but in the future an alternative should be used instead of creating a product-specific branch in the main Theia repo (e.g. do it in a fork)_
  - [stale bot] we are trying it on the [theia-apps](https://github.com/theia-ide/theia-apps) repo. See current config [here](https://github.com/theia-ide/theia-apps/blob/master/.github/stale.yml)
    - each repo may need a different config. In this one both issues and PRs are covered ATM
    - created a [no-stale](https://github.com/theia-ide/theia-apps/blob/master/.github/stale.yml#L30) label and added it to the stale bot config. It can be used on issues/PRs, so that the bot will ignore them
