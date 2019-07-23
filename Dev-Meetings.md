@@ -27,6 +27,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
      - [WDYT?] "Commit to moving the repository before September 15;"
        - _No objections. Will be made easier by the offer to postpone squashing the repo's history, while the Foundation decides if this step is still required for new projects moving to the Foundation, going forward_
      - [ONGOING] "Ensure that the Git Repository conforms to all Eclipse Foundation branding guidelines; and"
+       - See [PR](https://github.com/theia-ide/theia/pull/5779)
      - [DONE] Resubmit the IP Log.
    - See more details in [this](https://www.eclipse.org/lists/ecd-pmc/msg01561.html) mailing list post by Wayne
 
