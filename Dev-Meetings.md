@@ -10,6 +10,19 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-07-23
  - Che 7: https://github.com/theia-ide/theia/pull/5772#issuecomment-514117967
+ - [stale bot] we are trying it on the [theia-apps](https://github.com/theia-ide/theia-apps) repo. See current config [here](https://github.com/theia-ide/theia-apps/blob/master/.github/stale.yml)
+   - each repo may need a different config. In this one both issues and PRs are covered ATM
+   - created a [no-stale](https://github.com/theia-ide/theia-apps/blob/master/.github/stale.yml#L30) label and added it to the stale bot config. It can be used on issues/PRs, so that the bot will ignore them
+   - To avoid a lot of issues being marked as stale very quickly, it's possible to start with one label, like `question`, and slowly add labels that the bot will handle. 
+ - Theia July release, `0.9.0`: The Eclipse Foundation review will not be completed in time for Thursday July 25th. We can proceed with the release outside the Foundation or wait for the review, scheduled for August 7th. Is anyone eagerly waiting for `0.9.0`? 
+   - This is a punctual problem: Release reviews now only need to be done once a year, so once we pass this one, as long as we maintain good compliance with IP processes, we will not need to worry about this for a while. 
+   - We were asked to do a few things before we are allowed to release as part of the Foundation: 
+     - [Done] "Grant the Eclipse Webmaster (@eclipsewebmaster) administrator privileges on the Git repository;"
+     - [WDYT?] "Commit to moving the repository before September 15;"
+     - [ONGOING] "Ensure that the Git Repository conforms to all Eclipse Foundation branding guidelines; and"
+     - [DONE] Resubmit the IP Log.
+   - See more details in [this](https://www.eclipse.org/lists/ecd-pmc/msg01561.html) mailing list post by Wayne
+
 
 # Minutes, 2019-07-16
  - [stale bot]: ready to try it on the `theia-apps` repo: committed the [config file](https://github.com/theia-ide/theia-apps/pull/201) for [probot stale](https://probot.github.io/apps/stale/), just need to install the integration on the org and enable on this specific repo. Objections? If it works well, we can consider if we want to enable the integration on our main repo.
