@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-07-23
- -
+ - Che 7: https://github.com/theia-ide/theia/pull/5772#issuecomment-514117967
 
 # Minutes, 2019-07-16
  - [stale bot]: ready to try it on the `theia-apps` repo: committed the [config file](https://github.com/theia-ide/theia-apps/pull/201) for [probot stale](https://probot.github.io/apps/stale/), just need to install the integration on the org and enable on this specific repo. Objections? If it works well, we can consider if we want to enable the integration on our main repo.
