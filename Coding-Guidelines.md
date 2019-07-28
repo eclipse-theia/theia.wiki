@@ -257,7 +257,7 @@ export namespace DirtyDiffModel {
 * [1.](#css-use-lower-case-with-dashes) Use the `lower-case-with-dashes` format.
 <a name="css-prefix-global-classes"></a>
 * [2.](#css-prefix-global-classes) Prefix classes with `theia` when used as global classes.
-<a name="no-css-in-code"></a>
+<a name="no-styles-in-code"></a>
 * [3.](#no-styles-in-code) Do not define styles in code. Introduce proper CSS classes.
 > Why? It is not possible to play with such styles in the dev tools without recompiling the code. CSS classes can be edited in the dev tools.
 
