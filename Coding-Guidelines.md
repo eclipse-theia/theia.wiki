@@ -61,8 +61,12 @@ const terminalFocusKey = this.contextKeyService.createKey<boolean>('terminalFocu
 ```
 
 ## Types
-* Do not export `types` or `functions` unless you need to share it across multiple components, [see as well](#di-function-export)
-* Do not introduce new `types` or `values` to the global namespace
+<a name="no-expose-types"></a>
+* [1.](#no-expose-types) Do not export `types` or `functions` unless you need to share it across multiple components, [see as well](#di-function-export)
+<a name="no-global-types"></a>
+* [2.](#no-global-types) Do not introduce new `types` or `values` to the global namespace
+<a name="explicit-return-type"></a>
+* [3.](#explicit-return-type) Always declare a return type in order to avoid accidental breaking changes because of changes to a method body.
 
 ## Interfaces/Symbols
 
