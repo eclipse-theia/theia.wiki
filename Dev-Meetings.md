@@ -11,6 +11,16 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-07-30
  - Anton: conventional commits: https://github.com/theia-ide/theia/pull/5616#discussion_r308229747
  - Anton: confusion about code-ownership: https://github.com/theia-ide/theia/pull/5791#issuecomment-514990903
+ - Eclipse Foundation repo move: 
+   - we [requested](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549635) webmaster create new `eclipse-theia` GitHub organization, to hosts Theia-related repos. Some services, like Travis CI, share resources at the org level, so not having to share with the ~600 projects under the `eclipse` org will help.
+   - next step: move some of our existing repos, from the `eclipse` org to our new one. e.g. `eclipse/theia-cpp-extension`
+   - with help from webmaster, install/configure needed GH apps in new org: __Travis CI, Appveyor, GitPod__. 
+     - then on the day we move the main repo, almost everything will already be ready
+  - Theia `0.10.0` on track for release as part of the Foundation, end of August. 
+    - re-submitted IP Log [approved](https://bugs.eclipse.org/bugs/show_bug.cgi?id=546663#c4)
+    - Foundation branding [PR](https://github.com/theia-ide/theia/pull/5779) merged
+    - Release review scheduled to conclude on August 7th. Then we are good for 1 year.
+    - tracking bugzilla: https://bugs.eclipse.org/bugs/show_bug.cgi?id=546663
 
 # Minutes, 2019-07-23
  - Che 7: https://github.com/theia-ide/theia/pull/5772#issuecomment-514117967
