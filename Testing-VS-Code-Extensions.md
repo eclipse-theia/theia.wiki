@@ -1,8 +1,7 @@
 **How to test**:
 - [build Theia from sources](https://github.com/theia-ide/theia/blob/master/doc/Developing.md#quick-start)
 - create `plugins` folder under Theia repo folder
-- download an extension (vsix file) from [VS Code Marketplace](https://marketplace.visualstudio.com/vscode) to `plugins` folder:<sup>1</sup>
-<img width="320" alt="screen shot 2019-01-18 at 09 05 54" src="https://user-images.githubusercontent.com/3082655/51373362-5ade9f80-1b00-11e9-9062-bdcc166a0df2.png">
+- Google for an extension (*.vsix file) and download it to the `plugins` folder:<sup>1</sup>
 
 - [start Theia browser example](https://github.com/theia-ide/theia/blob/master/doc/Developing.md#run-the-browser-based-example-application)
 - check that the extension is installed, `View` main menu -> `Plugins`
