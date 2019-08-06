@@ -8,15 +8,25 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-08-06
+# Agenda, 2019-08-13
+ - 
+
+# Minutes, 2019-08-06
  - Anton: pending CQs for code copied from vscode repo, see https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20459#c4 and https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20504#c3, some PRs cannot be merged
+   - conclusion: [Marc] to go ahead and register a CQ for the whole of the latest vscode release, specifying that we want the pending CQs to still proceed. Also will update our wiki page about CQs to document the vscode version (eventually versions) that are already wholly covered, from which committers can copy code without registering an additional CQ (since already covered)
  - Eclipse Foundation repo move. Based on strategy proposed in last dev-meeting, opened/updated bugzilla's: Each item depends on the previous one, with the final one being the move of our main repo:
    - [Create new GitHub organization for Eclipse Theia: eclipse-theia](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549635)
    - [Rename and move repo eclipse/theia-cpp-extension to new eclipse-theia organization](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549756)
    - [Configure GitHub applications for new eclipse-theia organization and repo theia-cpp-extensions](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549757)
    - [Need help from Webmaster to move Eclipse Theia repo to Eclipse-owned organization](https://bugs.eclipse.org/bugs/show_bug.cgi?id=540398)
  - Marc D. on vacation for next 2 weeks. Volunteer(s) to lead dev-meetings for those weeks?
-- Adding [danger](https://github.com/danger/danger) to enforce compliance to the pull request template.
+   - Sven volunteered.
+ - Adding [danger](https://github.com/danger/danger) to enforce compliance to the pull request template.
+  - [Anton] to try this or other similar pertinent GH app on the `theia-ide/theia-apps` repo first. If successful we can consider doing similar on main repo.
+ - Using GitHub Teams instead of individuals: there are a few cases where it could be beneficial to assign or tag a team instead of individual(s). So we can try with one or two to begin-with
+   - [Marc] to create a team for Eclipse Foundation IP stuff
+ - Theia Dev Conf 2019: Andreas From suggests that we should hold a retrospective meeting about the event (what was good, what could be improved, ...), in a few weeks once the summer vacations are generally over. As well begin discussions about next year's event. [Andreas F] to open an issue on the main repo to collect feedback about the event, for those who have something to say but will not join the meeting.
+ - ...
 
 # Minutes, 2019-07-30
  - Anton: conventional commits: https://github.com/theia-ide/theia/pull/5616#discussion_r308229747
