@@ -8,7 +8,7 @@ This document explains how LSP and Monaco are integrated together and in Theia.
   - Unfortunately, it's transpiled to es6 and Theia code is transpiled to es5. So instead of using it directly, we use a fork transpiled to es5: [typefox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client).
     - We've tried migrating Theia to es6, but:
       - It produces incompatible code against ts libraries which are compiled for es5, i.e. it cannot extend classes compiled against es5 with generated es6 code.
-      - Is breaks semantics of some JS functions i.e. `Object.keys` returns all properties if target is es5 (to be compatible with es3), but only enumerable for es6. We've discovered that it adds bugs in Theia code (like for proxies) and its dependencies (inversifyjs).
+      - It breaks semantics of some JS functions i.e. `Object.keys` returns all properties if target is es5 (to be compatible with es3), but only enumerable for es6. We've discovered that it adds bugs in Theia code (like for proxies) and its dependencies (inversifyjs).
       - Because of it compiling different components against different es version will add maintenance overhead for us now and we've decided to stick with a fork.
 
 - [microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core)
@@ -21,7 +21,7 @@ This document explains how LSP and Monaco are integrated together and in Theia.
 - upgrade [typefox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) to latest [microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client):
   - make a new branch and reset it to the latest upstream state:
 ```bash
-# upstream should point to https://github.com/TypeFox/vscode-languageserver-node
+# upstream should point to https://github.com/microsoft/vscode-languageserver-node
 git reset --hard upstream/master
 # see version in package.json
 git checkout -b monaco-languageclient/${version} 
