@@ -15,7 +15,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - [Rename and move repo eclipse/theia-cpp-extension to new eclipse-theia organization](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549756)
    - [Configure GitHub applications for new eclipse-theia organization and repo theia-cpp-extensions](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549757)
    - [Need help from Webmaster to move Eclipse Theia repo to Eclipse-owned organization](https://bugs.eclipse.org/bugs/show_bug.cgi?id=540398)
- - Marc D. on vacation for next 2 weeks. Volunteer(s) to lead dev-meetings for those weeks? 
+ - Marc D. on vacation for next 2 weeks. Volunteer(s) to lead dev-meetings for those weeks?
+- Adding [danger](https://github.com/danger/danger) to enforce compliance to the pull request template.
 
 # Minutes, 2019-07-30
  - Anton: conventional commits: https://github.com/theia-ide/theia/pull/5616#discussion_r308229747
