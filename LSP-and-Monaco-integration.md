@@ -18,5 +18,5 @@ This document explains how LSP and Monaco are integrated together and in Theia.
 
 ### Migration Guidelines
 
-- upgrade [typefox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) to latest [microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client), transpile to es5 and publish to npmjs
+- upgrade [typefox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) to latest [microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client), make a branch `monaco-languageclient/${vscode-language-client-version}`, transpile it to es5 and publish to npmjs
 - TBD...
