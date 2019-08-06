@@ -10,7 +10,12 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-08-06
  - Anton: pending CQs for code copied from vscode repo, see https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20459#c4 and https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20504#c3, some PRs cannot be merged
- - ...
+ - Eclipse Foundation repo move. Based on strategy proposed in last dev-meeting, opened/updated bugzilla's: Each item depends on the previous one, with the final one being the move of our main repo:
+   - [Create new GitHub organization for Eclipse Theia: eclipse-theia](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549635)
+   - [Rename and move repo eclipse/theia-cpp-extension to new eclipse-theia organization](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549756)
+   - [Configure GitHub applications for new eclipse-theia organization and repo theia-cpp-extensions](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549757)
+   - [Need help from Webmaster to move Eclipse Theia repo to Eclipse-owned organization](https://bugs.eclipse.org/bugs/show_bug.cgi?id=540398)
+ - Marc D. on vacation for next 2 weeks. Volunteer(s) to lead dev-meetings for those weeks? 
 
 # Minutes, 2019-07-30
  - Anton: conventional commits: https://github.com/theia-ide/theia/pull/5616#discussion_r308229747
