@@ -16,6 +16,7 @@ This document explains how LSP and Monaco are integrated together and in Theia.
 - [typefox/monaco-editor-core](https://www.npmjs.com/package/@typefox/monaco-editor-core)
 - [typefox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient)
 
-### Integration Guidelines
+### Migration Guidelines
 
-TBD...
+- upgrade [typefox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) to latest [microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client), transpile to es5 and publish to npmjs
+- TBD...
