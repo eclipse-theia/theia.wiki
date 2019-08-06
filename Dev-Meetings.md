@@ -12,9 +12,12 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - Anton: pending CQs for code copied from vscode repo, see https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20459#c4 and https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20504#c3, some PRs cannot be merged
  - ...
 
-# Agenda, 2019-07-30
+# Minutes, 2019-07-30
  - Anton: conventional commits: https://github.com/theia-ide/theia/pull/5616#discussion_r308229747
  - Anton: confusion about code-ownership: https://github.com/theia-ide/theia/pull/5791#issuecomment-514990903
+ - PR Reviews: There was a discussion about having a fairer distribution of effort wr to doing PR reviews. ATM and for a while, TypeFox has arguably contributed to reviews more than their fair share, and there is a concern that Anton is becoming the default reviewer for the project. There is a tendency for committers to mostly review PRs from their own organizations and giving less attention to other PRs. For the good of the project, we should work to improve this. 
+   - suggestion: create a GH [team](https://help.github.com/en/articles/organizing-members-into-teams) for reviews, where volunteers among the committers, willing to invest e.g. at least 2h a week, could be added. Then we could assign incoming PRs to the team. 
+   - (another idea post-meeting) could we take advantage of non-committers as well? The review of a non-committer is not enough to approve a PR, but the feedback could still be valuable, and could be a good way for someone to build-up "cred" in the project, and eventually become a committer? 
  - Eclipse Foundation repo move: 
    - we [requested](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549635) webmaster create new `eclipse-theia` GitHub organization, to hosts Theia-related repos. Some services, like Travis CI, share resources at the org level, so not having to share with the ~600 projects under the `eclipse` org will help.
    - next step: move some of our existing repos, from the `eclipse` org to our new one. e.g. `eclipse/theia-cpp-extension`
