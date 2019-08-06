@@ -22,7 +22,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - Marc D. on vacation for next 2 weeks. Volunteer(s) to lead dev-meetings for those weeks?
    - Sven volunteered.
  - Adding [danger](https://github.com/danger/danger) to enforce compliance to the pull request template.
-  - [Anton] to try this or other similar pertinent GH app on the `theia-ide/theia-apps` repo first. If successful we can consider doing similar on main repo.
+   - [Anton] to try this or other similar pertinent GH app on the `theia-ide/theia-apps` repo first. If successful we can consider doing similar on main repo.
  - Using GitHub Teams instead of individuals: there are a few cases where it could be beneficial to assign or tag a team instead of individual(s). So we can try with one or two to begin-with
    - [Marc] to create a team for Eclipse Foundation IP stuff
  - Theia Dev Conf 2019: Andreas From suggests that we should hold a retrospective meeting about the event (what was good, what could be improved, ...), in a few weeks once the summer vacations are generally over. As well begin discussions about next year's event. [Andreas F] to open an issue on the main repo to collect feedback about the event, for those who have something to say but will not join the meeting.
