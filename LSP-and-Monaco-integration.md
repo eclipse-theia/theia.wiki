@@ -41,7 +41,8 @@ git push -u origin HEAD
   - In package.json update version to the latest vscode-jsonrpc version, use caret versions for minor forward compatibility.
   - Install dependencies and compile from the root: `npm i && npm run clean && npm run compile`.
   - Commit all changes.
-  - Login to npm with TypeFox user and publish: `npm login && npm publish`.
+  - Login to npm with TypeFox user and publish: `npm login && npx np`.
+    - **Important:** don't use `npm publish` but `npx np` for publishing in order to have proper tag and bump a _minor_ version
     - Alternatively do a PR with steps above from your fork and ask someone from TypeFox to publish.
 
 #### TBD...
