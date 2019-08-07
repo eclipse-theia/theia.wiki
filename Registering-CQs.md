@@ -30,7 +30,7 @@ __note: it's still required to give proper credit for the copied content__
 
 | VS Code version | CQ                                                     | Approved? |
 |-----------------|--------------------------------------------------------|-----------|
-| 1.36.1          | https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20620  |    no     |
+| [1.36.1](https://github.com/microsoft/vscode/releases/tag/1.36.1)          | https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20620  |    no     |
 |                 |                                                        |           |
 
 We need to clarify with the Foundation what we should do in the case where the content we want to copy is only part of a newer VS Code version; probably either create a piecemeal CQ or submit that new version as a whole, and update the table above. 
