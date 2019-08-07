@@ -13,13 +13,19 @@ This document explains how LSP and Monaco are integrated together in Theia.
 - JSON RPC over Web Socket
   - [TypeFox/vscode-ws-jsonrpc](https://github.com/TypeFox/vscode-ws-jsonrpc) implements communication between a JSON RPC client and server over WebSocket based on [Microsoft/vscode-jsonrpc](https://github.com/microsoft/vscode-languageserver-node/tree/master/jsonrpc).
 - Monaco Language Client
-  - [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) allows Monaco editor to integrate language servers adhering to the LSP. 
+  - [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) allows Monaco editor to integrate language servers adhering to the LSP.
   - For LSP, it has runtime dependencies only to [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client). In practice, it's always used in the browser context, so end clients should use [TypeFox/vscode-ws-jsonrpc](https://github.com/TypeFox/vscode-ws-jsonrpc) as well in order to communicate with language servers running on the backend via web-sockets. In order to ensure that, the repository comes with an example depending on local version of Monaco language client and [TypeFox/vscode-ws-jsonrpc](https://github.com/TypeFox/vscode-ws-jsonrpc).
   - For Monaco, it does not have runtime dependencies in order to allow alternative Monaco distribution:
-    - Theia is using [TypeFox/monaco-editor-core](https://www.npmjs.com/package/@typefox/monaco-editor-core) distribution that does not contain any language contributions as [Microsoft/monaco-editor](https://www.npmjs.com/package/monaco-editor), and not tree shaken as [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core).
+    - It uses [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core) as a dev dependency in order to get access to Monaco apis at compilation time.
+    - [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core) is a minimal official distribution. It does not include any language grammar or smartness contributions.
+    - An example in the repo is using [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core) as a runtime dependency for the demonstration purposes.
+- Theia
+  - Theia is using [TypeFox/monaco-editor-core](https://www.npmjs.com/package/@typefox/monaco-editor-core) distribution that does not contain any language contributions as [Microsoft/monaco-editor](https://www.npmjs.com/package/monaco-editor), and not tree shaken as [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core):
     - We are not interested in Monaco grammars and smartness for languages like css, js/ts, json and so on, because we define grammars with TextMate for VS Code compatibility and provide language smartness via LSP.
     - We don't need tree shaking because we want to consume a bit more than just Monaco from VS Code repository in order to reuse complete functionality of the quick palette and other services for VS Code compatibility.
-  - An example in the repo is using [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core) that is a minimal official distribution to support use cases of outside of Theia.
+  - Monaco integration logic should be encapsulated into `@theia/monaco` extension and not used lightly in other extensions, since we rely on internal VS Code apis. During the upgrade it should be enough to update this extension.
+  - End clients should work with Monaco agnostic apis, like `@theia/editor` that provides apis similar to Monaco but based on stable LSP apis. `@theia/monaco` extension is responsible for conversions between LSP and Monaco apis.
+  - Monaco, VS Code and LSP apis are generally very close with a difference that positions in Monaco is 1-based, but 0-based in VS Code and LSP.
 
 ### Migration Guidelines
 
