@@ -58,7 +58,9 @@ git push -u origin HEAD
 - Update package.json files to versions of dependencies in previous steps.
 - Update vscode engine and version in alignment with a version used by [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client).
 - Get rid of node-modules and lock files and then install dependencies again.
-- Resolve compilation errors. Usually converters between Monaco and LSP will break, you can have a look at `codeConverter` and `protocolConverter` in [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) in order to understand how converters should be updated. Make sure to look at a branch matching to the latest version.
+- Resolve compilation errors:
+  - If converters between Monaco and LSP breaks then can have a look at `codeConverter` and `protocolConverter` in [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) in order to understand how converters should be updated. Make sure to look at a branch matching to the latest version.
+  - If VS Code API compatibility breaks then check whether new apis are used by [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client). If not then just mock them. If they are used implement them with LSP apis.
 
 #### Upgrade [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) to the latest [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core)
 - TBD...
