@@ -25,7 +25,7 @@ This document explains how LSP and Monaco are integrated together in Theia.
     - We don't need tree shaking because we want to consume a bit more than just Monaco from VS Code repository in order to reuse complete functionality of the quick palette and other services for VS Code compatibility.
   - Monaco integration logic should be encapsulated into `@theia/monaco` extension and not used lightly in other extensions, since we rely on internal VS Code apis. During the upgrade it should be enough to update this extension.
   - End clients should work with Monaco agnostic apis, like `@theia/editor` that provides apis similar to Monaco but based on stable LSP apis. `@theia/monaco` extension is responsible for conversions between LSP and Monaco apis.
-  - Monaco, VS Code and LSP apis are generally very close with a difference that positions in Monaco is 1-based, but 0-based in VS Code and LSP.
+  - Monaco, VS Code and LSP apis are generally very close with a difference that positions in Monaco are 1-based, but 0-based in VS Code and LSP.
 
 ### Migration Guidelines
 
