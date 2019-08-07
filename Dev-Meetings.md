@@ -29,7 +29,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - [Marc] to create a GH team for Eclipse Foundation IP stuff, to be used instead of mentioning my GH user when it's about CQ/IP related questions.
  - Theia Dev Conf 2019: Andreas From suggests that we should hold a retrospective meeting about the event (what was good, what could be improved, ...), in a few weeks once the summer vacations are generally over. As well begin discussions about next year's event. [Andreas F] to open an issue on the main repo to collect feedback about the event, for those who have something to say but will not join the meeting.
  - PR Reviews "load sharing": Discussion about how some other projects have a structured way to on-board contributors, making them feel welcome, and so increasing the odds that they'll contribute more in the future. Helping with PR reviews is one potential thing some could do, if we successfully . 
-   - make contributors that we think have good potential members of the org, so they have the associated "badge" in their GH profile
+   - make contributors that we think have good potential members of the org, so they have the associated "badge" in their GH profile. __Can we do that, through a bugzilla, once the repo is moved under Eclipse Foundation control? It might look like a Foundation endorsement? It might be ok to just make them part of the `theia-ide` org even after the main repo's move.__
    - [Anton] to update project's CONTRIBUTING.md file to generally encourage participation in PR reviews, validation of PRs. 
 
 # Minutes, 2019-07-30
