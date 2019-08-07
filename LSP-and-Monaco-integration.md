@@ -1,4 +1,4 @@
-This document explains how LSP and Monaco are integrated together and in Theia.
+This document explains how LSP and Monaco are integrated together in Theia.
 
 ### Components
 
@@ -20,7 +20,7 @@ This document explains how LSP and Monaco are integrated together and in Theia.
 
 ### Migration Guidelines
 
-- upgrade [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) to latest [Microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client):
+#### Upgrade [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) to latest [Microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client)
   - make a new branch and reset it to the latest upstream state:
 ```bash
 # upstream should point to https://github.com/microsoft/vscode-languageserver-node
@@ -35,6 +35,9 @@ git push -u origin HEAD
   - commit all changes
   - login to npm with TypeFox user and publish: `npm login && npm publish`
     - alternatively do a PR with steps above from your fork and ask someone from TypeFox to publish
-- upgrade [TypeFox/vscode-ws-jsonrpc](https://github.com/TypeFox/vscode-ws-jsonrpc) to latest [Microsoft/vscode-jsonrpc](https://github.com/microsoft/vscode-languageserver-node/tree/master/jsonrpc)
-  - The version of vscode-jsonrpc should match to version of vscode-languageclient used on the previous step.
+
+#### Upgrade [TypeFox/vscode-ws-jsonrpc](https://github.com/TypeFox/vscode-ws-jsonrpc) to latest [Microsoft/vscode-jsonrpc](https://github.com/microsoft/vscode-languageserver-node/tree/master/jsonrpc)
+  - The version of [Microsoft/vscode-jsonrpc](https://github.com/microsoft/vscode-languageserver-node/tree/master/jsonrpc) should match to version of [Microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client) used on the previous step.
+
+#### TBD...
 - TBD...
