@@ -31,12 +31,12 @@ This document explains how LSP and Monaco are integrated together in Theia.
 
 | Layer | API | Uses |
 | ------------- | ------------- | ------------- | 
-| `@theia/plugin-ext(-vscode)` | VS Code <-> LSP / Monaco | `vscode-langaugeserver-protocol`<br>`vscode`<br> `@theia/monaco` and its dependent | 
-| `@theia/editor` and its clients | LSP | `vscode-langaugeserver-protocol` | 
-| `@theia/monaco` | LSP <-> Monaco | `vscode-langaugeserver-protocol`<br>`monaco-editor-core`<br>`monaco-languageclient` | 
-| Monaco language client | Monaco <-> LSP <-> VS Code | `vscode`<br>`vscode-langaugeserver-protocol`<br>`monaco-editor-core`<br>`vscode-base-languageclient` | 
-| VS Code language client  | VS Code <-> LSP | `vscode`<br>`vscode-langaugeserver-protocol` |  
-| Language server (JS/TS, Java and so on)  | LSP <-> language | `vscode-langaugeserver-protocol` |  
+| `@theia/plugin-ext(-vscode)` | VS Code <-> LSP / Monaco | `vscode-languageserver-protocol`<br>`vscode`<br> `@theia/monaco` and its dependent | 
+| `@theia/editor` and its clients | LSP | `vscode-languageserver-protocol` | 
+| `@theia/monaco` | LSP <-> Monaco | `vscode-languageserver-protocol`<br>`monaco-editor-core`<br>`monaco-languageclient` | 
+| Monaco language client | Monaco <-> LSP <-> VS Code | `vscode`<br>`vscode-languageserver-protocol`<br>`monaco-editor-core`<br>`vscode-base-languageclient` | 
+| VS Code language client  | VS Code <-> LSP | `vscode`<br>`vscode-languageserver-protocol` |  
+| Language server (JS/TS, Java and so on)  | LSP <-> language | `vscode-languageserver-protocol` |  
 
 ### Migration Guidelines
 
