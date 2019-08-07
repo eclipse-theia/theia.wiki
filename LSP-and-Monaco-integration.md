@@ -2,7 +2,7 @@ This document explains how LSP and Monaco are integrated together in Theia.
 
 ### Components
 
-- VS Code language client
+- VS Code Language Client
   - [Microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client) allows VS Code extensions to integrate language servers adhering to the [language server protocol](https://github.com/Microsoft/vscode-languageserver-protocol) (LSP).
   - We've decided to reuse it instead of implementing and maintaining custom Monaco language client, since LSP apis are very close to VS Code and Monaco apis.
   - Unfortunately, it's transpiled to es6 and Theia code is transpiled to es5. So instead of using it directly, we use a fork transpiled to es5: [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client).
@@ -12,11 +12,13 @@ This document explains how LSP and Monaco are integrated together in Theia.
       - Because of it compiling different components against different es version will add maintenance overhead for us now and we've decided to stick with a fork.
 - JSON RPC over Web Socket
   - [TypeFox/vscode-ws-jsonrpc](https://github.com/TypeFox/vscode-ws-jsonrpc) implements communication between a JSON RPC client and server over WebSocket based on [Microsoft/vscode-jsonrpc](https://github.com/microsoft/vscode-languageserver-node/tree/master/jsonrpc).
-
-- [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core)
-> Why not [Microsoft/monaco-editor](https://www.npmjs.com/package/monaco-editor)?
-- [typefox/monaco-editor-core](https://www.npmjs.com/package/@typefox/monaco-editor-core)
-- [typefox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient)
+- Monaco Language Client
+  - [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) allows Monaco editor to integrate language servers adhering to the LSP. 
+  - For LSP, it has runtime dependencies only to [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client). In practice, it's always used in the browser context, so end clients should use [TypeFox/vscode-ws-jsonrpc](https://github.com/TypeFox/vscode-ws-jsonrpc) as well in order to communicate with language servers running on the backend via web-sockets. In order to ensure that, the repository comes with an example depending on local version of Monaco language client and [TypeFox/vscode-ws-jsonrpc](https://github.com/TypeFox/vscode-ws-jsonrpc).
+  - For Monaco, it does not have runtime dependencies in order to allow alternative Monaco distribution:
+    - Theia is using [TypeFox/monaco-editor-core](https://www.npmjs.com/package/@typefox/monaco-editor-core) distribution that does not contain any language contributions as [Microsoft/monaco-editor](https://www.npmjs.com/package/monaco-editor), and not tree shaken as [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core).
+    - We are not interested in Monaco grammars and smartness for languages like css, js/ts, json and so on, because we define grammars with TextMate for VS Code compatibility and provide language smartness via LSP.
+    - We don't need tree shaking because we want to consume a bit more than just Monaco from VS Code repository in order to reuse complete functionality of the quick palette and other services for VS Code compatibility.
 
 ### Migration Guidelines
 
@@ -45,5 +47,14 @@ git push -u origin HEAD
     - **Important:** don't use `npm publish` but `npx np` for publishing in order to have proper tag and bump a _minor_ version
     - Alternatively do a PR with steps above from your fork and ask someone from TypeFox to publish.
 
-#### TBD...
+#### Upgrade [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) to the latest LSP
+- TBD...
+
+#### Upgrade [TypeFox/monaco-editor-core](https://www.npmjs.com/package/@typefox/monaco-editor-core) to the latest Monaco
+- TBD...
+
+#### Upgrade [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) to the latest Monaco
+- TBD...
+
+#### Upgrade Theia to the latest Monaco language client
 - TBD...
