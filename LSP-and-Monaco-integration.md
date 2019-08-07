@@ -21,7 +21,7 @@ This document explains how LSP and Monaco are integrated together in Theia.
 ### Migration Guidelines
 
 #### Upgrade [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) to latest [Microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client)
-  - make a new branch and reset it to the latest upstream state:
+  - Make a new branch and reset it to the latest upstream state:
 ```bash
 # upstream should point to https://github.com/microsoft/vscode-languageserver-node
 git reset --hard upstream/master
@@ -29,15 +29,20 @@ git reset --hard upstream/master
 git checkout -b monaco-languageclient/${version} 
 git push -u origin HEAD
 ```
-  - in package.json rename to `vscode-base-languageclient`
-  - in tsconfig.json switch to es5 and enable `downlevelIteration`
-  - install dependencies and compile from the root: `npm i && npm run clean && npm run compile`
-  - commit all changes
-  - login to npm with TypeFox user and publish: `npm login && npm publish`
-    - alternatively do a PR with steps above from your fork and ask someone from TypeFox to publish
+  - In package.json rename to `vscode-base-languageclient`.
+  - In tsconfig.json switch to es5 and enable `downlevelIteration`.
+  - Install dependencies and compile from the root: `npm i && npm run clean && npm run compile`.
+  - Commit all changes.
+  - Login to npm with TypeFox user and publish: `npm login && npm publish`.
+    - Alternatively do a PR with steps above from your fork and ask someone from TypeFox to publish.
 
 #### Upgrade [TypeFox/vscode-ws-jsonrpc](https://github.com/TypeFox/vscode-ws-jsonrpc) to latest [Microsoft/vscode-jsonrpc](https://github.com/microsoft/vscode-languageserver-node/tree/master/jsonrpc)
-  - The version of [Microsoft/vscode-jsonrpc](https://github.com/microsoft/vscode-languageserver-node/tree/master/jsonrpc) should match to version of [Microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client) used on the previous step.
+  - The version range for [Microsoft/vscode-jsonrpc](https://github.com/microsoft/vscode-languageserver-node/tree/master/jsonrpc) should be included as a dependency by [Microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client) used on the previous step.
+  - In package.json update version to the latest vscode-jsonrpc version, use caret versions for minor forward compatibility.
+  - Install dependencies and compile from the root: `npm i && npm run clean && npm run compile`.
+  - Commit all changes.
+  - Login to npm with TypeFox user and publish: `npm login && npm publish`.
+    - Alternatively do a PR with steps above from your fork and ask someone from TypeFox to publish.
 
 #### TBD...
 - TBD...
