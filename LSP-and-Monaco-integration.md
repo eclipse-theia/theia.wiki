@@ -27,6 +27,17 @@ This document explains how LSP and Monaco are integrated together in Theia.
   - End clients should work with Monaco agnostic apis, like `@theia/editor` that provides apis similar to Monaco but based on stable LSP apis. `@theia/monaco` extension is responsible for conversions between LSP and Monaco apis.
   - Monaco, VS Code and LSP apis are generally very close with a difference that positions in Monaco are 1-based, but 0-based in VS Code and LSP.
 
+### Layers
+
+| Layer | API | 
+| ------------- | ------------- | 
+| `@theia/plugin-ext` | VS Code <-> LSP / Monaco | 
+| `@theia/editor` and its clients | LSP | 
+| `@theia/monaco` | LSP <-> Monaco | 
+| Monaco language client | Monaco <-> LSP <-> VS Code  |
+| VS Code language client  | VS Code <-> LSP | 
+| Language server (JS/TS, Java and so on)  | LSP <-> language |
+
 ### Migration Guidelines
 
 #### Upgrade [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) to latest [Microsoft/vscode-languageclient](https://github.com/microsoft/vscode-languageserver-node/tree/master/client)
@@ -61,6 +72,7 @@ git push -u origin HEAD
 - Resolve compilation errors:
   - If converters between Monaco and LSP breaks then can have a look at `codeConverter` and `protocolConverter` in [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) in order to understand how converters should be updated. Make sure to look at a branch matching to the latest version.
   - If VS Code API compatibility breaks then check whether new apis are used by [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client). If not then just mock them. If they are used implement them with LSP apis.
+    - It could be that previously mocked APIs are used now. In this case you will see `unsupported` error during testing. Such apis should be implemented then as well.
 
 #### Upgrade [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) to the latest [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core)
 - TBD...
