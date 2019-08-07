@@ -26,9 +26,11 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - Adding [danger](https://github.com/danger/danger) to enforce compliance to the pull request template.
    - [Anton] to try this or other similar pertinent GH app on the `theia-ide/theia-apps` repo first. If successful we can consider doing similar on main repo.
  - Using GitHub Teams instead of individuals: there are a few cases where it could be beneficial to assign or tag a team instead of individual(s). So we can try with one or two to begin-with
-   - [Marc] to create a team for Eclipse Foundation IP stuff
+   - [Marc] to create a GH team for Eclipse Foundation IP stuff
  - Theia Dev Conf 2019: Andreas From suggests that we should hold a retrospective meeting about the event (what was good, what could be improved, ...), in a few weeks once the summer vacations are generally over. As well begin discussions about next year's event. [Andreas F] to open an issue on the main repo to collect feedback about the event, for those who have something to say but will not join the meeting.
- - ...
+ - PR Reviews "load sharing": Discussion about how some other projects have a structured way to on-board contributors, making them feel welcome, and so increasing the odds that they'll contribute more in the future. Helping with PR reviews is one potential thing some could do, if we successfully . 
+   - make contributors that we think have good potential members of the org, so they have the associated "badge" in their GH profile
+   - [Anton] to update project's CONTRIBUTING.md file to generally encourage participation in PR reviews, validation of PRs. 
 
 # Minutes, 2019-07-30
  - Anton: conventional commits: https://github.com/theia-ide/theia/pull/5616#discussion_r308229747
