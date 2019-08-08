@@ -68,12 +68,13 @@ git push -u origin HEAD
 #### Upgrade [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) to the latest [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) and [TypeFox/vscode-ws-jsonrpc](https://github.com/TypeFox/vscode-ws-jsonrpc)
 - Update package.json files to versions of dependencies in previous steps.
 - Update vscode engine and version in alignment with a version used by [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client).
-- Get rid of node-modules and lock files and then install dependencies again.
-- Resolve compilation errors:
+- Get rid of node-modules and lock files and then install dependencies again for all packages.
+- Make sure that library and examples compiling:
   - If converters between Monaco and LSP breaks then can have a look at `codeConverter` and `protocolConverter` in [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) in order to understand how converters should be updated. Make sure to look at a branch matching to the latest version.
   - If VS Code API compatibility breaks then check whether new apis are used by [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client). If not then just mock them. If they are used implement them with LSP apis.
   - It could be that previously mocked VS Code APIs are used now. They should be implemented as well.
     - You can get a list of used vscode symbols with `npx @theia/vscode-coverage -m src/main.ts` running from `vscode-languageserver-node/client`.
+- Use the JSON server example for smoke testing.
 
 #### Upgrade [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) to the latest [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core)
 - TBD...
