@@ -72,7 +72,8 @@ git push -u origin HEAD
 - Resolve compilation errors:
   - If converters between Monaco and LSP breaks then can have a look at `codeConverter` and `protocolConverter` in [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client) in order to understand how converters should be updated. Make sure to look at a branch matching to the latest version.
   - If VS Code API compatibility breaks then check whether new apis are used by [TypeFox/vscode-base-languageclient](https://github.com/TypeFox/vscode-languageserver-node/tree/master/client). If not then just mock them. If they are used implement them with LSP apis.
-    - It could be that previously mocked APIs are used now. In this case you will see `unsupported` error during testing. Such apis should be implemented then as well.
+    - It could be that previously mocked APIs are used now. They should be implemented as well.
+      - You can get a list of used vscode symbols with `npx @theia/vscode-coverage -m src/main.ts` running from `vscode-languageserver-node/client`.
 
 #### Upgrade [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) to the latest [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core)
 - TBD...
