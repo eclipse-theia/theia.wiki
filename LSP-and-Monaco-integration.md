@@ -75,6 +75,8 @@ git push -u origin HEAD
   - It could be that previously mocked VS Code APIs are used now. They should be implemented as well.
     - You can get a list of used vscode symbols with `npx @theia/vscode-coverage -m src/main.ts` running from `vscode-languageserver-node/client`.
 - Use the JSON server example for smoke testing.
+- If everything is fine then publish it as next version and test in Theia.
+  - `npx np ${current-version}-next.1 --tag=next` in order to publish with `next` tag, if you need to iterate several times then increment the last number
 
 #### Upgrade [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) to the latest [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core)
 - TBD...
