@@ -22,6 +22,8 @@ Outside of a few simple cases like the one above, many contributions will end-up
 
 ### Code/content is copied from the main VS Code repo
 
+___This special case for code copied from `VS Code` is on hold, pending a decision by the foundation. For now register CQs like for any other project.___
+
 The Foundation's IP team has [suggested](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20459#c5) that it would make more sense for us to (occasionally?) submit the whole VS Code repo for review in a CQ, rather than having piecemeal CQs for copying various bits, as we have been doing. Since a CQ has to be for a specific version, we started with the latest release as of writing. It's TBD how often we would submit a new one to cover newer versions of VS Code. 
 
 TL;DR: As much as possible we should copy from VS Code version(s) below. When we do, no extra CQ is required, but we still have to wait for the corresponding CQ, listed in the table, to be approved before we can merge copied code. 
