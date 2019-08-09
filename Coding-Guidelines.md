@@ -358,3 +358,17 @@ pathString.substring(absolutePathString.length + 1)
 // good
 new Path(absolutePathString).relative(pathString)
 ```
+
+## Logging
+<a name="logging-use-console-log"></a>
+* [1.](#logging-use-console-log) Use `console` instead of `Ilogger`.
+```ts
+// bad
+@inject(ILogger)
+protected readonly logger: ILogger;
+
+this.logger.info(``);
+
+// good
+console.info(``)
+```
