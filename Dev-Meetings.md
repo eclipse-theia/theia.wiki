@@ -10,6 +10,12 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-08-13
  - Anton: reconsider circular dependency check - https://github.com/theia-ide/theia/pull/5886#issuecomment-519882167
+ - Eclipse Foundation IP process: 
+   - [Marc] had a meeting with Sharon and Shawn to discuss the proposal to have one CQ, for copied code, to analyse the whole code base of a version of `vscode`, instead of the piecemeal CQs we have so far. The concern is that the amount of CQs we generate is high, and the foundation has been prioritizing our CQs so far, but maybe can't keep-up indefinitely, resulting in eventually slower response time on their part. 
+    - One aspect is that if we were using that code but not modifying it, the analysis would be easier. I mentioned that for icons and interfaces, it could be argued that we do not significantly modify the copied code, other than e.g. copying the interfaces somewhere where it makes sense for Theia. 
+    - Sharon, when back from vacation will bring this info to her management IP meeting, where it will be discussed. She can update us after, ETA first/second week of September.
+    - In the meantime, we should continue to register "piecemeal" CQs, like we have been doing so far. 
+    - wiki [updated](https://github.com/theia-ide/theia/wiki/Registering-CQs#codecontent-is-copied-from-the-main-vs-code-repo) to reflect that the "special process" is on hold for now.
 
 # Minutes, 2019-08-06
  - Anton: pending CQs for code copied from vscode repo, see https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20459#c4 and https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20504#c3, some PRs cannot be merged
