@@ -342,3 +342,19 @@ class MyWidget extends ReactWidget {
 * [8.](#use-short-name) Use `LabelProvider.getName(uri)` to get a human readable representation of a simple file name.
 <a name="use-icon"></a>
 * [9.](#use-icon) Use `LabelProvider.getIcon(uri)` to get a proper file icon.
+<a name="uri-no-string-manipulation"></a>
+* [10.](#uri-no-string-manipulations) Don't use `string` to manipulate URIs and paths. Use `URI` and `Path` capabilities instead, like `join`, `resolve` and `relative`.
+> Why? Because object representation can handle corner cases properly, like trailing separators.
+```ts
+// bad
+uriString + '/' + pathString
+
+// good
+new URI(uriString).join(pathString)
+
+// bad
+pathString.substring(absolutePathString.length + 1)
+
+// good
+new Path(absolutePathString).relative(pathString)
+```
