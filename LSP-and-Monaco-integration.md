@@ -76,7 +76,11 @@ git push -u origin HEAD
     - You can get a list of used vscode symbols with `npx @theia/vscode-coverage -m src/main.ts` running from `vscode-languageserver-node/client`.
 - Use the JSON server example for smoke testing.
 - If everything is fine then publish it as next version and test in Theia.
-  - Temporarily update version in package.json to `${current-version}-next.1` and then call `npm publish --tag=next` in order to publish with `next` tag, if you need to iterate several times then increment the last number.
+  - Temporarily update version in package.json to `${next-version}-next.1` and then call `npm publish --tag=next` in order to publish with `next` tag, if you need to iterate several times then increment the last number.
+  - Commit all changes.
+  - Login to npm with TypeFox user and publish: `npm login && npx np`.
+    - **Important:** don't use `npm publish` but `npx np` for publishing in order to have proper tag and bump a _minor_ version
+    - Alternatively do a PR with steps above from your fork and ask someone from TypeFox to publish.
 
 #### Upgrade [TypeFox/monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) to the latest [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core)
 - TBD...
