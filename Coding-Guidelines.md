@@ -22,9 +22,14 @@ const terminalWidgetId = 1;
 ```
 * [6.](#lower-case-names) Use lower case, dash-separated file names (e.g. `document-provider.ts`)
 <a name="file-name"></a>
-* [7.](#file-name) Name files after the main Type it exports to easy file search by a type name
+* [7.](#file-name) Name files after the main Type it exports.
+> Why? It should be easy to find a type by a file name.
+<a name="one-large-class-per-file"></a>
+* [7.1](#one-large-class-per-file) Avoid one file with many large classes, put each class in own file. 
+> Why? It should be easy to find a class by a file name.
 <a name="unique-names"></a>
-* [8.](#unique-names) Give unique names to types and files to avoid duplicate records in file and type search. Use specific names to achieve it.
+* [8.](#unique-names) Give unique names to types and files. Use specific names to achieve it.
+> Why? In order to avoid duplicate records in file and type search.
 ```ts
 // bad
 export interface TitleButton {}
