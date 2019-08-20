@@ -8,6 +8,9 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2019-08-27
+ - put your items here
+
 # Minutes, 2019-08-20
  - The monaco update will not go into the next release. [PR](https://github.com/theia-ide/theia/pull/5901) is ready to be tested.
 
