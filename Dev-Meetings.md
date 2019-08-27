@@ -18,6 +18,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - __[done]__ [Create new GitHub organization for Eclipse Theia: eclipse-theia](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549635)
    - Next step: [Rename and move repo eclipse/theia-cpp-extension to new eclipse-theia organization](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549756) and [Configure GitHub applications for new eclipse-theia organization and repo theia-cpp-extensions](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549757)
      - Question: [Appveyor] AFAIK we are using an account created by @kittaakos. Should we re-use that same account or create a new one? If re-use I would need the credentials so I can help webmaster re-configure this integration in the new org/repos.
+       - Akos confirmed we should create a new account for Appveyor. 
 
 
 # Minutes, 2019-08-20
