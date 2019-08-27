@@ -8,14 +8,17 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-08-27
+# Agenda, 2019-09-03
+ - add your item...
+
+# Minutes, 2019-08-27
  - When is 0.10.0?
    - The release is scheduled for this Thursday, August 29th. However there is a bug that we may want to fix before, related to plugin activation. Anton will start a Spectrum discussion about it, and if someone picks it up, we may delay the release a bit to wait for a fix, if necessary. Else we will do a `0.10.1` bugfix release when fixed.
  - Eclipse Foundation repo move
    - __[done]__ [Create new GitHub organization for Eclipse Theia: eclipse-theia](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549635)
    - Next step: [Rename and move repo eclipse/theia-cpp-extension to new eclipse-theia organization](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549756) and [Configure GitHub applications for new eclipse-theia organization and repo theia-cpp-extensions](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549757)
      - Question: [Appveyor] AFAIK we are using an account created by @kittaakos. Should we re-use that same account or create a new one? If re-use I would need the credentials so I can help webmaster re-configure this integration in the new org/repos.
- - add your item...
+
 
 # Minutes, 2019-08-20
  - The monaco update will not go into the next release. [PR](https://github.com/theia-ide/theia/pull/5901) is ready to be tested.
