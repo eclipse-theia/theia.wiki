@@ -13,7 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Minutes, 2019-08-27
  - When is 0.10.0?
-   - The release is scheduled for this Thursday, August 29th. However there is a bug that we may want to fix before, related to plugin activation. Anton will start a Spectrum discussion about it, and if someone picks it up, we may delay the release a bit to wait for a fix, if necessary. Else we will do a `0.10.1` bugfix release when fixed.
+   - The release is scheduled for this Thursday, August 29th. However there is a regression that we may want to fix before, related to plugin activation. Anton will start a Spectrum discussion about it, and if someone picks it up, we may delay the release a bit to wait for a fix, if necessary. Else we will do a `0.10.1` bugfix release when fixed.
  - Eclipse Foundation repo move
    - __[done]__ [Create new GitHub organization for Eclipse Theia: eclipse-theia](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549635)
    - Next step: [Rename and move repo eclipse/theia-cpp-extension to new eclipse-theia organization](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549756) and [Configure GitHub applications for new eclipse-theia organization and repo theia-cpp-extensions](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549757)
