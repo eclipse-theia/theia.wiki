@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-09-03
- - Anton: APIs without internal clients: https://github.com/theia-ide/theia/pull/6070#issuecomment-526909734
+ - Anton: how to reason about and test APIs without internal clients: https://github.com/theia-ide/theia/pull/6070#issuecomment-526909734
  - add your item...
 
 # Minutes, 2019-08-27
