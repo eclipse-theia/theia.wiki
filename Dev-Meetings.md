@@ -10,6 +10,11 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-09-03
  - Anton: how to reason about and test APIs without internal clients: https://github.com/theia-ide/theia/pull/6070#issuecomment-526909734
+ - Eclipse Foundation repo move
+   - __[done]__ [Bug 549756 - Rename and move repo eclipse/theia-cpp-extension to new eclipse-theia organization ](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549756)
+   - Next steps: 
+     - [Bug 549757 - Configure GitHub applications for new eclipse-theia organization and repo theia-cpp-extensions](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549757)
+     - [Bug 540398 - Main Theia repo move to eclipse-theia org](https://bugs.eclipse.org/bugs/show_bug.cgi?id=540398)
  - add your item...
 
 # Minutes, 2019-08-27
