@@ -11,7 +11,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-09-10
  - add your item...
 
-# Agenda, 2019-09-03
+
+# Minutes, 2019-09-03
  - Anton: how to reason about and test APIs without internal clients: https://github.com/theia-ide/theia/pull/6070#issuecomment-526909734
    - suggestion to have an example application in which plugins-related features could be tested
    - Plugins resources provider contribution point
