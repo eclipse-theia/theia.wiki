@@ -23,7 +23,13 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - Next steps: 
      - [Bug 549757 - Configure GitHub applications for new eclipse-theia organization and repo theia-cpp-extensions](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549757)
      - [Bug 540398 - Main Theia repo move to eclipse-theia org](https://bugs.eclipse.org/bugs/show_bug.cgi?id=540398)
-
+   - After the remo move, can we preserve the [GitHub teams](https://help.github.com/en/articles/managing-team-access-to-an-organization-repository) that we recently created? 
+     - One needs admin access to manage GitHub teams, so will need to be managed by Eclipse Webmaster through creating bugzillas.
+     - Two cases: 
+       - component-specific teams, comprised of Eclipse Theia commiters, like "plugin-system", "core", "task-extension" and so on. Members of these teams are granted `maintain` access, which includes `write access`. Potential problem: if one is no longer committer but part of such a team, they would retain write access to repo. The Foundation manages repo membership (write access) in an automated way on GH, and would presumably have to enhance their tool, to also remove teams members that are no longer committers.
+         - potential way forward: have these component-specific teams have only `triage` access? The committers will individually have write access already?
+       - "contributors" team, comprised of non-committers, with `triage` access, giving them permission to manage issues and PRs. 
+         - conclusion: Marc to open bugzilla to discuss this with webmaster
 
 # Minutes, 2019-08-27
  - When is 0.10.0?
