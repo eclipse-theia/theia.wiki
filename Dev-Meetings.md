@@ -8,14 +8,22 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2019-09-10
+ - add your item...
+
 # Agenda, 2019-09-03
  - Anton: how to reason about and test APIs without internal clients: https://github.com/theia-ide/theia/pull/6070#issuecomment-526909734
+   - suggestion to have an example application in which plugins-related features could be tested
+   - Plugins resources provider 
+     - 
+     - 
+   - for the proposed resources abstraction contribution point: generally we prefer to avoid adding abstractions for which there is not a few use-cases. In this case it's suggested to start by adding an API but not a contribution point. This can be revisited later when the need is more concrete.
  - Eclipse Foundation repo move
    - __[done]__ [Bug 549756 - Rename and move repo eclipse/theia-cpp-extension to new eclipse-theia organization ](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549756)
    - Next steps: 
      - [Bug 549757 - Configure GitHub applications for new eclipse-theia organization and repo theia-cpp-extensions](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549757)
      - [Bug 540398 - Main Theia repo move to eclipse-theia org](https://bugs.eclipse.org/bugs/show_bug.cgi?id=540398)
- - add your item...
+
 
 # Minutes, 2019-08-27
  - When is 0.10.0?
