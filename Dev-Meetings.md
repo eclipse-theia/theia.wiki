@@ -31,6 +31,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
          - potential way forward: have these component-specific teams have only `triage` access? The committers will individually have write access already?
        - "contributors" team, comprised of non-committers, with `triage` access, giving them permission to manage issues and PRs. 
          - conclusion: Marc to open bugzilla to discuss this with webmaster
+           - bugzilla opened: [Bug 550708 - Possible to keep Teams GH feature after theia repo move?](https://bugs.eclipse.org/bugs/show_bug.cgi?id=550708)
 
 # Minutes, 2019-08-27
  - When is 0.10.0?
