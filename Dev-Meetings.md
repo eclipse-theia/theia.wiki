@@ -14,10 +14,10 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-09-03
  - Anton: how to reason about and test APIs without internal clients: https://github.com/theia-ide/theia/pull/6070#issuecomment-526909734
    - suggestion to have an example application in which plugins-related features could be tested
-   - Plugins resources provider 
-     - 
-     - 
-   - for the proposed resources abstraction contribution point: generally we prefer to avoid adding abstractions for which there is not a few use-cases. In this case it's suggested to start by adding an API but not a contribution point. This can be revisited later when the need is more concrete.
+   - Plugins resources provider contribution point
+     - a way to abstract where plugins resources are located, e.g. allowing them to be found remotely or generated on-the-fly
+     - Not Che-specific: can in theory be useful in Theia too.
+     - conclusion: for the proposed resources abstraction contribution point: generally we prefer to avoid adding abstractions for which there are not at least two solid Theia-specific use-cases. In this case it's suggested to start by adding an API but not a contribution point. This can be revisited later when the need for a contribution point is more concrete.
  - Eclipse Foundation repo move
    - __[done]__ [Bug 549756 - Rename and move repo eclipse/theia-cpp-extension to new eclipse-theia organization ](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549756)
    - Next steps: 
