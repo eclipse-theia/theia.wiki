@@ -12,6 +12,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - when to merge Monaco PR: https://github.com/theia-ide/theia/pull/5901#issuecomment-529310593
  - move away from Spectrum: https://spectrum.chat/theia/general/move-from-spectrum-to-another-community-platform~0ea70ca2-7672-4d1d-a2dd-7df2a9c984f2
  - dropping native debug extensions: https://spectrum.chat/theia/dev/dropping-native-debug-extensions~7e70a46d-08fe-4bea-a88b-bee235c124f7
+ - Do not change existing keybindings in Theia. It breaks downstream projects.
  - add your item...
 
 # Minutes, 2019-09-03
