@@ -8,14 +8,29 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2019-09-17
+ - add your item...
+
+
 # Agenda, 2019-09-10
  - when to merge Monaco PR: https://github.com/theia-ide/theia/pull/5901#issuecomment-529310593
+   - no objection to merging this PR
  - move away from Spectrum: https://spectrum.chat/theia/general/move-from-spectrum-to-another-community-platform~0ea70ca2-7672-4d1d-a2dd-7df2a9c984f2
+   - one concern is that the new choice be indexed by google so that answers to past issues would be "discoverable"
+   - chosen solution should be free (as in beer) yet full-featured or at least not too limited
+   - let's continue this discussion on the Spectrum room above
  - dropping native debug extensions: https://spectrum.chat/theia/dev/dropping-native-debug-extensions~7e70a46d-08fe-4bea-a88b-bee235c124f7
+   - Theia is not v1.0 yet, so we have some "leeway" to do such things with minimal/no warning
+   - In this case, let's do two things first / along with removal:
+     - open a GH issue where we document the removal of the extensions, including way forward and how to mitigate problems that our users will face if they include one or both in their Theia apps. e.g. to continue using the already published version of the removed extensions, on can use a `resolutions` block in the app's `package.json` to pin the versions of every Theia extension to avoid having 2 versions pulled. 
+     - In the PR where the extensions are removed, add the corresponding vscode extensions to the example applications, so that functionality is maintained; this can be pointed-to as an example to our users how to proceed if they want to migrate to the node-debug / java debug extensions
+     - Question: in the case of Java, is there a need to keep any Java support in the form of Theia extensions? Could we use the Red Hat vscode extension instead and get rid of `@theia/java` and `@theia/java-debug`?
+       - in that case, the [theia-java-docker](https://github.com/theia-ide/theia-apps/tree/master/theia-java-docker) app could be updated to use the vscode extension(s) and be the example we point-to. We could then remove java completely from the main repo example applications.
  - Do not change existing keybindings in Theia. It breaks downstream projects. For instance, this [commit](https://github.com/fangnx/theia/commit/651abd2423551f95250d449c7e2d9dfcd8b9b8f9) breaks the behavior of a downstream, Theia-based application.
+   - Meant as a general "warning" to the dev community. Ideally we would have a better mechanism to allow extenders to remap default keybindings. But until we do, we should be careful then
  - Eclipse Foundation repo move
    - [Ongoing] [Bug 549757 - Configure GitHub applications for new eclipse-theia organization and repo theia-cpp-extensions](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549757)
-     - Appveoyr listed in PR but does not seem to actually kick-in (status: "queued"). Webmaster reports it's not listed as a GH app after being installed. The issue could be with the the `theia-cpp-extensions` repo we use to test.
+     - Appveyor listed in PR but does not seem to actually kick-in (status: "queued"). Webmaster reports it's not listed as a GH app after being installed. The issue could be with the the `theia-cpp-extensions` repo we use to test.
      - Gitpod not listed in CI section of PR, despite webmaster reporting it's installed. e.g. see [here](https://github.com/eclipse-theia/theia-cpp-extensions/pull/43)
      - Travis publishing of next still untested - the `theia-cpp-extensions` repo not yet in a state where publishing works, so hard to test. 
    - Next step: [Bug 540398 - Main Theia repo move to eclipse-theia org]
@@ -25,10 +40,12 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
      - minimal disturbance expected: GH will redirect to the new repo URL automatically. 
      - Minor updates, e.g. to point to new repo URL in documentation (e.g. README?) can be done after?
      - Any other concerns? Things to be done before?  
+       - __conclusion: dev community ok with the "just do it" approach. Let's proceed wit the repo move and fix remaining issues after. [Marc] to try to schedule move with webmaster on this Thursday September 12th. No downtime is expected so no great need to notify users.__
    - [update] After the remo move, can we preserve the [GitHub teams](https://help.github.com/en/articles/managing-team-access-to-an-organization-repository) that we recently created? 
-     - Discussion in this (bugzilla)[Bug 550708 - Possible to keep Teams GH feature after theia repo move?]
-       - TL;DR our options are limited. Through Anton's tests committers seem to be able to create public teams and assign committers to them, but we can't add contributors or give them `triage` permission, nor is the Foundation willing to do this for us at this point. 
- - add your item...
+     - Discussion in this [bugzilla](https://bugs.eclipse.org/bugs/show_bug.cgi?id=550708)
+       - TL;DR our options are limited. Through Anton's tests committers seem to be able to create public teams and assign committers to them, but we can't add contributors or give them `triage` permission, nor is the Foundation willing to do this for us at this point.
+       - Dev community momentarily ok with these limitations, after repo move. Will continue to "push" for this with the Foundation. 
+
 
 # Minutes, 2019-09-03
  - Anton: how to reason about and test APIs without internal clients: https://github.com/theia-ide/theia/pull/6070#issuecomment-526909734
