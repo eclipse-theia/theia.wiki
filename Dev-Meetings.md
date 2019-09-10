@@ -33,8 +33,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
      - Appveyor listed in PR but does not seem to actually kick-in (status: "queued"). Webmaster reports it's not listed as a GH app after being installed. The issue could be with the the `theia-cpp-extensions` repo we use to test.
      - Gitpod not listed in CI section of PR, despite webmaster reporting it's installed. e.g. see [here](https://github.com/eclipse-theia/theia-cpp-extensions/pull/43)
      - Travis publishing of next still untested - the `theia-cpp-extensions` repo not yet in a state where publishing works, so hard to test. 
-   - Next step: [Bug 540398 - Main Theia repo move to eclipse-theia org]
-(https://bugs.eclipse.org/bugs/show_bug.cgi?id=540398)
+   - Next step: [Bug 540398 - Main Theia repo move to eclipse-theia org](https://bugs.eclipse.org/bugs/show_bug.cgi?id=540398)
      - What needs to work before the move and what can be fixed after? Appveyor, Gitpod? Any way to mitigate so we can go ahead with the move if a wanted integration is not known to work yet?
      - tentatively this week (we were asked to do so by September 15th, which is Sunday).
      - minimal disturbance expected: GH will redirect to the new repo URL automatically. 
