@@ -13,6 +13,21 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - move away from Spectrum: https://spectrum.chat/theia/general/move-from-spectrum-to-another-community-platform~0ea70ca2-7672-4d1d-a2dd-7df2a9c984f2
  - dropping native debug extensions: https://spectrum.chat/theia/dev/dropping-native-debug-extensions~7e70a46d-08fe-4bea-a88b-bee235c124f7
  - Do not change existing keybindings in Theia. It breaks downstream projects. For instance, this [commit](https://github.com/fangnx/theia/commit/651abd2423551f95250d449c7e2d9dfcd8b9b8f9) breaks the behavior of a downstream, Theia-based application.
+ - Eclipse Foundation repo move
+   - [Ongoing] [Bug 549757 - Configure GitHub applications for new eclipse-theia organization and repo theia-cpp-extensions](https://bugs.eclipse.org/bugs/show_bug.cgi?id=549757)
+     - Appveoyr listed in PR but does not seem to actually kick-in (status: "queued"). Webmaster reports it's not listed as a GH app after being installed. The issue could be with the the `theia-cpp-extensions` repo we use to test.
+     - Gitpod not listed in CI section of PR, despite webmaster reporting it's installed. e.g. see [here](https://github.com/eclipse-theia/theia-cpp-extensions/pull/43)
+     - Travis publishing of next still untested - the `theia-cpp-extensions` repo not yet in a state where publishing works, so hard to test. 
+   - Next step: [Bug 540398 - Main Theia repo move to eclipse-theia org]
+(https://bugs.eclipse.org/bugs/show_bug.cgi?id=540398)
+     - What needs to work before the move and what can be fixed after? Appveyor, Gitpod? Any way to mitigate so we can go ahead with the move if a wanted integration is not known to work yet?
+     - tentatively this week (we were asked to do so by September 15th, which is Sunday).
+     - minimal disturbance expected: GH will redirect to the new repo URL automatically. 
+     - Minor updates, e.g. to point to new repo URL in documentation (e.g. README?) can be done after?
+     - Any other concerns? Things to be done before?  
+   - [update] After the remo move, can we preserve the [GitHub teams](https://help.github.com/en/articles/managing-team-access-to-an-organization-repository) that we recently created? 
+     - Discussion in this (bugzilla)[Bug 550708 - Possible to keep Teams GH feature after theia repo move?]
+       - TL;DR our options are limited. Through Anton's tests committers seem to be able to create public teams and assign committers to them, but we can't add contributors or give them `triage` permission, nor is the Foundation willing to do this for us at this point. 
  - add your item...
 
 # Minutes, 2019-09-03
