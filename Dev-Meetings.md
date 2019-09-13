@@ -9,6 +9,18 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-09-17
+ - Eclipse Foundation repo move
+   - Repo move has happened. A few CI-related hiccups at first, but things have stabilised within a couple of days.
+   - AppVeyor has been replaced by Travis, that now supports Windows. https://github.com/eclipse-theia/theia/pull/6179
+   - Did a pass to change links to old org in the repo. 
+   - Teams: partially re-created in new `eclipse-theia` GH org. Many committers are not members yet - first one must accept invitation to join the org. The following committers seem to be in that situation; please look-for and accept invitation email: 
+      - akurinnoy 
+      - caseyflynn-google
+      - JanKoehnlein
+      - jbicker
+      - RomanNikitenko
+      - thegecko
+      - westbury 
  - add your item...
 
 
