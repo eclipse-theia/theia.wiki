@@ -21,6 +21,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
       - RomanNikitenko
       - thegecko
       - westbury 
+ - Anton: https://github.com/eclipse-theia/theia/issues/6187 - a proposal that an opening a view from the main menu bar (for example View -> Explorer) should always reveal and focus, instead of toggling as for now 
  - add your item...
 
 
