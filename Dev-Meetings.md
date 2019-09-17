@@ -8,9 +8,13 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-09-17
+# Agenda, 2019-09-24
+ - Add your items...
+
+# Minutes, 2019-09-17
  - Eclipse Foundation repo move
    - Repo move has happened. A few CI-related hiccups at first, but things have stabilised within a couple of days.
+   - No immediate need to update remotes in local git repo: GitHub will transparently redirect to the new repo. Same for links/URLs to the repo, issues, PRs. 
    - AppVeyor has been replaced by Travis, that now supports Windows. https://github.com/eclipse-theia/theia/pull/6179
    - Did a pass to change links to old org in the repo. 
    - Teams: partially re-created in new `eclipse-theia` GH org. Many committers are not members yet - first one must accept invitation to join the org. The following committers seem to be in that situation; please look-for and accept invitation email: 
@@ -22,7 +26,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
       - thegecko
       - westbury 
  - Anton: https://github.com/eclipse-theia/theia/issues/6187 - a proposal that an opening a view from the main menu bar (for example View -> Explorer) should always reveal and focus, instead of toggling as for now 
- - add your item...
+   - -> sounds like a good proposal. Not clear from issue if there are aspect that need to be discussed? If so maybe bring back subject next week.
 
 
 # Minutes, 2019-09-10
