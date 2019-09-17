@@ -25,7 +25,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - add your item...
 
 
-# Agenda, 2019-09-10
+# Minutes, 2019-09-10
  - when to merge Monaco PR: https://github.com/theia-ide/theia/pull/5901#issuecomment-529310593
    - no objection to merging this PR
  - move away from Spectrum: https://spectrum.chat/theia/general/move-from-spectrum-to-another-community-platform~0ea70ca2-7672-4d1d-a2dd-7df2a9c984f2
