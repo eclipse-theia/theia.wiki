@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-09-24
  - Anton: help required to finish committer paperwork: https://github.com/eclipse-theia/theia/pull/6090#issuecomment-533951653
+ - Release entry for [0.11.0](https://projects.eclipse.org/projects/ecd.theia/releases/0.11.0) created on Eclipse project page. ETA: Thursday September 26th.
  - Add your items...
 
 # Minutes, 2019-09-17
