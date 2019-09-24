@@ -12,6 +12,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - ~~Anton: help required to finish committer paperwork: https://github.com/eclipse-theia/theia/pull/6090#issuecomment-533951653~~ - resolved
  - Release entry for [0.11.0](https://projects.eclipse.org/projects/ecd.theia/releases/0.11.0) created on Eclipse project page. ETA: Thursday September 26th.
  - Florent: I don't see anymore plug-in-ext code automatic reviewers for code owners ?
+ - add your item...
 
 # Minutes, 2019-09-17
  - Eclipse Foundation repo move
