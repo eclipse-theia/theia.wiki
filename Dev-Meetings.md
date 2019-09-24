@@ -12,6 +12,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - ~~Anton: help required to finish committer paperwork: https://github.com/eclipse-theia/theia/pull/6090#issuecomment-533951653~~ - resolved
  - Release entry for [0.11.0](https://projects.eclipse.org/projects/ecd.theia/releases/0.11.0) created on Eclipse project page. ETA: Thursday September 26th.
  - Florent: I don't see anymore plug-in-ext code automatic reviewers for code owners ?
+ - Florent: Add VS Code like examples (examples/browser have some theia extensions that are colliding with usage of VS Code extensions so would be nice to have a reduced Theia example close to VS Code. BTW a lot of PR are saying as well: first, drop these extensions from the examples so would be nice to have a closer example)
  - add your item...
 
 # Minutes, 2019-09-17
