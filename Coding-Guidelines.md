@@ -1,6 +1,9 @@
 ## Indentation
 Use 4 spaces per indentation
 
+## Imports
+Use `organize imports` to sort imports, but make sure the imports work properly (i.e. imports from `/src/` for *.ts files are bad but sometimes inserted).
+
 ## Names
 <a name="pascalcase-type"></a>
 * [1.](#pascalcase-type) Use PascalCase for `type` names
