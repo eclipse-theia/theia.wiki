@@ -11,6 +11,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-10-01
  - Sven: Added https://github.com/eclipse-theia/theia/wiki/Coding-Guidelines#imports
  - We're trying Zulip as a potential Spectrum replacement. For now we'll use it for "dev" things, but can switch completely if we like it. Theia org: https://theia.zulipchat.com/. To join as an org member, use this [invite link](https://theia.zulipchat.com/join/9v7m30c2ofk9896436naghjm/) . 
+   - We start with the free version, but should be converted to the "standard" version (free for open-source projects) by their support soon.
  - [add your items]
 
 # Minutes, 2019-09-24
