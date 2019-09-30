@@ -10,7 +10,7 @@ We are considering a target release date for Version 1.0 of December 2019.
 |:black_square_button:         |Developer Documentation                    |Must      |          |
 |:black_square_button:         |User Documentation                         |Must      |          |
 |:running:                     |VS Code Extension Support                  |Must      |          |
-|:running:                     |Eclipse Foundation Move/Hosting            |Should    |          |
+|:heavy_check_mark:            |Eclipse Foundation Move/Hosting            |Should    | @marcdumais-work |
 |:black_square_button:         |[Vanilla Electron Releases](https://github.com/theia-ide/theia/issues/5481)                 |Should    |@thegecko  |
 
 ## Key
