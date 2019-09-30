@@ -8,7 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-09-24
+# Agenda, 2019-10-01
+ - Sven: Added https://github.com/eclipse-theia/theia/wiki/Coding-Guidelines#imports
+
+# Minutes, 2019-09-24
  - ~~Anton: help required to finish committer paperwork: https://github.com/eclipse-theia/theia/pull/6090#issuecomment-533951653~~ - resolved
  - Release entry for [0.11.0](https://projects.eclipse.org/projects/ecd.theia/releases/0.11.0) created on Eclipse project page. ETA: Thursday September 26th.
  - Florent: I don't see anymore plug-in-ext code automatic reviewers for code owners ?
