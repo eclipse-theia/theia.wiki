@@ -14,6 +14,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - We're trying Zulip as a potential Spectrum replacement. For now we'll use it for "dev" things, but can switch completely if we like it. Theia org: https://theia.zulipchat.com/. To join as an org member, use this [invite link](https://theia.zulipchat.com/join/9v7m30c2ofk9896436naghjm/) . 
    - We start with the free version, but should be converted to the "standard" version (free for open-source projects) by their support soon.
  - Florent: refresh Theia with use of new VS Code icons ? (https://code.visualstudio.com/updates/v1_37#_new-product-icons)
+ - Florent: Electron 6 / https://github.com/microsoft/vscode/issues/76069
+ - Florent: nodejs 12
  - [add your items]
 
 # Minutes, 2019-09-24
