@@ -17,6 +17,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - Florent: Electron 6 / https://github.com/microsoft/vscode/issues/76069
  - Florent: nodejs 12
  - [Paul] wants to discuss his PR: [yarn upgrade #6255](https://github.com/eclipse-theia/theia/pull/6255#event-2659976747)
+ - Rob: Electron security: https://github.com/eclipse-theia/theia/issues/2018
  - [add your items]
 
 # Minutes, 2019-09-24
