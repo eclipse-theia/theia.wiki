@@ -16,6 +16,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - Florent: refresh Theia with use of new VS Code icons ? (https://code.visualstudio.com/updates/v1_37#_new-product-icons)
  - Florent: Electron 6 / https://github.com/microsoft/vscode/issues/76069
  - Florent: nodejs 12
+ - [Paul] wants to discuss his PR: [yarn upgrade #6255](https://github.com/eclipse-theia/theia/pull/6255#event-2659976747)
  - [add your items]
 
 # Minutes, 2019-09-24
