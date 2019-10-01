@@ -22,8 +22,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - ~~Anton: help required to finish committer paperwork: https://github.com/eclipse-theia/theia/pull/6090#issuecomment-533951653~~ - resolved
  - Release entry for [0.11.0](https://projects.eclipse.org/projects/ecd.theia/releases/0.11.0) created on Eclipse project page. ETA: Thursday September 26th.
  - Florent: I don't see anymore plug-in-ext code automatic reviewers for code owners ?
+   - Need to add reviewers manually since repo move. Foundation does not have resources to manage GH Teams manually. They have plans to do such things automatically, but no ETA. Possible to help; see [this bugzilla comment](https://bugs.eclipse.org/bugs/show_bug.cgi?id=550708#c6)
  - Florent: Add VS Code like examples (examples/browser have some theia extensions that are colliding with usage of VS Code extensions so would be nice to have a reduced Theia example close to VS Code. BTW a lot of PR are saying as well: first, drop these extensions from the examples so would be nice to have a closer example)
- - add your item...
+   - this means basically to have our example applications use the built-in VS Code extensions as much as possible, instead of the equivalent Theia extensions. e.g. for textmate support, node-debug. We probably can't switch to the VS Code version of git short term, but longer term there would be benefits.
 
 # Minutes, 2019-09-17
  - Eclipse Foundation repo move
