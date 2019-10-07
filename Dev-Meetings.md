@@ -8,17 +8,40 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-10-01
+# Agenda, 2019-10-08
+ - [add your items]
+
+
+# Minutes, 2019-10-01
  - Sven: Added https://github.com/eclipse-theia/theia/wiki/Coding-Guidelines#imports
  - Florent: tslint rule to enforce ordered imports ? tslint-fix script ?
+   - ok, but make sure everything still works afterwards
  - We're trying Zulip as a potential Spectrum replacement. For now we'll use it for "dev" things, but can switch completely if we like it. Theia org: https://theia.zulipchat.com/. To join as an org member, use this [invite link](https://theia.zulipchat.com/join/9v7m30c2ofk9896436naghjm/) . 
-   - We start with the free version, but should be converted to the "standard" version (free for open-source projects) by their support soon.
+   - We start with the free version, but should be converted to the "standard" version (free for open-source projects) by their support soon. __update: got email from support that this has been done__
  - Florent: refresh Theia with use of new VS Code icons ? (https://code.visualstudio.com/updates/v1_37#_new-product-icons)
+   - Concern: one needs to be logged-in to read Zulip, so how will search engines be able to read/index? There might be a way to "export" topics? 
+   - Would slack be a good alternative? From memory some limitations may be limit # of users, no login with GH credentials, perhaps other issues as well
  - Florent: Electron 6 / https://github.com/microsoft/vscode/issues/76069
+   - VS Code are still struggling with this, we should probably should let them figure it out
+   - concerns: security, packaging (apparently Electron-builder works with Electron 6.x as of July)
  - Florent: nodejs 12
+   - will be the next LTS. Update tied to Electron update
  - [Paul] wants to discuss his PR: [yarn upgrade #6255](https://github.com/eclipse-theia/theia/pull/6255#event-2659976747)
+   - currently: consumers of Theia NPM packages are not affected by our `yarn.lock`. e.g. if we tweak to avoid a certain problematic version of a dependency, this will only work locally for the example apps
+   - Proposal: update dependencies every month, early in release cycle, (e.g. soon after a release)
+     - can reveal subtly coding bugs in Theia
+     - Paul to try after October release
  - Rob: Electron security: https://github.com/eclipse-theia/theia/issues/2018
- - [add your items]
+   - ARM has report that demonstrates that this is a legit issue
+   - Maybe Electron 5 fixes this? If so could be a motivation to move to this version
+   - What about Electron 4? 
+ - VS Code icons: should we update ours to follow?
+   - Alex mentions that he already has an approved CQ, so we should be able to use that version of the icons if someone wants to make a PR
+   - Icons available as NPM package, so maybe we do not even need to "fork" them?
+   - Monaco already uses the new icons, so we might have a mix of new and old, which will look odd
+   - Vince has an issue about updating icons. Will make proposal
+  -
+
 
 # Minutes, 2019-09-24
  - ~~Anton: help required to finish committer paperwork: https://github.com/eclipse-theia/theia/pull/6090#issuecomment-533951653~~ - resolved
