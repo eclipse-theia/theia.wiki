@@ -28,7 +28,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - will be the next LTS. Update tied to Electron update
  - [Paul] wants to discuss his PR: [yarn upgrade #6255](https://github.com/eclipse-theia/theia/pull/6255#event-2659976747)
    - currently: consumers of Theia NPM packages are not affected by our `yarn.lock`. e.g. if we tweak to avoid a certain problematic version of a dependency, this will only work locally for the example apps
-   - Proposal: update dependencies every month, early in release cycle, (e.g. soon after a release)
+   - Proposal: `yarn upgrade` main repo dependencies every month, early in release cycle, (e.g. soon after a release)
      - can reveal subtly coding bugs in Theia
      - Paul to try after October release
  - Rob: Electron security: https://github.com/eclipse-theia/theia/issues/2018
