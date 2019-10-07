@@ -40,7 +40,6 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - Icons available as NPM package, so maybe we do not even need to "fork" them?
    - Monaco already uses the new icons, so we might have a mix of new and old, which will look odd
    - Vince has an issue about updating icons. Will make proposal
-  -
 
 
 # Minutes, 2019-09-24
