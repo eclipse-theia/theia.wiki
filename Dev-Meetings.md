@@ -8,9 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-10-08
- - [add your items]
+# Agenda, 2019-10-15
+ - [add your topic]
 
+# Minutes, 2019-10-08
+ - <meeting was skipped, no topics>
 
 # Minutes, 2019-10-01
  - Sven: Added https://github.com/eclipse-theia/theia/wiki/Coding-Guidelines#imports
