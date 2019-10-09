@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-10-15
- - [add your topic]
+ - (Sven) Opinions on this? https://github.com/eclipse-theia/theia/issues/6353
 
 # Minutes, 2019-10-08
  - <meeting was skipped, no topics>
