@@ -20,7 +20,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - Anton posted [this entry](https://github.com/eclipse-theia/theia/pull/6266#issuecomment-542246082) to reflect today's discussion on this topic
  - It was proposed to skip next week's dev-meeting since many will be at Eclipsecon. If someone want to hold the meeting, add an agenda entry and content for it.
  - The subject of the recently announced [Visual Studio online](https://devblogs.microsoft.com/visualstudio/intelligent-productivity-and-collaboration-from-anywhere/) . It's likely that there will be questions about that how it stacks-up vs Theia. 
-  - update: this seems to be part of the same announcement as the VS Code Remote extension, from May 2019. Ref discussion on Spectrum from that time for arguments why Theia is better
+   - update: this seems to be part of the same announcement as the VS Code Remote extension, from May 2019. Ref discussion on Spectrum from that time for arguments why Theia is better
 
 # Minutes, 2019-10-08
  - <meeting was skipped, no topics>
