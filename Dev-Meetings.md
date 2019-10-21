@@ -10,12 +10,10 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 
 # Agenda, 2019-10-29
- - (Sven) Opinions on this? https://github.com/eclipse-theia/theia/issues/6353
+ - put your topic here
 
 
 # Minutes, 2019-10-15
- - (Sven) Opinions on this? https://github.com/eclipse-theia/theia/issues/6353
-   - Topic pushed to next dev-meeting's agenda
  - (Anton) improve dev compression to have better experience during Theia Workshop at EclpiseCon next week: https://github.com/eclipse-theia/theia/pull/6266
    - Anton posted [this entry](https://github.com/eclipse-theia/theia/pull/6266#issuecomment-542246082) to reflect today's discussion on this topic
  - It was proposed to skip next week's dev-meeting since many will be at Eclipsecon. If someone want to hold the meeting, add an agenda entry and content for it.
