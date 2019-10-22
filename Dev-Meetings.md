@@ -12,6 +12,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-10-29
  - put your topic here
 
+# Agenda, 2019-10-22
+ - No meeting today since most committers are at EclipseCon
 
 # Minutes, 2019-10-15
  - (Anton) improve dev compression to have better experience during Theia Workshop at EclpiseCon next week: https://github.com/eclipse-theia/theia/pull/6266
