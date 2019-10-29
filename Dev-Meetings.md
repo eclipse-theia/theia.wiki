@@ -11,6 +11,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-10-29
  - [CI] Force green builds for all platforms. Currently, only the `Linux` build is mandatory. Should we enable it for all platforms? See [here](https://github.com/eclipse-theia/theia/issues/6399#issuecomment-545467201) for more details.
+ - SCM support via Theia vs VS Code extensions: https://github.com/eclipse-theia/theia/pull/6381#issuecomment-545389965
  - put your topic here
 
 # Agenda, 2019-10-22
