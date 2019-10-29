@@ -371,7 +371,7 @@ new Path(absolutePathString).relative(pathString)
 
 ## Logging
 <a name="logging-use-console-log"></a>
-* [1.](#logging-use-console-log) Use `console` instead of `Ilogger`.
+* [1.](#logging-use-console-log) Use `console` instead of `Ilogger` for the root (top-level) logging.
 ```ts
 // bad
 @inject(ILogger)
