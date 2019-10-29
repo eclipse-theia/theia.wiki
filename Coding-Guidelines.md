@@ -382,3 +382,4 @@ this.logger.info(``);
 // good
 console.info(``)
 ```
+> Why? All calls to console are intercepted on the frontend and backend, and then forwarded to `ILogger` already. Log level can be configured by `theia start --log-level=debug`.
