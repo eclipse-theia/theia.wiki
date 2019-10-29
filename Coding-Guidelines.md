@@ -332,7 +332,7 @@ class MyWidget extends ReactWidget {
 
 ## URI/Path
 <a name="uri-over-path"></a>
-* [1.](#uri-over-path) Pass URIs between frontend and backend, never paths.
+* [1.](#uri-over-path) Pass URIs between frontend and backend, never paths. URIs should be sent as strings in JSON-RPC services, e.g. `FileSyste.getFileStat` accepts a string, not a URI.
 > Why? Frontend and backend can have different operating systems leading to incompatibilities between paths. URIs are normalized in order to be os-agnostic.
 <a name="frontend-fs-path"></a>
 * [2.](#frontend-fs-path) Use `FileSystem.getFsPath` to get a path on the frontend from a URI.
