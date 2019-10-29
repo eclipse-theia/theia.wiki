@@ -12,6 +12,12 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-10-29
  - [CI] Force green builds for all platforms. Currently, only the `Linux` build is mandatory. Should we enable it for all platforms? See [here](https://github.com/eclipse-theia/theia/issues/6399#issuecomment-545467201) for more details.
  - SCM support via Theia vs VS Code extensions: https://github.com/eclipse-theia/theia/pull/6381#issuecomment-545389965
+ - Created `0.12.0` release on [project page](https://projects.eclipse.org/projects/ecd.theia/releases/0.12.0)
+   - Release tentatively scheduled for October 31st. 
+ - NPM dependencies security report: @vince-fugnitto created [a repo](https://github.com/vince-fugnitto/security-audit) in which a `yarn audit` is run nightly against a Theia application that contains all of our main repo's extensions. The results are then published [as a report](https://vince-fugnitto.github.io/security-audit/) on GH pages. We plan to move this repo under the `theia-ide` org and use the reports as a way to find-out about the known security issues with our dependencies.
+   - Note: by design we do not use the main repo's `yarn.lock` file since it has no effect on Theia applications other than the `example apps` from the main repo. 
+
+
  - put your topic here
 
 # Agenda, 2019-10-22
