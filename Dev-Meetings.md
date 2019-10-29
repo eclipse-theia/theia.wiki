@@ -8,17 +8,26 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-
-# Agenda, 2019-10-29
- - [CI] Force green builds for all platforms. Currently, only the `Linux` build is mandatory. Should we enable it for all platforms? See [here](https://github.com/eclipse-theia/theia/issues/6399#issuecomment-545467201) for more details.
+# Agenda, 2019-11-05
  - SCM support via Theia vs VS Code extensions: https://github.com/eclipse-theia/theia/pull/6381#issuecomment-545389965
+ - put your topic here
+
+# Minutes, 2019-10-29
+ - [CI] Force green builds for all platforms. Currently, only the `Linux` build is mandatory. Should we enable it for all platforms? See [here](https://github.com/eclipse-theia/theia/issues/6399#issuecomment-545467201) for more details.
+   - Windows and Mac CI is more stable than it once was. When unstable it's sometimes because we do not notice that it's broken
+   - Windows and Mac may not have as many Travis executors, so possible slight delays expected before CI gives a verdict
+   - No objection to give this a try- we can revert if it causes headaches. Vince to submit PR
+ - SCM support via Theia vs VS Code extensions: https://github.com/eclipse-theia/theia/pull/6381#issuecomment-545389965
+   - There was a limited audience present at meeting today - @westbury agreed to postpone item until next dev-meeting
  - Created `0.12.0` release on [project page](https://projects.eclipse.org/projects/ecd.theia/releases/0.12.0)
    - Release tentatively scheduled for October 31st. 
  - NPM dependencies security report: @vince-fugnitto created [a repo](https://github.com/vince-fugnitto/security-audit) in which a `yarn audit` is run nightly against a Theia application that contains all of our main repo's extensions. The results are then published [as a report](https://vince-fugnitto.github.io/security-audit/) on GH pages. We plan to move this repo under the `theia-ide` org and use the reports as a way to find-out about the known security issues with our dependencies.
-   - Note: by design we do not use the main repo's `yarn.lock` file since it has no effect on Theia applications other than the `example apps` from the main repo. 
-
-
- - put your topic here
+   - Note: by design we do not use the main repo's `yarn.lock` file since it has no effect on Theia applications other than the `example apps` from the main repo, and it may give a worse-than-reality picture of Theia's security
+   - Florent would like a version of the audit to be run using theia's main repo `yarn.lock`. 
+     - with the intention to update main repo's dependencies following each release, using `yarn.lock` or not when doing audit may yield similar results in the future. Florent mentioned [dependabot](https://dependabot.com/) could be helpful to do this dependency upgrade in an automated way as a first pass. 
+   - created new repo for this: https://github.com/theia-ide/security-audit
+ - [electron] Enabling `asar packaging`: would be interesting but require many Theia changes. ARM to start looking into it, Ericsson potentially interested
+ - [electron] Permit Electron main to have its own inversify container, so it's easier to customize. Paul will look into this, ARM potentially interested
 
 # Agenda, 2019-10-22
  - No meeting today since most committers are at EclipseCon
