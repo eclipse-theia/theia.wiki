@@ -8,10 +8,35 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-11-05
+
+# Agenda, 2019-11-12   
+ - put your topic here
+
+# Minutes, 2019-11-05
  - Meeting time: until the spring, the meeting time is 3PM UTC (i.e. back to the usual local time: 10:00 Americas, 16:00 Europe)
  - SCM support via Theia vs VS Code extensions: https://github.com/eclipse-theia/theia/pull/6381#issuecomment-545389965
- - put your topic here
+   - long term we want to remove @theia/git and use vs code extension instead
+   - the current git history view can be preserved as its own (renamed) extension if it's useful still, e.g. to show Mercurial commit history. 
+ - VS Code extensions vs Theia extensions: which to use in main repo?
+   - we want to concentrate our efforts towards what brings highest value. So in cases where we have duplication, we probably want to use the VS Code extensions. 
+   - pre-requisite: having the VS Code built-in extensions included is important because other VS Code extensions will assume they are present and may depend on them
+ - VS Code built-in extensions: when to use them in main repo?
+   - pre-requisite: VS Code webviews that TypeFox is working-on
+   - some members of the community may want a bit of time to assess the IP impacts of using these. 
+     - The foundation had a look a while ago and approved them, with a Board-approved exception for LGPL-licensed `jschardet`. CQ: https://dev.eclipse.org/ipzilla/show_bug.cgi?id=19512 . Now that we have these in the form of NPM packages, I think we can [self-scan them](https://github.com/eclipse-theia/theia/wiki/Registering-CQs#case-new-or-updated-npm-production-dependency) whenever they are updated, as we do for other dependencies
+    - We have this existing issue by Florent, to track this: https://github.com/eclipse-theia/theia/issues/6260
+    - See as well this spectrum discussion: https://spectrum.chat/theia/dev/consuming-vs-code-built-ins~48a3feb9-fddb-42c3-9e0f-a317d81488c0, 
+ - Main repo language extensions / example applications: as previously discussed, we want to only keep `TypeScript`, moving or discarding other language extensions. The example apps can still be used for "self-hosting" -> developing Theia in Theia.
+   - Ericsson plans to soon move `@theia/cpp` to `eclipse-theia/theia-cpp-extensions` repo and remove cpp support from examples apps
+   - The Java extensions can be discarded from the repo and example apps; those who need Java can use the VS Code extensions instead. `theia-ide/theia-apps` examples applications can eventually be updated to use Java VS Code extensions
+   - `@theia/python` can probably be discarded, removed from example apps, as well
+   - Mitigation: we can consider keeping the _to-be-discarded extensions_ and example applications for a while, maybe on a branch where they could be maintained for a while, if anyone cares to do that, or at least "looked-at"
+ - Theia 1.0: Agreed upon __2020-03-26__ as target date. Content:
+   - APIs: go thorough our APIs, have a way to tag those we consider to be most important ones, that will be considered the public APIs, that will be tracked, subject to breakage. 
+     - API tooling would be a nice-to-have but can wait after 1.0
+   - VS Code extensions support: already in pretty good shape. The extension registry TypeFox is working-on will be a nice addition as well.
+   - Electron build(s): could start with example Electron application, need to figure-out "signing"
+   - Documentation: improve extender and end-user doc: make it good looking enough so that people will want to write more, maintain what's there
 
 # Minutes, 2019-10-29
  - [CI] Force green builds for all platforms. Currently, only the `Linux` build is mandatory. Should we enable it for all platforms? See [here](https://github.com/eclipse-theia/theia/issues/6399#issuecomment-545467201) for more details.
