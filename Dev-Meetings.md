@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 
 # Agenda, 2019-11-12   
+ - FFmpeg CQ (Electron 4.2.11): progress made
  - put your topic here
 
 # Minutes, 2019-11-05
