@@ -11,8 +11,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2019-11-12   
  - put your topic here
 
-# Agenda, 2019-11-19   
- - [FFmpeg CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20994) bundled with Electron 4.2.11: progress made - found a way to extract only the sources that contribute to the final library - hopefully this will alleviate the Foundation's concerns about potantial GPL code being included. Will update CQ with latest info today.
+# Minutes, 2019-11-19   
+ - [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20994) for Electron v4.2.11 bundled FFmpeg library: progress made 
+   - found a way to extract only the sources that contribute to the final library - hopefully this will alleviate the Foundation's concerns about potantial GPL code being included. Will update CQ with latest info today.
  - [Sven] Electron 7: could we consider going with that version directly? 
    - VS Code uses Electron 6 ATM
    - we should involve Rob - can happen offline
