@@ -8,7 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-11-19   
+
+# Agenda, 2019-11-26   
+ - put your topic here
+
+# Minutes, 2019-11-19   
  - [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20994) for FFmpeg bundled with [Electron 4.2.11](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20993) is `license_certified`, completing the checks for that version of Electron
  - `@theia/cpp` extension has been moved to [eclipse-theia/theia-cpp-extensions repo](https://github.com/eclipse-theia/theia-cpp-extensions/tree/master/packages/cpp). The intention is to simultaneously release extensions from that repo, at the end of each month. We can monitor the C/C++ apps in `theia-apps` repo to detect if breakage occurs on `next` versions between monthly releases.
  - [Zulip](https://theia.zulipchat.com/) trial for "dev" matters, as potential replacement for Spectrum: it does not seem that anyone is using it ATM. Is it a "critical mass" issue? i.e. no one uses it so not one uses it? Other reasons? 
@@ -18,7 +22,6 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
    - looks similar to the experimental process we have been under for a while - we were probably the dry-run, and it looks the results were satisfactory
    - intention to automate the license checks. First will offer a CLI tool, eventually could be wrapped into a GH CI integration like the CLA check.
    - Sharon presented about this at last EclipseCon. [Abstract](https://www.eclipsecon.org/europe2019/sessions/intellectual-property-management-and-open-source), [slides](https://www.eclipsecon.org/sites/default/files/slides/IP%20Management%20Modernization.pdf) and [video of presentation](https://youtu.be/YeSHgnR71gQ)
- - put your topic here
 
 # Minutes, 2019-11-12   
  - [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20994) for Electron v4.2.11 bundled FFmpeg library: progress made 
