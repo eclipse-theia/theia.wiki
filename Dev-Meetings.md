@@ -12,6 +12,12 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
  - [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20994) for FFmpeg bundled with [Electron 4.2.11](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20993) is `license_certified`, completing the checks for that version of Electron
  - `@theia/cpp` extension has been moved to [eclipse-theia/theia-cpp-extensions repo](https://github.com/eclipse-theia/theia-cpp-extensions/tree/master/packages/cpp). The intention is to simultaneously release extensions from that repo, at the end of each month. We can monitor the C/C++ apps in `theia-apps` repo to detect if breakage occurs on `next` versions between monthly releases.
  - [Zulip](https://theia.zulipchat.com/) trial for "dev" matters, as potential replacement for Spectrum: it does not seem that anyone is using it ATM. Is it a "critical mass" issue? i.e. no one uses it so not one uses it? Other reasons? 
+   - seems that spectrum is not "bugging" people as much. Notifications are still not working well, but that's arguably a feature, once one knows to refresh the page, instead of being interrupted at random times
+   - Zulip is still there is we eventually need it
+ - Newly announced Eclipse 3rd party dependencies process
+   - looks similar to the experimental process we have been under for a while - we were probably the dry-run, and it looks the results were satisfactory
+   - intention to automate the license checks. First will offer a CLI tool, eventually could be wrapped into a GH CI integration like the CLA check.
+   - Sharon presented about this at last EclipseCon. [Abstract](https://www.eclipsecon.org/europe2019/sessions/intellectual-property-management-and-open-source), [slides](https://www.eclipsecon.org/sites/default/files/slides/IP%20Management%20Modernization.pdf) and [video of presentation](https://youtu.be/YeSHgnR71gQ)
  - put your topic here
 
 # Minutes, 2019-11-12   
