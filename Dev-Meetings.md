@@ -8,10 +8,12 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-11-12   
+# Agenda, 2019-11-19   
+ - [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20994) for FFmpeg bundled with [Electron 4.2.11](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20993) is `license_certified`, completing the checks for that version of Electron
+ - `@theia/cpp` extension has been moved to [eclipse-theia/theia-cpp-extensions repo](https://github.com/eclipse-theia/theia-cpp-extensions/tree/master/packages/cpp). The intention is to simultaneously release extensions from that repo, at the end of each month. We can monitor the C/C++ apps in `theia-apps` repo to detect if breakage occurs on `next` versions between monthly releases.
  - put your topic here
 
-# Minutes, 2019-11-19   
+# Minutes, 2019-11-12   
  - [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20994) for Electron v4.2.11 bundled FFmpeg library: progress made 
    - found a way to extract only the sources that contribute to the final library - hopefully this will alleviate the Foundation's concerns about potantial GPL code being included. Will update CQ with latest info today.
  - [Sven] Electron 7: could we consider going with that version directly? 
