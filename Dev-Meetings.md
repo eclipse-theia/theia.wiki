@@ -11,6 +11,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-11-26
  - Theia v0.13.0 release tentatively planned this Thursday November 28th
+ - Florent: Eclipse Che/Theia PR check
  - put your topic here
 
 # Minutes, 2019-11-19   
