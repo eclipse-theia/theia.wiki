@@ -9,11 +9,20 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 
-# Agenda, 2019-11-26
+# Agenda, 2019-12-03
+ - put your topic here
+
+# Minutes, 2019-11-26
  - Theia v0.13.0 release tentatively planned this Thursday November 28th
  - Florent: Eclipse Che/Theia PR check
+   - Is it ok to report Che failures in Theia PRs? No objection to give this a try. Report failures by posting a message to the PR that breaks Che. The idea is to be aware earlier that this happens, not to block merging of PRs that affect external applications. 
+   - the same idea could be useful in other cases, like some of our applications under `theia-ide`, like those in `theia-ide/theia-apps` and example apps like the one in `eclipse-theia/theia-cpp-extensions`
  - Rob: Package dependency strategies
- - put your topic here
+   - This is about Theia extensions depending on each other. There are things not working well ATM. e.g. some extensions depend on other ones only to get some needed API definitions, but then the implementation is also added to the Theia application, when sometimes not wanted. As well, even though Theia extensions are thought to be modular (only include those you need for a given app) the inter-dependencies that exist make it so that in practice it's hard/impossible to have applications that build/work without including most of the platform extensions.
+   - suggestion: split Theia extensions so that they are granular enough to be able to only use what's wanted, in a given application
+     - downside: will be a lot of work, will potentially explode the number of extensions in the repo
+   - suggestion: improve things "from the ground up" - fix specific issues instead of having a generic solution
+   - Rob opened the following related issue: [#6645](https://github.com/eclipse-theia/theia/issues/6645)
 
 # Minutes, 2019-11-19   
  - [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20994) for FFmpeg bundled with [Electron 4.2.11](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=20993) is `license_certified`, completing the checks for that version of Electron
