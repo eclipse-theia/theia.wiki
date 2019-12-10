@@ -9,10 +9,8 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 
-# Agenda, 2019-12-10
- - [Marc] I will be offsite for a workshop during the dev-meeting. I hope I can still join, but if not, can someone lead the meeting and update the minutes? 
- - Theia release 0.14.0: On December 19th, instead of Dec 26th? Any objections? 
- - put your topic here
+# Minutes, 2019-12-10
+ - Theia release 0.14.0: On December 19th, instead of Dec 26th? No objections! 
 
 # Minutes, 2019-12-03
  - Built-in VS Code extensions: Committers from several companies have been looking at how to package these in a nice way. WIP PR attempting to package them all as an extension pack (1 file): https://github.com/theia-ide/vscode-builtin-extensions/pull/13 . Need to do a fix in Theia as well to correctly support extension packs: https://github.com/eclipse-theia/theia/issues/6611 . Another issue was also mentioned about plugins not working after a reload, may also need to be addressed before this works well. 
