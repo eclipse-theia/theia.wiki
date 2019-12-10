@@ -10,7 +10,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 
 # Agenda, 2019-12-10
- - Theia release 0.14.0: On December 19th, instead of Dec 26th? 
+ - [Marc] I will be offsite for a workshop during the dev-meeting. I hope I can still join, but if not, can someone lead the meeting and update the minutes? 
+ - Theia release 0.14.0: On December 19th, instead of Dec 26th? Any objections? 
  - put your topic here
 
 # Minutes, 2019-12-03
