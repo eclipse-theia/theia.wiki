@@ -8,6 +8,9 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2019-12-17
+- Reminder: release 0.14.0 this week
+- add your item here
 
 # Minutes, 2019-12-10
  - Theia release 0.14.0: On December 19th, instead of Dec 26th? No objections! 
