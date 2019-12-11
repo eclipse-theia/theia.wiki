@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-12-17
 - Reminder: release 0.14.0 this week
+- Jacques: Should we put the Dev meeting summary in a yearly sub-folder 
 - add your item here
 
 # Minutes, 2019-12-10
