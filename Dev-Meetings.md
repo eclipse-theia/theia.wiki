@@ -10,7 +10,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2019-12-17
 - Reminder: release 0.14.0 this week
-- Jacques: Should we put the Dev meetings summary in a yearly sub-folder?
+- [Jacques] Should we put the Dev meetings summary in a yearly sub-folder?
+- [Marc] vscode-builtin-extensions: publishing "next" on GH more difficult than anticipated. For now will commit the vsix packaging part so one can easily get the built-ins locally or from Gitpod
 - add your item here
 
 # Minutes, 2019-12-10
