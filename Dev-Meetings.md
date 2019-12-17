@@ -17,6 +17,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
   - Added an entry above for Jan 7th - if someone adds items, a meeting will be held. Else we continue on Jan 14
 - Reminder: release 0.14.0 this week
 - [Jacques] Should we put the Dev meetings summary in a yearly sub-folder?
+  - would perhaps be more tidy, but lose ability to easily search across all minutes of meetings
+  - no strong opinions one way or the other, current way seems to work fine
 - [Marc] vscode-builtin-extensions: publishing "next" on GH more difficult than anticipated. For now will commit the vsix packaging part so one can easily get the built-ins locally or from Gitpod
   - Marc then to make a manual GH (pre-)release, using vscode 1.39.1 baseline (as requested by Red Hat)
   - Interested people can help test the pre-release, and when we're satisfied, we can make it a solid release
