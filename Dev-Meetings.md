@@ -8,11 +8,26 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2019-12-17
+# Agenda, 2020-01-07
+- Tentative meeting - a meeting will be held if agenda items are added
+- add your item here
+
+# Minutes, 2019-12-17
+- Next dev-meeting? Jan 7th? Jan 14th? 
+  - Added an entry above for Jan 7th - if someone adds items, a meeting will be held. Else we continue on Jan 14
 - Reminder: release 0.14.0 this week
 - [Jacques] Should we put the Dev meetings summary in a yearly sub-folder?
 - [Marc] vscode-builtin-extensions: publishing "next" on GH more difficult than anticipated. For now will commit the vsix packaging part so one can easily get the built-ins locally or from Gitpod
-- add your item here
+  - Marc then to make a manual GH (pre-)release, using vscode 1.39.1 baseline (as requested by Red Hat)
+  - Interested people can help test the pre-release, and when we're satisfied, we can make it a solid release
+  - This release can then be used to update example applications and others, to use vs code extensions instead of some of the Theia-specific extensions. 
+- Anton mentioned the `theming` feature he's working on. It will break Theia extensions that make use of current Theia theme colors, being replaced with vscode's. 
+  - Better to wait for next month, when it can be merged earlier in the release cycle, giving some time to extenders to adapt
+  - The upcoming PR will be the place to discuss this. 
+- NSFW file watcher: some concerns about this dependency - does not seem to be very actively maintained. 
+  - [ARM] have some unspecified issue(s) with it (feel free to update here!)
+  - In the beginning we used Chokidar, but it would perform a workspace scan at startup which would affect performance with some workspaces
+  - There are potential theia-level optimizations to be done with file watchers. e.g. each client using a common workspace will have their own set of duplicated watchers
 
 # Minutes, 2019-12-10
  - Theia release 0.14.0: On December 19th, instead of Dec 26th? No objections! 
