@@ -286,6 +286,17 @@ export namespace DirtyDiffModel {
 > Why? Otherwise, there is no guarantee that new colors don't look alien for a random VS Code color theme.
 <a name="theming-theia-colors"></a>
 * [4.](#theming-theia-colors) Apply different color values only in concrete Theia themes, see [Light (Theia)](https://github.com/eclipse-theia/theia/blob/master/packages/monaco/data/monaco-themes/vscode/light_theia.json), [Dark (Theia)](https://github.com/eclipse-theia/theia/blob/master/packages/monaco/data/monaco-themes/vscode/dark_theia.json) and [High Contrast (Theia)](https://github.com/eclipse-theia/theia/blob/master/packages/monaco/data/monaco-themes/vscode/hc_theia.json) themes.
+<a name="theming-variable-naming"></a>
+* [5.](#theming-variable-naming) Names of variable follow the `object.property` pattern.
+```ts
+// bad
+'button.secondary.foreground'
+'button.secondary.disabled.foreground'
+
+// good
+'secondaryButton.foregrond'
+'secondaryButton.disabledForegrond'
+```
 
 ## React
 <a name="no-bind-fn-in-event-handlers"></a>
