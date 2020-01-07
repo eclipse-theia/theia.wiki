@@ -14,7 +14,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
     - editor team (lead: Artem): Theia (and related work to make it work into Eclipse Che)
       * (+) Roman & Vlad
     - plugins team (lead: Eric): VS Code extensions support
-      * (+) VitaliyP & Ihor
+      * (+) VitaliyG & Ihor
     - languages team (lead: Thomas): work related to support of languages
       * (+) Josh, Viktor, Valerii, Sun
 - add your item here
