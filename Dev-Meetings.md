@@ -8,7 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-01-07
+# Agenda, 2020-01-14
+- add your item here
+
+# Minutes, 2020-01-07
 - Florent: https://github.com/eclipse-theia/theia/network/alerts
 - Florent: Update on Red Hat internal teams working on Theia/VS Code:
     - editor team (lead: Artem): Theia (and related work to make it work into Eclipse Che)
