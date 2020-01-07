@@ -9,7 +9,6 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-01-07
-- Tentative meeting - a meeting will be held if agenda items are added
 - Florent: Update on Red Hat internal teams working on Theia/VS Code:
     - editor team (lead: Artem): Theia (and related work to make it work into Eclipse Che)
       * (+) Roman & Vlad
