@@ -14,7 +14,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Minutes, 2020-01-07
 - Florent: https://github.com/eclipse-theia/theia/network/alerts
   - looks that the dependency with security flaw, `handlebars`, is used as a dev-dependency in Theia, which makes it less of a worry since it will not typically be present in production Theia applications.
-  - advice from the link: "Upgrade handlebars to version 4.3.0 or later": it looks like the version that I see installed, `4.5.1`, is already ok then. 
+  - advice from the link: "Upgrade handlebars to version 4.3.0 or later": it looks like the version that I see installed, `4.5.1`, is already ok then. False positive? 
 - Florent: Update on Red Hat internal teams working on Theia/VS Code:
     - editor team (lead: Artem): Theia (and related work to make it work into Eclipse Che)
       * (+) Roman & Vlad
