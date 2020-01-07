@@ -17,7 +17,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
       * (+) VitaliyG & Ihor
     - languages team (lead: Thomas): work related to support of languages
       * (+) Josh, Viktor, Valerii, Sun
-- add your item here
+- [C/C++] arm are investigating ways to optimize clangd usage for the "web" version of their IDE. Of potential interest is to find a way to share compilation database and clangd instances between users, instead of each one having a dedicated one. 
+  - The Ericsson team has a clangd committer, that may be able to give feedback about these ideas
 
 # Minutes, 2019-12-17
 - Next dev-meeting? Jan 7th? Jan 14th? 
