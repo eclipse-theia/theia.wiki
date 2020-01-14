@@ -9,6 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-01-14
+- Anton: Any plans for TheiaCon this year?
 - add your item here
 
 # Minutes, 2020-01-07
