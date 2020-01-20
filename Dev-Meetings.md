@@ -9,6 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-01-21
+- Verification of licenses for builtin extensions ([Pull Request: #6883](https://github.com/eclipse-theia/theia/pull/6883), [Issue: #6926](https://github.com/eclipse-theia/theia/issues/6926))
 - add your item here
 
 # Minutes, 2020-01-14
