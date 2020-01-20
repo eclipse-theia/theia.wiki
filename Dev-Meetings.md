@@ -8,11 +8,21 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-01-14
-- Anton: Any plans for TheiaCon this year?
-- Marc: Theia-based products: strategies to handle dependencies incl Theia extensions while permitting local customizations? e.g. use git submodules to have theia platform + some external extensions source code together and built IDE from that vs having sources in their respective repos, modify/built and publish to internal registry, then build IDE from package.json, pulling from internal registry. Best practices? 
-- Artem: monaco upgrade https://github.com/eclipse-theia/theia/issues/5412#issuecomment-574102250
+# Agenda, 2020-01-21
 - add your item here
+
+# Minutes, 2020-01-14
+- Anton: Any plans for TheiaCon this year?
+  - need to check with Andreas From if Ericsson premises in Kista is an option again this year.
+  - Could it be in North America? (e.g. Ericsson premises in Montreal). Would it be more difficult to get good attendance?
+- Marc: Theia-based products: strategies to handle dependencies incl Theia extensions while permitting local customizations? e.g. use git submodules to have theia platform + some external extensions source code together and built IDE from that vs having sources in their respective repos, modify/built and publish to internal registry, then build IDE from package.json, pulling from internal registry. Best practices? 
+  - When possible using DI is the best option
+  - Potential real-life examples, to take inspiration from: 
+    - Arduino Pro IDE (source code not yet public but will be), 
+    - [Eclipse Che](https://github.com/eclipse/che-theia) uses a source code patching strategy for "hot fixes" / temporary patches
+- Artem: monaco upgrade https://github.com/eclipse-theia/theia/issues/5412#issuecomment-574102250
+- Paul is working on a [PR](https://github.com/eclipse-theia/theia/pull/6897) to use Typescript "build mode", which promises shorter build time
+- Vince is working on a [PR](https://github.com/eclipse-theia/theia/pull/6883) to add VS Code built-in extensions and remove most native language Theia extensions in the main repo's example applications. Next step: update the example applications under `theia-ide/theia-apps`
 
 # Minutes, 2020-01-07
 - Florent: https://github.com/eclipse-theia/theia/network/alerts
