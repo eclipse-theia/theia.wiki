@@ -10,6 +10,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-01-21
 - Verification of licenses for builtin extensions ([Pull Request: #6883](https://github.com/eclipse-theia/theia/pull/6883), [Issue: #6926](https://github.com/eclipse-theia/theia/issues/6926))
+- Anton: How to migrate to VS Code extension for Git support?
+  - https://spectrum.chat/theia/dev/what-happens-to-amend-last-commit-button-after-move-to-git-vscode-extensions~061c5e70-c2f0-49cc-93cd-a1bbf4e14f6a
+  - https://github.com/eclipse-theia/theia/pull/6381#discussion_r368348625
 - add your item here
 
 # Minutes, 2020-01-14
