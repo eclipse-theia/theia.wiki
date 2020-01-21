@@ -8,15 +8,23 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-01-21
+# Agenda, 2020-01-28
+- add your item here
+
+# Minutes, 2020-01-21
 - Verification of licenses for builtin extensions ([Pull Request: #6883](https://github.com/eclipse-theia/theia/pull/6883), [Issue: #6926](https://github.com/eclipse-theia/theia/issues/6926))
+  - [Process] When to update the built-ins? e.g. update them to latest every month?
+    - option: try to follow vs code including support for provisional extensions APIs. This way hopefully all built-ins should work
+    - option: each month produce fresh set of builtins based on latest vs code, test them and use those that work. Keep using older version of those that don't work. 
+    - License check will need to be done whenever we update the built-ins being used in the repo
 - Anton: How to migrate to VS Code extension for Git support?
   - https://spectrum.chat/theia/dev/what-happens-to-amend-last-commit-button-after-move-to-git-vscode-extensions~061c5e70-c2f0-49cc-93cd-a1bbf4e14f6a
   - https://github.com/eclipse-theia/theia/pull/6381#discussion_r368348625
-- We have a new committer: Vitaliy Guliy - welcome!
+  - Many seem to like the "amend" button
+  - There may be a way to add the button to the vscode builtin version of git without changing its code (without forking/maintaining the extension). If that works, let's keep the button.
+- We have a "new old" committer: Vitaliy Guliy - welcome back!
 - [vscode builtins] Vince has merged his [PR](https://github.com/eclipse-theia/theia/pull/6883). It adds most builtins to the main Theia repo's example applications. There's a new download script that's part of `@theia/cli` and can be used to fetch vscode extensions from GH releases. The Theia-specific language and debug extensions are removed from the examples apps (but not from the repo yet): Typescript, node-debug, Java, Python, as well as merge-conflicts, textmate-grammars and tslint.
   - next step: update the apps under `theia-ide/theia-apps`, then remove the Theia-specific extensions above from the main repo. 
-- add your item here
 
 # Minutes, 2020-01-14
 - Anton: Any plans for TheiaCon this year?
