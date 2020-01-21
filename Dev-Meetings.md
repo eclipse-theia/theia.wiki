@@ -13,6 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - Anton: How to migrate to VS Code extension for Git support?
   - https://spectrum.chat/theia/dev/what-happens-to-amend-last-commit-button-after-move-to-git-vscode-extensions~061c5e70-c2f0-49cc-93cd-a1bbf4e14f6a
   - https://github.com/eclipse-theia/theia/pull/6381#discussion_r368348625
+- We have a new committer: Vitaliy Guliy - welcome!
 - add your item here
 
 # Minutes, 2020-01-14
