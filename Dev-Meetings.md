@@ -14,6 +14,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
   - https://spectrum.chat/theia/dev/what-happens-to-amend-last-commit-button-after-move-to-git-vscode-extensions~061c5e70-c2f0-49cc-93cd-a1bbf4e14f6a
   - https://github.com/eclipse-theia/theia/pull/6381#discussion_r368348625
 - We have a new committer: Vitaliy Guliy - welcome!
+- [vscode builtins] Vince has merged his [PR](https://github.com/eclipse-theia/theia/pull/6883). It adds most builtins to the main Theia repo's example applications. There's a new download script that's part of `@theia/cli` and can be used to fetch vscode extensions from GH releases. The Theia-specific language and debug extensions are removed from the examples apps (but not from the repo yet): Typescript, node-debug, Java, Python, as well as merge-conflicts, textmate-grammars and tslint.
+  - next step: update the apps under `theia-ide/theia-apps`, then remove the Theia-specific extensions above from the main repo. 
 - add your item here
 
 # Minutes, 2020-01-14
