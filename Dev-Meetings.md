@@ -9,6 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-01-28
+- We have a new committer: welcome to Jan Keromnes. 
 - add your item here
 
 # Minutes, 2020-01-21
