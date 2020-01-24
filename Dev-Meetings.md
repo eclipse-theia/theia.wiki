@@ -16,7 +16,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - Verification of licenses for builtin extensions ([Pull Request: #6883](https://github.com/eclipse-theia/theia/pull/6883), [Follow-up issue: #6926](https://github.com/eclipse-theia/theia/issues/6926))
   - vs code extensions are self-contained and their dependencies are not reflected in our repos `yarn.lock` file, that's used as the source of information for our dependencies license verification. As well they are `webpacked` and so do not have a `node_modules` folder of their own. So we need another way of making sure the licenses are ok for the Foundation. 
     - We have extracted the dependencies from the various `package.json` of the built-ins, put them together into a bogus `package.json` and run `npm install` on it, then use the resulting `package-lock.json` as input to the license check process (as documented on the wiki). 
-    - Follow-up issue is to smooth-out this process and document it
+    - [Follow-up issue](https://github.com/eclipse-theia/theia/issues/6926) to smooth-out this process and document it
   - [Process] When to update the built-ins? e.g. update them to latest every month?
     - option: try to follow vs code including support for provisional extensions APIs. This way hopefully all built-ins should work
     - option: each month produce fresh set of builtins based on latest vs code, test them and use those that work. Keep using older version of those that don't work. 
