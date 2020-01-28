@@ -12,7 +12,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - We have a new committer: welcome to Jan Keromnes. 
 - Florent: VS Code filesystem vs Theia core filesystem: Stat object and FileType:
    https://github.com/eclipse-theia/theia/blob/39d6cc67d8a8a97036886ab15d0852cf0094c61d/packages/filesystem/src/common/filesystem.ts#L244-LL270 vs https://github.com/microsoft/vscode/blob/27713adad54d7c090346e3478a76c90abb74d139/src/vs/platform/files/common/files.ts#L206-L227
-
+- `0.15.0` release on Jan 30th. 
 - add your item here
 
 # Minutes, 2020-01-21
