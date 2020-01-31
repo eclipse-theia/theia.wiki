@@ -8,12 +8,17 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-01-28
+# Agenda, 2020-02-04
+- GitHub `eclipse-theia/theia` project membership / write access for committers: There might still be committers that do not have write access to the main repo.  For this to work, it's necessary to configure your GH username on your Eclipse profile: log-on on eclipse.org, then "edit my account". It's under the "Social Media Links" section. Once this is done you should receive an invite by email to join the GH organization, which you need to accept.
+- add your items here
+
+# Minutes, 2020-01-28
 - We have a new committer: welcome to Jan Keromnes. 
 - Florent: VS Code filesystem vs Theia core filesystem: Stat object and FileType:
    https://github.com/eclipse-theia/theia/blob/39d6cc67d8a8a97036886ab15d0852cf0094c61d/packages/filesystem/src/common/filesystem.ts#L244-LL270 vs https://github.com/microsoft/vscode/blob/27713adad54d7c090346e3478a76c90abb74d139/src/vs/platform/files/common/files.ts#L206-L227
+  - ok to update Theia's filesystem API so this works in VS Code extensions that use these APIs we do not yet have
 - `0.15.0` release on Jan 30th. 
-- add your item here
+- VS Code built-ins: the ones we have published are not latest vs upstream. The published version (1.39.1) is almost the latest in which the `markdown` extension can work, since soon after a provisional API was added that Theia does not have. We can try to "mix-and-match", keeping an older version of extensions when the newer version breaks in Theia, along with newer version for those that do work. 
 
 # Minutes, 2020-01-21
 - Verification of licenses for builtin extensions ([Pull Request: #6883](https://github.com/eclipse-theia/theia/pull/6883), [Follow-up issue: #6926](https://github.com/eclipse-theia/theia/issues/6926))
