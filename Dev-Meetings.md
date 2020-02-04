@@ -20,6 +20,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
     - Deprecate and remove the theia-extensions superseded by vscode extensions (Marc)
   - Marketplace
     - register open-vsx.org and host a marketplace (Miro)
+      - (Jan) Update: TypeFox just registered open-vsx.org, and Miro may start working on a test deployment this week
     - Reach out to extension developers, create PRs to include publishing to open-vsx
 Prepare one or two example PRs and then share (Sven)
     - CI job or script for pushing built-ins to registry (Marc)
