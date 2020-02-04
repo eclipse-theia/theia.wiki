@@ -15,7 +15,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
     - Minimal: Adopter’s documentation, getting started, tutorial, write tests (Sven) [#7069](https://github.com/eclipse-theia/theia/issues/7069)
     - Update Readme / Roadmap (Sven) [#7070](https://github.com/eclipse-theia/theia/issues/7070)
     - Improve extensions readme (Marc) [#6518](https://github.com/eclipse-theia/theia/issues/6518)
-    - Go though code and mark stable api as `@API` (widget, application-shell, frontend contribution, etc.) (Anton)
+    - Go though code and mark stable api as `@API` (widget, application-shell, frontend contribution, etc.) (Anton) [#7071](https://github.com/eclipse-theia/theia/issues/7071)
   - VS Code Compatibility
     - Update theia-apps using VS Code extensions (Marc)
     - Deprecate and remove the theia-extensions superseded by vscode extensions (Marc)
