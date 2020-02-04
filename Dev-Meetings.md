@@ -13,7 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
   - Date: March 26th 2020
   - Documentation
     - Minimal: Adopter’s documentation, getting started, tutorial, write tests (Sven) [#7069](https://github.com/eclipse-theia/theia/issues/7069)
-    - Update Readme / Roadmap (Sven)
+    - Update Readme / Roadmap (Sven) [#7070](https://github.com/eclipse-theia/theia/issues/7070)
     - Improve extensions readme (Marc) [#6518](https://github.com/eclipse-theia/theia/issues/6518)
     - Go though code and mark stable api as `@API` (widget, application-shell, frontend contribution, etc.) (Anton)
   - VS Code Compatibility
