@@ -17,8 +17,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
     - Improve extensions readme (Marc) [#6518](https://github.com/eclipse-theia/theia/issues/6518)
     - Go though code and mark stable api as `@API` (widget, application-shell, frontend contribution, etc.) (Anton) [#7071](https://github.com/eclipse-theia/theia/issues/7071)
   - VS Code Compatibility
-    - Update theia-apps using VS Code extensions (Marc)
-    - Deprecate and remove the theia-extensions superseded by vscode extensions (Marc)
+    - Update theia-apps using VS Code extensions (Marc) [#6183](https://github.com/eclipse-theia/theia/issues/6183)
+    - Deprecate and remove the theia-extensions superseded by vscode extensions (Marc) [#6933](https://github.com/eclipse-theia/theia/pull/6933)
   - Marketplace
     - register open-vsx.org and host a marketplace (Miro)
       - (Jan) Update: TypeFox just registered open-vsx.org, and Miro may start working on a test deployment this week
