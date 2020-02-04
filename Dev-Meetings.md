@@ -9,7 +9,26 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-02-04
-- GitHub `eclipse-theia/theia` project membership / write access for committers: There might still be committers that do not have write access to the main repo.  For this to work, it's necessary to configure your GH username on your Eclipse profile: log-on on eclipse.org, then "edit my account". It's under the "Social Media Links" section. Once this is done you should receive an invite by email to join the GH organization, which you need to accept.
+- Theia 1.0 items - anything else? 
+  - Documentation
+    - Minimal: Adopter’s documentation, getting started, tutorial, write tests (Sven)
+    - Update Readme / Roadmap (Sven)
+    - Improve extensions readme (Marc)
+    - Go though code and mark stable api as `@API` (widget, application-shell, frontend contribution, etc.) (Anton)
+  - VS Code Compatibility
+    - Update theia-apps using VS Code extensions (Marc)
+    - Deprecate and remove the theia-extensions superseded by vscode extensions (Marc)
+  - Marketplace
+    - register open-vsx.org and host a marketplace (Miro)
+    - Reach out to extension developers, create PRs to include publishing to open-vsx
+Prepare one or two example PRs and then share (Sven)
+    - CI job or script for pushing built-ins to registry (Marc)
+    - Merge extension widget (Anton)
+- Theia Developer Conference 2020
+  - Figure out location (Europe preferred)
+  - Date: Early June
+  - Format like last year (one track, two days).
+- GitHub `eclipse-theia/theia` project membership / write access for committers: There might still be committers that do not have write access to the main repo.  __For this to work, it's necessary to configure your GH username on your Eclipse profile__: log-on on eclipse.org, then "edit my account". It's under the "Social Media Links" section. Once this is done you should receive an invite by email to join the GH organization, which you need to accept.
 - add your items here
 
 # Minutes, 2020-01-28
