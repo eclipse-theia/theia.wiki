@@ -8,7 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-02-04
+# Agenda, 2020-02-11
+- add your items here
+
+# Minutes, 2020-02-04
 - Theia 1.0 items - anything else? 
   - Milestone: https://github.com/eclipse-theia/theia/milestone/11
   - Date: March 26th 2020
@@ -16,6 +19,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
     - Minimal: Adopter’s documentation, getting started, tutorial, write tests (Sven) [#7069](https://github.com/eclipse-theia/theia/issues/7069)
     - Update Readme / Roadmap (Sven) [#7070](https://github.com/eclipse-theia/theia/issues/7070)
     - Improve extensions readme (Marc) [#6518](https://github.com/eclipse-theia/theia/issues/6518)
+      - See [here](https://github.com/eclipse-theia/theia/pull/7077) for a proposed template for individual Theia extensions README. The README is also used as documentation on npm, for each given extension.
     - Go though code and mark stable api as `@API` (widget, application-shell, frontend contribution, etc.) (Anton) [#7071](https://github.com/eclipse-theia/theia/issues/7071)
   - VS Code Compatibility
     - Update theia-apps using VS Code extensions (Marc) [#6183](https://github.com/eclipse-theia/theia/issues/6183)
@@ -32,7 +36,6 @@ Prepare one or two example PRs and then share (Sven)
   - Date: Early June
   - Format like last year (one track, two days).
 - GitHub `eclipse-theia/theia` project membership / write access for committers: There might still be committers that do not have write access to the main repo.  __For this to work, it's necessary to configure your GH username on your Eclipse profile__: log-on on eclipse.org, then "edit my account". It's under the "Social Media Links" section. Once this is done you should receive an invite by email to join the GH organization, which you need to accept.
-- add your items here
 
 # Minutes, 2020-01-28
 - We have a new committer: welcome to Jan Keromnes. 
