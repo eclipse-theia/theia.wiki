@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-02-11
 - Anton: get rid of monaco-languageclient: https://github.com/eclipse-theia/theia/issues/7100
+- We have a new committer: welcome to Vladyslav Zhukovskyi!
 - add your items here
 
 # Minutes, 2020-02-04
