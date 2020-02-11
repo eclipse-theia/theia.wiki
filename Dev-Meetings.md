@@ -13,6 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - We have a new committer: welcome to Vladyslav Zhukovskyi!
 - [Theia 1.0] A [milestone](https://github.com/eclipse-theia/theia/milestone/11) was created to track the items for the `1.0` release.
 - [Theia 1.0] Improve extensions readme. See PR and comment if you'd like anything changed - next step is to update other extensions' READMEs following same template: [\[getting-started\] update extension readme following updated template](https://github.com/eclipse-theia/theia/pull/7077)
+- [Electron][builtins][packaging] Ongoing discussion about how to package Electron Theia apps that include VS Code extensions. Should extensions be unzipped or kept as `.vsix`? See [here](https://github.com/eclipse-theia/theia/pull/7093#issuecomment-583820160). 
 - add your items here
 
 # Minutes, 2020-02-04
