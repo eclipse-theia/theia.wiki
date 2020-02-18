@@ -15,7 +15,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Minutes, 2020-02-11
 - Anton: get rid of monaco-languageclient: https://github.com/eclipse-theia/theia/issues/7100
-  - timeline: after 1.0. 
+  - timeline: after 1.0. Need to port remaining existing extension(s) first. e.g. @theia/cpp
   - In the meantime, potentially the last Monaco update is ongoing: https://github.com/eclipse-theia/theia/pull/7149
 - We have a new committer: welcome to Vladyslav Zhukovskyi!
 - [Theia 1.0] A [milestone](https://github.com/eclipse-theia/theia/milestone/11) was created to track the items for the `1.0` release.
