@@ -8,11 +8,13 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2020-02-25
+- [kittaakos] We want to change the location of the user-defined settings and align the logic with VS Code. See [here](https://github.com/eclipse-theia/theia/pull/6650#issuecomment-590311916).
+- add your items here
+
 # Agenda, 2020-02-18
 - We have two new committers: welcome to Mykola Morhun and Alexander Andrienko
 - [tsmaeder] Licensing and location of C++ VS Code extension and similar.
-- [kittaakos] We want to change the location of the user-defined settings and align the logic with VS Code. See [here](https://github.com/eclipse-theia/theia/pull/6650#issuecomment-590311916).
-- add your items here
 
 # Minutes, 2020-02-11
 - Anton: get rid of monaco-languageclient: https://github.com/eclipse-theia/theia/issues/7100
