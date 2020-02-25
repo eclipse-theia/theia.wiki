@@ -13,6 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - Remove deprecated extensions for Thursday's release? [#6933](https://github.com/eclipse-theia/theia/pull/6933)
   - the main repo's examples (browser and electron) have already been updated to include the builtins
   - the main images of **theia-apps** have been updated and merged, remaining images are low-priority with a pull-request ready [theia-apps#312](https://github.com/theia-ide/theia-apps/pull/312)
+  - might be blocked by documentation efforts [#6946](https://github.com/eclipse-theia/theia/issues/6946) and [#6947](https://github.com/eclipse-theia/theia/issues/6947)
 - add your items here
 
 # Agenda, 2020-02-18
