@@ -10,6 +10,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-02-25
 - [kittaakos] We want to change the location of the user-defined settings and align the logic with VS Code. See [here](https://github.com/eclipse-theia/theia/pull/6650#issuecomment-590311916).
+- Remove deprecated extensions for Thursday's release? [#6933](https://github.com/eclipse-theia/theia/pull/6933)
+  - the main repo's examples (browser and electron) have already been updated to include the builtins
+  - the main images of **theia-apps** have been updated and merged, remaining images are low-priority with a pull-request ready [theia-apps#312](https://github.com/theia-ide/theia-apps/pull/312)
 - add your items here
 
 # Agenda, 2020-02-18
