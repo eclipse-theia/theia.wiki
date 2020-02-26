@@ -36,6 +36,19 @@ The following are migration steps for any applications who wish to use **builtin
     "vscode-builtin-csharp": "https://github.com/theia-ide/vscode-builtin-extensions/releases/download/v1.39.1-prel/csharp-1.39.1-prel.vsix"
 }
 ```
+5. Plugins can be downloaded using the new `theia download:plugins` script provided by the `@theia/cli` extension.
+For example:
+
+```json
+"scripts": {
+  "prepare": "yarn build && yarn download:plugins",
+  "build": "theia rebuild:electron && theia build",
+  "start": "electron scripts/theia-electron-main.js",
+  "package": "electron-builder",
+  "package:preview": "electron-builder --dir",
+  "download:plugins": "theia download:plugins"
+},
+```
 
 ## Additional Examples
 
