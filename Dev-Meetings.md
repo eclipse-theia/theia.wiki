@@ -8,6 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2020-03-03
+- Anton: replacing resolution of VS Code extension URIs (`vscode:extension/canonicalPublisher.canonicalName`) against VSX Open Registry instead of VS Code Marketplace - https://github.com/eclipse-theia/theia/pull/6655#issuecomment-593582431
+- add your items here
+
 # Agenda, 2020-02-25
 - [kittaakos] We want to change the location of the user-defined settings and align the logic with VS Code. See [here](https://github.com/eclipse-theia/theia/pull/6650#issuecomment-590311916).
 - Remove deprecated extensions for Thursday's release? [#6933](https://github.com/eclipse-theia/theia/pull/6933)
