@@ -10,9 +10,10 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-03-03
 - Anton: remove resolution of VS Code extension URIs (`vscode:extension/canonicalPublisher.canonicalName`) against VS Code Marketplace by default - https://github.com/eclipse-theia/theia/pull/6655#issuecomment-593582431
+- Theia Developer Conference 2020: Looks like it can happen again in Kista @Ericsson headquarters. However some concerns about this new virus going around the globe: if things deteriorate in the coming months, it could be difficult to go ahead with the physical event. Should we consider doing this as an online event? At least as fall-back?
 - add your items here
 
-# Agenda, 2020-02-25
+# Minutes, 2020-02-25
 - [kittaakos] We want to change the location of the user-defined settings and align the logic with VS Code. See [here](https://github.com/eclipse-theia/theia/pull/6650#issuecomment-590311916).
 - Remove deprecated extensions for Thursday's release? [#6933](https://github.com/eclipse-theia/theia/pull/6933)
   - the main repo's examples (browser and electron) have already been updated to include the builtins
