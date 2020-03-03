@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-03-03
-- Anton: replacing resolution of VS Code extension URIs (`vscode:extension/canonicalPublisher.canonicalName`) against VSX Open Registry instead of VS Code Marketplace - https://github.com/eclipse-theia/theia/pull/6655#issuecomment-593582431
+- Anton: remove resolution of VS Code extension URIs (`vscode:extension/canonicalPublisher.canonicalName`) against VS Code Marketplace by default - https://github.com/eclipse-theia/theia/pull/6655#issuecomment-593582431
 - add your items here
 
 # Agenda, 2020-02-25
