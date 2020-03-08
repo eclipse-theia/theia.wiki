@@ -49,6 +49,18 @@ For example:
   "download:plugins": "theia download:plugins"
 },
 ```
+6. The plugins directory must be referenced so the application can successfully locate them.<br /> There are two approaches to satisfy the lookup:
+
+   - Use the `THEIA_DEFAULT_PLUGINS` environment variable:
+
+   ```bash
+   export THEIA_DEFAULT_PLUGINS=local-dir://absolute-path-to-plugins-folder
+   ```
+   - Use the command line option:
+
+   ```bash
+   theia start --plugins=local-dir:../../plugins
+   ```
 
 ## Additional Examples
 
