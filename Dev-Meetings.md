@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-03-10
 - [Theia 1.0] [update individual ext readmes](https://github.com/eclipse-theia/theia/pull/7254) PR is under review. Since deeper knowledge about the various extensions is spread among committers, it would be good if many had a look and commented about extensions they know. 
+- [Theia 1.0] Only a couple of weeks left to complete [Milestone items](https://github.com/eclipse-theia/theia/milestone/11) before v1.0 release on March 26th!
 - We have a new committer: welcome to Victor Rubezhny!
 - [Theia dev conf 2020] Initial planning meeting held. Given current uncertainty about international travel and events, it's been decided to aim for mid-September. Next planning meeting scheduled for mid-April
 - [security] A while ago a potential security vulnerability, affecting Theia, was reported to the Eclipse Foundation. Following their [process](https://www.eclipse.org/projects/handbook/#vulnerability-cve), a [bugzilla](https://bugs.eclipse.org/bugs/show_bug.cgi?id=551747) was created and made readable only by project committers. A fix was recently merged to address the issue (see details in the bugzilla). We are now at the point where the vulnerability needs to be made public. 
