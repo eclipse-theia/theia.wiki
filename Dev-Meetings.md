@@ -15,6 +15,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - [Theia dev conf 2020] Initial planning meeting held. Given current uncertainty about international travel and events, it's been decided to aim for mid-September. Next planning meeting scheduled for mid-April
 - [security] A while ago a potential security vulnerability, affecting Theia, was reported to the Eclipse Foundation. Following their [process](https://www.eclipse.org/projects/handbook/#vulnerability-cve), a [bugzilla](https://bugs.eclipse.org/bugs/show_bug.cgi?id=551747) was created and made readable only by project committers. A fix was recently merged to address the issue (see details in the bugzilla). We are now at the point where the vulnerability needs to be made public. 
   - last chance for committers to have a look and validate the fix, before the Foundation proceeds with making the flaw public.
+- Florent: new vsix releases ? https://github.com/theia-ide/vscode-builtin-extensions/releases
 - add your items here
 
 # Minutes, 2020-03-03
