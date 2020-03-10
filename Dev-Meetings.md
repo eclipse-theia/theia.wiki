@@ -1,6 +1,6 @@
 # Purpose
 
-Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
+Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
 
 # Meeting details 
 https://bluejeans.com/242345344
@@ -9,7 +9,6 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-03-10
-- Meeting time:: until the fall, the meeting time is 2PM UTC (i.e. back to the usual local time: 10:00 Americas, 16:00 Europe)
 - [Theia 1.0] [update individual ext readmes](https://github.com/eclipse-theia/theia/pull/7254) PR is under review. Since deeper knowledge about the various extensions is spread among committers, it would be good if many had a look and commented about extensions they know. 
 - We have a new committer: welcome to Victor Rubezhny!
 - [Theia dev conf 2020] Initial planning meeting held. Given current uncertainty about international travel and events, it's been decided to aim for mid-September. Next planning meeting scheduled for mid-April
