@@ -8,9 +8,15 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-03-17
+# Agenda, 2020-03-24
+ - add your item here
+
+# Minutes, 2020-03-17
 - [Theia 1.0] Moving (press) release date to March 31st. (Sven)
+  - Plan: release as planned on March 26th but do not publicise it until 31st
+  - Theia app developers that have a `yarn.lock` will continue to use whatever Theia version they're already using and should not be negatively impacted
 - Any interest in Theia extension that allows you to test language plugin results directly (Josh)
+  - Sounds interesting. Josh to look into the Theia test API and determine if his extension has extra features that he could add to it
 
 # Minutes, 2020-03-10
 - [Theia 1.0] [update individual ext readmes](https://github.com/eclipse-theia/theia/pull/7254) PR is under review. Since deeper knowledge about the various extensions is spread among committers, it would be good if many had a look and commented about extensions they know. 
