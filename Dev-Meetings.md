@@ -14,7 +14,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Minutes, 2020-03-17
 - [Theia 1.0] Moving (press) release date to March 31st. (Sven)
   - Plan: release as planned on March 26th but do not publicise it until 31st
-  - Theia app developers that have a `yarn.lock` will continue to use whatever Theia version they're already using and should not be negatively impacted
+  - Theia app developers that have a `yarn.lock` will continue to use whatever Theia version they're already using and should not be negatively impacted (i.e. by API breakage)
 - Any interest in Theia extension that allows you to test language plugin results directly (Josh)
   - Sounds interesting. Josh to look into the Theia test API and determine if his extension has extra features that he could add to it
 
