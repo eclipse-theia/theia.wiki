@@ -9,7 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-03-24
- - starting `next week` the dev meeting is back to the regular local time for North America
+ - starting `next week` the dev meeting is back to the regular local time for North America (2PM UTC)
  - last stretch for Theia 1.0.0. The plan is to build/publish this Thursday but not publicize it until the Foundation does, next Tuesday. Some tasks remain to be completed: https://github.com/eclipse-theia/theia/milestone/11
  - add your item here
 
