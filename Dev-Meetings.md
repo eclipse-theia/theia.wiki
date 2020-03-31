@@ -7,6 +7,8 @@ https://bluejeans.com/242345344
 
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
+# Agenda, 2020-03-31
+ - User-level preferences and tasks: how to handle the case and finding interested parties (Thomas Mäder)
 
 # Agenda, 2020-03-24
  - starting `next week` the dev meeting is back to the regular local time for North America (2PM UTC)
