@@ -8,6 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2020-04-07
+
+- git: start using 'git' and 'git-ui' builtins in the examples: https://github.com/eclipse-theia/theia/issues/7482
+
 # Agenda, 2020-03-31
  - Official Theia 1.0 release today! Thanks to all contributors and committers that have made this possible! Press release: http://www.globenewswire.com/news-release/2020/03/31/2009010/0/en/The-Eclipse-Foundation-Releases-Eclipse-Theia-1-0-a-True-Open-Source-Alternative-to-Visual-Studio-Code.html
  - User-level preferences and tasks: how to handle the case and finding interested parties (Thomas Mäder)
