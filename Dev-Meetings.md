@@ -11,6 +11,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2020-04-07
 
 - git: start using 'git' and 'git-ui' builtins in the examples: https://github.com/eclipse-theia/theia/issues/7482
+- Anton: Node.js 10 maintenance is ending: https://nodejs.org/en/about/releases/
 - Anton: vanilla desktop installers is a most popular request by now: https://github.com/eclipse-theia/theia/issues/5481#issue-456325266
 
 # Agenda, 2020-03-31
