@@ -8,9 +8,14 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-04-14
-- Anton: upgrading to Node.js 10.16.0 to support latest nsfw? https://github.com/eclipse-theia/theia/issues/7510#issuecomment-611030093
+# Agenda, 2020-04-21
 - add your item
+
+# Minutes, 2020-04-14
+- Anton: upgrading to Node.js 10.16.0 to support latest nsfw? https://github.com/eclipse-theia/theia/issues/7510#issuecomment-611030093
+  - suggestion by `nsfw` author/maintainer
+  - we are currently "stuck" with the `node` version (10.11) that goes along with our current Electron version (4.x). 
+  - instead look to upgrade to Electron 5.x+, updating `node` at the same time? 
 
 # Minutes, 2020-04-07
 - git: start using 'git' and 'git-ui' builtins in the examples: https://github.com/eclipse-theia/theia/issues/7482
