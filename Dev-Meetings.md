@@ -8,8 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-04-07
+# Agenda, 2020-04-14
+- add your item
 
+# Minutes, 2020-04-07
 - git: start using 'git' and 'git-ui' builtins in the examples: https://github.com/eclipse-theia/theia/issues/7482
   - Depends on https://github.com/eclipse-theia/theia/issues/7482#issuecomment-609743037
 - Anton: vanilla desktop installers is a most popular request by now: https://github.com/eclipse-theia/theia/issues/5481#issue-456325266
