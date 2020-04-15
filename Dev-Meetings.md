@@ -12,6 +12,10 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - Anton: add `keytar` as a dependency to `@theia/plugin-ext-vscode` optional or mandatory?
   - a native node module which requires additional system libraries to be installed: https://github.com/eclipse-theia/theia/pull/7572/files#diff-0d7421b92d33be6626e36fa9c2e9dbd1R15
   - used by some VS Code extensions to persist secrets: https://code.visualstudio.com/api/advanced-topics/remote-extensions#persisting-secrets
+  - examples:
+    - codetogether: https://github.com/Genuitec/CodeTogether/issues/11#issuecomment-613480524
+    - docker: https://github.com/eclipse-theia/theia/issues/4935
+    - mysql: https://github.com/eclipse-theia/theia/issues/6407
 - add your item
 
 # Minutes, 2020-04-14
