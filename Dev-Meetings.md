@@ -9,6 +9,9 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-04-21
+- Anton: add `keytar` as a dependency to `@theia/plugin-ext-vscode` optional or mandatory?
+  - a native node module which requires additional system libraries to be installed: https://github.com/eclipse-theia/theia/pull/7572/files#diff-0d7421b92d33be6626e36fa9c2e9dbd1R15
+  - used by some VS Code extensions to persist secrets: https://code.visualstudio.com/api/advanced-topics/remote-extensions#persisting-secrets
 - add your item
 
 # Minutes, 2020-04-14
