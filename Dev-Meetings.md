@@ -17,6 +17,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
     - docker: https://github.com/eclipse-theia/theia/issues/4935
     - mysql: https://github.com/eclipse-theia/theia/issues/6407
 - Sven: Spectrum / GitHub Discussions / Discourse
+- add your item
 
 # Minutes, 2020-04-14
 - Anton: upgrading to Node.js 10.16.0 to support latest nsfw? https://github.com/eclipse-theia/theia/issues/7510#issuecomment-611030093
