@@ -16,7 +16,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
     - codetogether: https://github.com/Genuitec/CodeTogether/issues/11#issuecomment-613480524
     - docker: https://github.com/eclipse-theia/theia/issues/4935
     - mysql: https://github.com/eclipse-theia/theia/issues/6407
-- Spectrum / GitHub Discussions (Sven)
+- Sven: Spectrum / GitHub Discussions / Discourse
 
 # Minutes, 2020-04-14
 - Anton: upgrading to Node.js 10.16.0 to support latest nsfw? https://github.com/eclipse-theia/theia/issues/7510#issuecomment-611030093
