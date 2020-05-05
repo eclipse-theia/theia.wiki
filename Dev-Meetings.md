@@ -8,7 +8,14 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-05-05
+# Agenda, 2020-05-12
+- [builtin extensions] the current set is getting quite old (1.39.1)
+  - Marc to build new set based on latest vscode release and publish them to open-vsx. Will at the same time update the generated READMEs to better explain what these extensions are, where they come from, who's (not) involved in any way, just so it's clear
+  - Marc to publish these new builtins to open-vsx.org
+  - Then someone will update the main repo's example apps to use the latest builtins
+  - when a problem is found, and issue should be raised. In some cases someone in the project may be able to fix the issue, or if nothing else it's possible to roll-back to use an older published version of that extension
+
+# Minutes, 2020-05-05
 - add your item
 
 # Agenda, 2020-04-28
