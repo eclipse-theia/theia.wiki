@@ -8,6 +8,9 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2020-05-05
+- add your item
+
 # Agenda, 2020-04-28
 - Some built-in extensions are claimed by MS and cannot be publish by us anymore: https://github.com/open-vsx/publish-extensions/issues/28 (Anton)
 - Help with testing new SCM (https://github.com/eclipse-theia/theia/pull/7505) and Preference UIs (https://github.com/eclipse-theia/theia/pull/7105) to merge them after next release (Anton)
