@@ -17,7 +17,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - Eclipse Foundation move to Europe [announcement](https://newsroom.eclipse.org/news/announcements/open-source-software-leader-eclipse-foundation-announces-transition-europe-part): interesting that a Gitlab forge will be made available as 3rd option to projects
 - (Jan) I've just created an experimental Discourse instance for Theia:
   - https://community.theia-ide.org/
-  - You can simply login via GitHub/GitLab if you want to try it (but it's still 100% empty)
+  - You can simply login via GitHub (GitLab is also easy to setup)
   - I'll work on migrating all threads from https://spectrum.chat/theia/, to at least have a one-time backup, but if we like it maybe the instance can live on
 - add your item
 
