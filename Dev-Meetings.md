@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-05-12
 - (Paul) Rework the Electron main process architecture to allow clients to properly customize the behavior of their desktop application. I want to discuss if anyone has any concerns about such a rework, but I would work on this right away.
+- TheiaDevCon update - skipping 2020
 
 # Minutes, 2020-05-05
 - [builtin extensions] the current set is getting quite old (1.39.1)
@@ -82,7 +83,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
     - e.g. For Che, "deploying" a plugin means something different vs plain Theia, so they require the flexibility to override whatever mechanism is present (if any).
     - The Che Theia committers present seemed to be ok with the proposed way forward
 
-- Theia Developer Conference 2020: Looks like it can happen again in Kista @Ericsson headquarters. However some concerns about this new virus going around the globe: if things deteriorate in the coming months, it could be difficult to go ahead with the physical event, e.g. with companies restricting travel for their employees. Should we consider doing this as an online event instead? Or as a fall-back?
+-TheiaDevcon Conference 2020: Looks like it can happen again in Kista @Ericsson headquarters. However some concerns about this new virus going around the globe: if things deteriorate in the coming months, it could be difficult to go ahead with the physical event, e.g. with companies restricting travel for their employees. Should we consider doing this as an online event instead? Or as a fall-back?
   - consideration of an online conference: Red Hat has experience doing this for Che and might be able to help. Thomas mentioned that as a presenter in such conferences, it's not technically a problem to setup but the quality of the interactions is less vs in-person.
   - Options:
     - Option 1: go ahead and plan physical conference without fall-back. Pro: no time wasted on making the conference online. Con: if travel is severely restricted and/or the virus strikes hard in Sweden, we may have to cancel the event
