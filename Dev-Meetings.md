@@ -13,6 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - TheiaDevCon update - skipping 2020
 - (Anton) VS Code extensions allow to use Node 12 APIs: https://github.com/eclipse-theia/theia/issues/7712#issuecomment-627309184
 - VS Code builtins v1.44.2 published, example app update this new version [for the most part](https://github.com/eclipse-theia/theia/blob/master/package.json#L83-L147)
+  - New generated READMEs should make it clear that Microsoft is not involved. Displayed on open-vsx.org as [Overview](https://open-vsx.org/extension/vscode/cpp)
 - Eclipse Foundation move to Europe [announcement](https://newsroom.eclipse.org/news/announcements/open-source-software-leader-eclipse-foundation-announces-transition-europe-part): interesting that a Gitlab forge will be made available as 3rd option to projects
 - add your item
 
