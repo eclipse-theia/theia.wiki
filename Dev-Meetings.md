@@ -8,17 +8,26 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-05-12
-- (Paul) Rework the Electron main process architecture to allow clients to properly customize the behavior of their desktop application. I want to discuss if anyone has any concerns about such a rework, but I would work on this right away.
+# Agenda, 2020-05-19
+- add your item
+
+# Minutes, 2020-05-12
+- Meeting time: we forgot to update the time after both Europe and America change to normal time this spring. Most continued to show-up at the usual time. Meeting time updated to 2PM UTC to reflect reality
+  - sorry to anyone who showed-up at the announced time and found an empty room :(
+- (Paul) Rework the Electron main process architecture to allow clients to properly customize the behavior of their desktop application. I want to discuss if anyone has any concerns about such a rework, but I would work on this right away
+  - to make it easier for extenders to customize the Electron process. e.g. to permit nicely handle CLI arguments
+  - concern: what kind of life-cycle hooks should we have?
+  - Way forward: Paul to work on a prototype that can be used to drive discussions
 - TheiaDevCon update - skipping 2020
 - (Anton) VS Code extensions allow to use Node 12 APIs: https://github.com/eclipse-theia/theia/issues/7712#issuecomment-627309184
+  - ATM we do not support Node 12 / Electron 6. The Electron part might be more complicated. 
 - VS Code builtins v1.44.2 published, example app updated to use this new version [for the most part](https://github.com/eclipse-theia/theia/blob/master/package.json#L83-L147)
   - New generated READMEs should make it clear that Microsoft is not involved. Displayed on open-vsx.org as [Overview](https://open-vsx.org/extension/vscode/cpp)
+  - Next step: automated build/publish of solid/latest version of builtins after VS Code monthly release
 - Eclipse Foundation move to Europe [announcement](https://newsroom.eclipse.org/news/announcements/open-source-software-leader-eclipse-foundation-announces-transition-europe-part): interesting that a Gitlab forge will be made available as 3rd option to projects
 - (Jan) I've created an experimental Discourse instance for Theia: https://community.theia-ide.org/
   - You can simply login via GitHub (GitLab is also easy to setup)
   - I'll work on migrating all threads from https://spectrum.chat/theia/, to at least have a one-time backup, but if we like it maybe the instance can live on
-- add your item
 
 # Minutes, 2020-05-05
 - [builtin extensions] the current set is getting quite old (1.39.1)
