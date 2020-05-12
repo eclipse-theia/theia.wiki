@@ -12,7 +12,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - add your item
 
 # Minutes, 2020-05-12
-- Meeting time: we forgot to update the time after both Europe and America change to normal time this spring. Most continued to show-up at the usual time. Meeting time updated to 2PM UTC to reflect reality
+- Meeting time: we forgot to update the meeting time above, after both Europe and America change to normal time this spring. Most continued to show-up at the usual time. Meeting time updated from 3PM UTC to 2PM UTC to reflect reality
   - sorry to anyone who showed-up at the announced time and found an empty room :(
 - (Paul) Rework the Electron main process architecture to allow clients to properly customize the behavior of their desktop application. I want to discuss if anyone has any concerns about such a rework, but I would work on this right away
   - to make it easier for extenders to customize the Electron process. e.g. to permit nicely handle CLI arguments
