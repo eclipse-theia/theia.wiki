@@ -15,6 +15,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - VS Code builtins v1.44.2 published, example app updated to use this new version [for the most part](https://github.com/eclipse-theia/theia/blob/master/package.json#L83-L147)
   - New generated READMEs should make it clear that Microsoft is not involved. Displayed on open-vsx.org as [Overview](https://open-vsx.org/extension/vscode/cpp)
 - Eclipse Foundation move to Europe [announcement](https://newsroom.eclipse.org/news/announcements/open-source-software-leader-eclipse-foundation-announces-transition-europe-part): interesting that a Gitlab forge will be made available as 3rd option to projects
+- (Jan) I've just created an experimental Discourse instance for Theia: https://community.theia-ide.org/
+  - You can simply login via GitHub if you want to try it (but it's still 100% empty)
+  - I'll work on migrating all threads from https://spectrum.chat/theia/, to at least have a one-time backup, but if we like it maybe the instance can live on
 - add your item
 
 # Minutes, 2020-05-05
