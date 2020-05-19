@@ -8,8 +8,12 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-05-19
+# Agenda, 2020-05-26
 - add your item
+
+# Minutes, 2020-05-19
+- There are holidays this week in Europe: expect it will be quiet on Thursday/Friday
+- Open VSX `preview` (next) version handling: Miro reports that it's now a possible to the latest "preview" version of an extension, through the open vsx API. So we should be able to update application's `package.json` to fetch preview versions of extensions. There is not yet a way to generally do that from the `vsx-registry` extension / Extensions view, so that user-installed extensions also come from the `preview` channel. 
 
 # Minutes, 2020-05-12
 - Meeting time: we forgot to update the meeting time above, after both Europe and America change to normal time this spring. Most continued to show-up at the usual time. Meeting time updated from 3PM UTC to 2PM UTC to reflect reality
