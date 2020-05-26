@@ -9,6 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-05-26
+- (Anton) let's migrate to https://community.theia-ide.org/
 - add your item
 
 # Minutes, 2020-05-19
