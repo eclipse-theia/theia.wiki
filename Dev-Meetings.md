@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-05-26
 - (Anton) let's migrate to https://community.theia-ide.org/
+- (Rob) CI builds and desktop installer
 - add your item
 
 # Minutes, 2020-05-19
