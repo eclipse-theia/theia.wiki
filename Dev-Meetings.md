@@ -11,6 +11,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2020-05-26
 - (Anton) let's migrate to https://community.theia-ide.org/
 - (Rob) CI builds and desktop installer
+- Release this week on Thursday
+- Builtin extensions: now `preview/next` version published automatically nightly: https://github.com/theia-ide/vscode-builtin-extensions/runs/709417835?check_suite_focus=true
+  - next step: publish solid revisions, following VS Code's.
 - add your item
 
 # Minutes, 2020-05-19
