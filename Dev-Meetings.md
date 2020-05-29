@@ -12,6 +12,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - (Jan) All Spectrum threads were successfully migrated to https://community.theia-ide.org/ (so if Spectrum shuts down, we won't lose all conversations)
 - (Jan) Can Theia accept automated contributions from bots? (E.g. Renovate, Autofix...)
   - Bots cannot sign the ECA (requires using a real name, no pseudonym or anonymous contribution)
+- add your item
 
 # Agenda, 2020-05-26
 - (Anton) let's migrate to https://community.theia-ide.org/
