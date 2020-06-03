@@ -8,14 +8,17 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-06-02
+# Agenda, 2020-06-09
 - (Jan) All Spectrum threads were successfully migrated to https://community.theia-ide.org/ (so if Spectrum shuts down, we won't lose all conversations)
 - (Jan) Can Theia accept automated contributions from bots? (E.g. Renovate, Autofix...)
   - Proof-of-concept: https://github.com/eclipse-theia/theia/pull/7924
   - Bots cannot sign the ECA (requires using a real name, no pseudonym or anonymous contribution)
 - add your item
 
-# Agenda, 2020-05-26
+# Minutes, 2020-06-02
+- no meeting held: items moved to next meeting.
+
+# Minutes, 2020-05-26
 - (Anton) let's migrate to https://community.theia-ide.org/
 - (Rob) CI builds and desktop installer
 - Release this week on Thursday
