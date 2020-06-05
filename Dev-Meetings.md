@@ -14,6 +14,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
   - Proof-of-concept: https://github.com/eclipse-theia/theia/pull/7924
   - Bots cannot sign the ECA (requires using a real name, no pseudonym or anonymous contribution)
 - (Sven) Tauri is a slim alternative to Electron written in Rust. The team did a PoC for Theia [1] and would like to discuss whether we are interested in supporting this effort more. [1] https://github.com/tauri-apps/tauri-theia
+- (Anton) migration to Node.js 12 (https://github.com/eclipse-theia/theia/pull/7962) and Electron 9 (https://github.com/eclipse-theia/theia/pull/7968)
+- add your item
 
 # Minutes, 2020-06-02
 - no meeting held: items moved to next meeting.
