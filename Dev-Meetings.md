@@ -13,7 +13,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - (Jan) Can Theia accept automated contributions from bots? (E.g. Renovate, Autofix...)
   - Proof-of-concept: https://github.com/eclipse-theia/theia/pull/7924
   - Bots cannot sign the ECA (requires using a real name, no pseudonym or anonymous contribution)
-- add your item
+- (Sven) Tauri is a slim alternative to Electron written in Rust. The team did a PoC for Theia [1] and would like to discuss whether we are interested in supporting this effort more. [1] https://github.com/tauri-apps/tauri-theia
 
 # Minutes, 2020-06-02
 - no meeting held: items moved to next meeting.
