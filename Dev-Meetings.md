@@ -16,6 +16,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - (Sven) Tauri is a slim alternative to Electron written in Rust. The team did a PoC for Theia [1] and would like to discuss whether we are interested in supporting this effort more. [1] https://github.com/tauri-apps/tauri-theia
 - (Anton) migration to Node.js 12 (https://github.com/eclipse-theia/theia/pull/7962) and Electron 9 (https://github.com/eclipse-theia/theia/pull/7968)
 - (Anton) bundling the server code with nbin (https://github.com/eclipse-theia/theia/issues/4541#issuecomment-638650847)
+- (Rob) Installer signing keys - cost and entity
 - add your item
 
 # Minutes, 2020-06-02
