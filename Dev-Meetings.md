@@ -10,13 +10,12 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-06-09
 - (Jan) All Spectrum threads were successfully migrated to https://community.theia-ide.org/ (so if Spectrum shuts down, we won't lose all conversations)
+  - Action item: Post a heads-up to the community, and next week update Spectrum links to community.t.o
 - (Jan) Can Theia accept automated contributions from bots? (E.g. Renovate, Autofix...)
   - Proof-of-concept: https://github.com/eclipse-theia/theia/pull/7924
   - Bots cannot sign the ECA (requires using a real name, no pseudonym or anonymous contribution)
   - (Florent): we asked Eclipse IP team for quite similar question for Eclipse Che and dependabot for a pom.xml. Response was: Based on this particular scenario, it appears the contribution is a change to a pom file only.  As a result, the project (committer) can use its judgement to determine if it should accept the pull request or not. 
 From an intellectual property perspective, the only change is the version of the third party being used.  As a result, the project will need to ensure that lib/version has been vetted/cleared for use.  Otherwise, you may accept the pull request. We will update the Handbook to take this scenario into consideration in an effort to provide guidance to projects for moving forward.
-
-
 - (Sven) Tauri is a slim alternative to Electron written in Rust. The team did a PoC for Theia [1] and would like to discuss whether we are interested in supporting this effort more. [1] https://github.com/tauri-apps/tauri-theia
 - (Anton) migration to Node.js 12 (https://github.com/eclipse-theia/theia/pull/7962) and Electron 9 (https://github.com/eclipse-theia/theia/pull/7968)
 - (Anton) bundling the server code with nbin (https://github.com/eclipse-theia/theia/issues/4541#issuecomment-638650847)
