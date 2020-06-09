@@ -21,6 +21,7 @@ From an intellectual property perspective, the only change is the version of the
 - (Anton) migration to Node.js 12 (https://github.com/eclipse-theia/theia/pull/7962) and Electron 9 (https://github.com/eclipse-theia/theia/pull/7968)
 - (Anton) bundling the server code with nbin (https://github.com/eclipse-theia/theia/issues/4541#issuecomment-638650847)
 - (Rob) Installer signing keys - cost and entity
+- vscode builtins: now solid revisions automatically published on open-vsx!
 - add your item
 
 # Minutes, 2020-06-02
