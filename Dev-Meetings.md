@@ -10,8 +10,9 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-06-16
 - (Rob) Update on building installers
+- migration to Node.js 12 (https://github.com/eclipse-theia/theia/pull/7962) and Electron 9 (https://github.com/eclipse-theia/theia/pull/7968) : CQs registered, waiting for approval by IP team
 
-# Agenda, 2020-06-09
+# Minutes, 2020-06-09
 - (Jan) All Spectrum threads were successfully migrated to https://community.theia-ide.org/ (so if Spectrum shuts down, we won't lose all conversations)
   - Action item: Post a heads-up to the community, and next week update Spectrum links to community.t.o
 - (Jan) Can Theia accept automated contributions from bots? (E.g. Renovate, Autofix...)
