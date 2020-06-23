@@ -8,6 +8,9 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2020-06-23
+- (Rob) Fail start if plugins fail? (https://github.com/eclipse-theia/theia/issues/8018)
+
 # Agenda, 2020-06-16
 - (Rob) Update on building installers
 - migration to Node.js 12 (https://github.com/eclipse-theia/theia/pull/7962) and Electron 9 (https://github.com/eclipse-theia/theia/pull/7968) : CQs registered, waiting for approval by IP team
