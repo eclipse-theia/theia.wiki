@@ -10,6 +10,8 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-06-23
 - (Rob) Fail start if plugins fail? (https://github.com/eclipse-theia/theia/issues/8018)
+- (Anton) too many PRs: https://community.theia-ide.org/t/too-many-open-prs-exception/810
+- add your item
 
 # Agenda, 2020-06-16
 - (Rob) Update on building installers
