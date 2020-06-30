@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-06-30
 - (kittaakos) When do we archive Spectrum? Also, I would like to transfer a discussion to an issue. I could not do it on the GH Web-UI. Can we get permissions?
+- (Anton) reviewing https://github.com/eclipse-theia/theia/pull/7908
 - add your item
 
 # Agenda, 2020-06-23
