@@ -8,15 +8,22 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-06-30
-- (kittaakos) When do we archive Spectrum? Also, I would like to transfer a discussion to an issue. I could not do it on the GH Web-UI. Can we get permissions?
-- (Anton) reviewing https://github.com/eclipse-theia/theia/pull/7908
+# Agenda, 2020-07-07
 - add your item
 
-# Agenda, 2020-06-23
+# Minutes, 2020-06-30
+- (kittaakos) When do we archive Spectrum? Also, I would like to transfer a discussion to an issue. I could not do it on the GH Web-UI. Can we get permissions?
+- (Anton) reviewing https://github.com/eclipse-theia/theia/pull/7908
+  - Big PR, lots of code ported from VS Code. Will significantly improve the VS Code extensions compatibility. Will also make it easier to implement checks in the future, like VS Code does - e.g. prevent opening binary files.
+  - Needs testing and code review. Anton not too worried about deep testing of functionality (he already did a good pass)
+  - The PR removes some optimizations we had before, like sending only a diff to the backend to be saved instead of the whole file. So editing big files with auto-save on could potentially bring new performance issues that were not present before. It could be possible to optimize in another pass, but for now we can try to measure the impact. 
+    - Many projects potentially have big files. I remembered that `gdb` does. Here's one that I remembered being ~1 MB - ATM it's closer to half that: https://github.com/bminor/binutils-gdb/blob/master/gdb/breakpoint.c
+- (Rob) provided the status for building, signing the Windows/Mac packages: now trying the strategy to do the build on Eclipse Foundation Jenkins. 
+
+# Minutes, 2020-06-23
 - (Rob) Fail start if plugins fail? (https://github.com/eclipse-theia/theia/issues/8018)
 - (Anton) too many PRs: https://community.theia-ide.org/t/too-many-open-prs-exception/810
-- add your item
+  - Call to committers to include reviews as part of their (sprint) planning and slowly ramp-up doing more. Reviews are essential.
 
 # Minutes, 2020-06-16
 - (Rob) Update on building installers
