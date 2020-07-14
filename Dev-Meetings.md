@@ -8,8 +8,11 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-07-07
+# Agenda, 2020-07-14
 - add your item
+
+# Minutes, 2020-07-07
+- update to Node 12: we'll keep support for node 10 for 1 release
 
 # Minutes, 2020-06-30
 - (kittaakos) When do we archive Spectrum? Also, I would like to transfer a discussion to an issue. I could not do it on the GH Web-UI. Can we get permissions?
