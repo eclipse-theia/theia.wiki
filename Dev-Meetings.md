@@ -8,8 +8,16 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-07-14
+# Agenda, 2020-07-21
 - add your item
+
+# Minutes, 2020-07-14
+- [tests] [issue #8151](https://github.com/eclipse-theia/theia/pull/8151)
+  - Anton added feature to use tmp folder instead of "official" user-storage (`.theia` in user's home). This should help isolate the test suite, so it's picks-up less unwanted state from dev's local environments.
+- [CQ #22318] complete support vscode.workspace.fs API
+  - taking a long time to be approved. [Do we need to wait for approval before merging](https://github.com/eclipse-theia/theia/pull/7908#issuecomment-658130297)? 
+    - [Marc] I [responded on the PR](https://github.com/eclipse-theia/theia/pull/7908#issuecomment-658269364) and pinged the PMC on the CQ about granting us "parallel IP" so we can merge while they finish the deeper investigation
+- installers / packaging of a demo Theia app: obtained access to Eclipse Foundation `agents`, used to sign packages for our 3 main platforms. 
 
 # Minutes, 2020-07-07
 - update to Node 12: we'll keep support for node 10 for 1 release
