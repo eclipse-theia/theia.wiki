@@ -9,6 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-07-21
+- Anton: I'm off this week.
 - add your item
 
 # Minutes, 2020-07-14
