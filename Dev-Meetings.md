@@ -8,9 +8,15 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-07-21
-- Anton: I'm off this week.
+# Agenda, 2020-07-28
 - add your item
+
+# Minutes, 2020-07-21
+- Anton: I'm off this week.
+- Release next week on July 30th
+- complete support vscode.workspace.fs API CQ
+  - no news from IP Team - Pinged again in CQ.
+- Electron: work will continue next month for enhancing how customizable the Electron main process is
 
 # Minutes, 2020-07-14
 - [tests] [issue #8151](https://github.com/eclipse-theia/theia/pull/8151)
