@@ -9,6 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-07-28
+- [Marc] I tried the Eclipse Foundation's [dash-licenses](https://github.com/eclipse/dash-licenses) tool, that's the plan forward to help automate our production dependencies license checks. As it is now, ~35 of our dependencies are detected as "suspicious". This seems due to the tool being more strict than our manual process (in ways that would have been burdensome to apply manually). I've reported my findings [here](https://github.com/eclipse/dash-licenses/issues/19)
 - add your item
 
 # Minutes, 2020-07-21
