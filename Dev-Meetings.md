@@ -8,11 +8,17 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-07-28
-- [Marc] I tried the Eclipse Foundation's [dash-licenses](https://github.com/eclipse/dash-licenses) tool, that's the plan forward to help automate our production dependencies license checks. As it is now, ~35 of our dependencies are detected as "suspicious". This seems due to the tool being more strict than our manual process (in ways that would have been burdensome to apply manually). I've reported my findings [here](https://github.com/eclipse/dash-licenses/issues/19)
-  - Prototype CI integration: https://github.com/marcdumais-work/theia/pull/6, gives these dependencies to act upon (open CQ): https://travis-ci.org/github/marcdumais-work/theia/jobs/712284904#L1424-L1456
+# Agenda, 2020-08-04
 - add your item
 
+# Minutes, 2020-07-28
+- Theia 1.4 release this Thursday. 
+- [Marc] I tried the Eclipse Foundation's [dash-licenses](https://github.com/eclipse/dash-licenses) tool, that's the plan forward to help automate our production dependencies license checks. As it is now, ~35 of our dependencies are detected as "suspicious". This seems due to the tool being more strict than our manual process (in ways that would have been burdensome to apply manually). I've reported my findings [here](https://github.com/eclipse/dash-licenses/issues/19)
+  - Prototype CI integration: https://github.com/marcdumais-work/theia/pull/6, gives these dependencies to act upon (open CQ): https://travis-ci.org/github/marcdumais-work/theia/jobs/712284904#L1424-L1456
+- Complete support vscode.workspace.fs API [PR](https://github.com/eclipse-theia/theia/pull/7908)
+  - Plan to merge after release (huge PR, more prudent to merge early in the cycle)
+- [Rob] Installer for a vanilla Theia app: good progress being made. The installers for our 3 platforms now build. Next step: have them signed and deployed (not necessarily in this order). Repo:  
+https://github.com/eclipse-theia/theia-example
 # Minutes, 2020-07-21
 - Anton: I'm off this week.
 - Release next week on July 30th
