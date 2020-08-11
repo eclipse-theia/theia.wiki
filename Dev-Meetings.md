@@ -8,11 +8,15 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-08-04
+# Agenda, 2020-08-11
+- add your item
+
+# Minutes, 2020-08-04
 - Heads-up: it might be a bit slow getting responses to CQs, bugzillas and other Eclipse Foundation services, for the week of August 3rd:  _"Next week, starting Monday Aug 3 and through Friday Aug 7, the Eclipse Foundation offices will be closed to all staff. One webmaster will be monitoring the infra, release engineer availability will be sporadic, and with vacation season in full swing, it is wise to expect delays in obtaining responses to bugs and general queries."_
 - Anton: switch to use nightly VS Code built-in extensions in examples
+  Marc to take care of it
 - Anton: auto building Monaco https://github.com/eclipse-theia/theia/issues/8288
-- add your item
+
 
 # Minutes, 2020-07-28
 - Theia 1.4 release this Thursday. 
