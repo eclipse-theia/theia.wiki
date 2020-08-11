@@ -16,6 +16,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - Anton: switch to use nightly VS Code built-in extensions in examples
   Marc to take care of it
 - Anton: auto building Monaco https://github.com/eclipse-theia/theia/issues/8288
+  - https://github.com/eclipse-theia/theia/issues/8288
 
 
 # Minutes, 2020-07-28
