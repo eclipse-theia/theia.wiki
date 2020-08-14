@@ -9,8 +9,14 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-08-11
-- Marc on vacation next 2 weeks
+- Theia 1.5.0 release scheduled for August 27th
+- [Marc] We have an [issue](https://github.com/eclipse-theia/theia/issues/8389) that could potentially delay the next release. The only way forward that's totally under our control is to use an earlier version of the library, that has been approved already. Vince will track the CQ's status and if required will attempt to rollback the dependency to an approved version. I hope other committers can assist if needed.
+- [Marc] We are a bit late to submit our yearly `IP log` for review. No one has complained yet so I'll do it when back from vacation.
+- [Marc] Opened a [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=22482) for [all dependencies](https://travis-ci.org/github/marcdumais-work/theia/jobs/716983690#L1419-L1450) not automatically green-lighted by [dash-licenses](https://github.com/eclipse/dash-licenses). Once approved, these will all pass, leaving only I hope a few new dependencies to check, here and there. We'll be in a good position to run the tool as part of our CI. [Quick prototype](https://github.com/marcdumais-work/theia/pull/6)
 - add your item
+
+# Minutes, 2020-08-11
+- Marc on vacation next 2 weeks. Sven will lead the dev-meeting during that time
 
 # Minutes, 2020-08-04
 - Heads-up: it might be a bit slow getting responses to CQs, bugzillas and other Eclipse Foundation services, for the week of August 3rd:  _"Next week, starting Monday Aug 3 and through Friday Aug 7, the Eclipse Foundation offices will be closed to all staff. One webmaster will be monitoring the infra, release engineer availability will be sporadic, and with vacation season in full swing, it is wise to expect delays in obtaining responses to bugs and general queries."_
