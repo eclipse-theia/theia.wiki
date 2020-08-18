@@ -8,6 +8,9 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2020-08-18
+- [Rob - may not be at meeting] Signed Theia installers [available for testing](https://download.eclipse.org/theia/1.2.0/)
+
 # Agenda, 2020-08-11
 - Theia 1.5.0 release scheduled for August 27th
 - [Marc] We have an [issue](https://github.com/eclipse-theia/theia/issues/8389) that could potentially delay the next release. The only way forward that's totally under our control is to use an earlier version of the library, that has been approved already. Vince will track the CQ's status and if required will attempt to rollback the dependency to an approved version. I hope other committers can assist if needed.
