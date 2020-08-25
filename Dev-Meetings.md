@@ -8,6 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
+# Agenda, 2020-08-25
+- [Vince] CQ for **jschardet** was approved by the Eclipse Foundation, release will be as scheduled.
+  - https://github.com/eclipse-theia/theia/issues/8389
+
 # Agenda, 2020-08-18
 - [Rob - may not be at meeting] Signed Theia installers [available for testing](https://download.eclipse.org/theia/1.2.0/)
 - [Vince] potentially delay the release due to updated LGPL **jschardet** dependency (https://github.com/eclipse-theia/theia/issues/8389)
