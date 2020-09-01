@@ -7,8 +7,10 @@ https://bluejeans.com/242345344
 
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
+# Agenda, 2020-09-08
+- add your item
 
-# Agenda, 2020-09-01
+# Minutes, 2020-09-01
 - [Artem] github milestones ? https://github.com/eclipse-theia/theia/milestones
     - would help to know what is going into a release from github directly (not looking at changelog.md)
     - could automate set of milestone when a PR is merged in master branch as well
@@ -29,7 +31,6 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - [Marc] We have an [issue](https://github.com/eclipse-theia/theia/issues/8389) that could potentially delay the next release. The only way forward that's totally under our control is to use an earlier version of the library, that has been approved already. Vince will track the CQ's status and if required will attempt to rollback the dependency to an approved version. I hope other committers can assist if needed.
 - [Marc] We are a bit late to submit our yearly `IP log` for review. No one has complained yet so I'll do it when back from vacation.
 - [Marc] Opened a [CQ](https://dev.eclipse.org/ipzilla/show_bug.cgi?id=22482) for [all dependencies](https://travis-ci.org/github/marcdumais-work/theia/jobs/716983690#L1419-L1450) not automatically green-lighted by [dash-licenses](https://github.com/eclipse/dash-licenses). Once approved, these will all pass, leaving only I hope a few new dependencies to check, here and there. We'll be in a good position to run the tool as part of our CI. [Quick prototype](https://github.com/marcdumais-work/theia/pull/6)
-- add your item
 
 # Minutes, 2020-08-11
 - Marc on vacation next 2 weeks. Sven will lead the dev-meeting during that time
