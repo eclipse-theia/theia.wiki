@@ -14,7 +14,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - [Artem] github milestones ? https://github.com/eclipse-theia/theia/milestones
     - would help to know what is going into a release from github directly (not looking at changelog.md)
     - could automate set of milestone when a PR is merged in master branch as well
-      - Artem will open an issue where this can be discussed.He is eventually interested to work on this.
+      - Artem will open an issue where this can be discussed. He is eventually interested to work on this.
 - [CI] some GH token, used in project CI jobs, had to be revoked. There might be temporary CI failures until replaced.
 
 # Minutes, 2020-08-25
