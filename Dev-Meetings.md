@@ -12,17 +12,18 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 - [Artem] github milestones ? https://github.com/eclipse-theia/theia/milestones
     - would help to know what is going into a release from github directly (not looking at changelog.md)
     - could automate set of milestone when a PR is merged in master branch as well
+- [CI] some GH token, used in project CI jobs, had to be revoked. There might be temporary CI failures until replaced.
 
-# Agenda, 2020-08-25
+# Minutes, 2020-08-25
 - [Vince] CQ for **jschardet** was approved by the Eclipse Foundation, release will be as scheduled.
   - https://github.com/eclipse-theia/theia/issues/8389
 
-# Agenda, 2020-08-18
+# Minutes, 2020-08-18
 - [Rob - may not be at meeting] Signed Theia installers [available for testing](https://download.eclipse.org/theia/1.2.0/)
 - [Vince] potentially delay the release due to updated LGPL **jschardet** dependency (https://github.com/eclipse-theia/theia/issues/8389)
   - Alternatively, we can try to pin the dependency to an earlier version, and [resolve typings](https://github.com/eclipse-theia/theia/pull/8353#issuecomment-672180395). 
 
-# Agenda, 2020-08-11
+# Minutes, 2020-08-11
 - Theia 1.5.0 release scheduled for August 27th
 - [Marc] We have an [issue](https://github.com/eclipse-theia/theia/issues/8389) that could potentially delay the next release. The only way forward that's totally under our control is to use an earlier version of the library, that has been approved already. Vince will track the CQ's status and if required will attempt to rollback the dependency to an approved version. I hope other committers can assist if needed.
 - [Marc] We are a bit late to submit our yearly `IP log` for review. No one has complained yet so I'll do it when back from vacation.
