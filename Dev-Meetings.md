@@ -8,8 +8,8 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-08-25
-- [Florent] github milestones ? https://github.com/eclipse-theia/theia/milestones
+# Agenda, 2020-09-01
+- [Artem] github milestones ? https://github.com/eclipse-theia/theia/milestones
     - would help to know what is going into a release from github directly (not looking at changelog.md)
     - could automate set of milestone when a PR is merged in master branch as well
 
