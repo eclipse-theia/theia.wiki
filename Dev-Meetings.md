@@ -9,6 +9,11 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-08-25
+- [Florent] github milestones ? https://github.com/eclipse-theia/theia/milestones
+    - would help to know what is going into a release from github directly (not looking at changelog.md)
+    - could automate set of milestone when a PR is merged in master branch as well
+
+# Agenda, 2020-08-25
 - [Vince] CQ for **jschardet** was approved by the Eclipse Foundation, release will be as scheduled.
   - https://github.com/eclipse-theia/theia/issues/8389
 
