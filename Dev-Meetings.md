@@ -8,7 +8,8 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2020-09-08
-- add your item
+- I've proposed that support multiple plugin hosts better: https://community.theia-ide.org/t/handling-multiple-remote-plugin-hosts/1023
+  I would like to hear opinions from the community on this topic.
 
 # Minutes, 2020-09-01
 - [Artem] github milestones ? https://github.com/eclipse-theia/theia/milestones
