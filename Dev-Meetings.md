@@ -7,7 +7,11 @@ https://bluejeans.com/242345344
 
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
-# Agenda, 2020-09-08
+
+# Agenda, 2020-09-15
+- add your item
+
+# Minutes, 2020-09-08
 - I've proposed that support multiple plugin hosts better: https://community.theia-ide.org/t/handling-multiple-remote-plugin-hosts/1023
   I would like to hear opinions from the community on this topic.
   - concern: how to test at Theia level to make sure mechanism used only in Che ATM remains working. e.g. not broken by PR?
