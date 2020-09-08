@@ -16,7 +16,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
   I would like to hear opinions from the community on this topic.
   - concern: how to test at Theia level to make sure mechanism used only in Che ATM remains working. e.g. not broken by PR?
 - Intention to move a few of our `theia-ide` repos to the Eclipse Foundation: `theia-website`, `generator-theia-extension` and `vscode-builtin-extensions`. There might be some IP complications. ETA: end of year. First step: touch base with Foundation.
-  - AFAIK there is no expectation to move the website's content to the Eclipse web site as part of this, though that could be potentially done later if desired.
+  - AFAIK there is no expectation to move the [website's](https://theia-ide.org/) content to the Eclipse web site as part of this, though that could be potentially done later if desired.
   - no objection about going forward with this
 
 # Minutes, 2020-09-01
