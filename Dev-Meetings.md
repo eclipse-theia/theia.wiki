@@ -10,6 +10,7 @@ https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 # Agenda, 2020-09-08
 - I've proposed that support multiple plugin hosts better: https://community.theia-ide.org/t/handling-multiple-remote-plugin-hosts/1023
   I would like to hear opinions from the community on this topic.
+- Intention to move a few of our `theia-ide` repos to the Eclipse Foundation: `theia-website`, `generator-theia-extension` and `vscode-builtin-extensions`. There might be some IP complications. ETA: end of year. First step: touch base with Foundation.
 
 # Minutes, 2020-09-01
 - [Artem] github milestones ? https://github.com/eclipse-theia/theia/milestones
