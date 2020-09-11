@@ -9,6 +9,7 @@ Fall-back in case there is an issue with bluejeans:
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
 # Agenda, 2020-09-15
+- Anton: I'm offline this week. Please review each other PRs and merge them.
 - add your item
 
 # Minutes, 2020-09-08
