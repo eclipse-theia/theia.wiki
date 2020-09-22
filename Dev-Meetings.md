@@ -8,7 +8,10 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-# Agenda, 2020-09-15
+Agenda, 2020-09-22
+- add your item
+
+# Minutes, 2020-09-15
 - Anton: I'm offline this week. Please review each other PRs and merge them.
 - [Marc] I am at an appointment that should have given me time to be back for the dev-meeting, but it's dragging-on. If I'm not back in time, can a committer lead the meeting and update the minutes? Thanks!
 - add your item
