@@ -8,9 +8,16 @@ https://bluejeans.com/242345344
 Fall-back in case there is an issue with bluejeans: 
 https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
 
-Agenda, 2020-09-22
-- Theia release this week- 1.6.0, scheduled on Thursday
+
+Agenda, 2020-09-29
 - add your item
+
+Minutes, 2020-09-22
+- Theia release this week- 1.6.0, scheduled on Thursday afternoon, Montreal time
+- Question about project dependency `phosphorjs` and way forward, since it's [no longer an active project](https://github.com/phosphorjs/phosphor). 
+  - No one yet working on this AFAIK. See this issue: https://github.com/eclipse-theia/theia/issues/6501
+- [SAP] Amiram announced that they are adding resources, to contribute to the project
+  - looking forward to increased contributions/participation!
 
 # Minutes, 2020-09-15
 - Anton: I'm offline this week. Please review each other PRs and merge them.
