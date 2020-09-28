@@ -5,11 +5,9 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
-Fall-back in case there is an issue with bluejeans: 
-https://hangouts.google.com/hangouts/_/typefox.io/theia-meeting
-
 
 # Agenda, 2020-09-29
+- [Marc] I will soon be nominating three candidates for project commitership. Among them are Colin Grant and Kenneth Marut. They are to thank, along with colleague Nicholas Stenbeck, for our new, much improved Preferences widget: [PR](https://github.com/eclipse-theia/theia/pull/7105). They will join us and introduce themselves
 - add your item
 
 # Minutes, 2020-09-22
