@@ -8,7 +8,7 @@ https://bluejeans.com/242345344
 
 # Agenda, 2020-09-29
 - [Marc] I will soon be nominating three candidates for project commitership. Among them are Colin Grant and Kenneth Marut. They are to thank, along with colleague Nicholas Stenbeck, for our new, much improved Preferences widget: [PR](https://github.com/eclipse-theia/theia/pull/7105). They will join us and introduce themselves
-- Paul: Feedback about breaking API for the NSFW watcher server: https://github.com/eclipse-theia/theia/pulls
+- Paul: Feedback about breaking API for the NSFW watcher server: https://github.com/eclipse-theia/theia/pull/8546
 - add your item
 
 # Minutes, 2020-09-22
