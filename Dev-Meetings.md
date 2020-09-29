@@ -11,6 +11,7 @@ https://bluejeans.com/242345344
 - Paul: Feedback about breaking API for the NSFW watcher server: https://github.com/eclipse-theia/theia/pull/8546
 - Artem: GitHub milestones for Theia issues
   - [AI] Artem to create a list of the milestones for several upcoming releases
+    - done - https://github.com/eclipse-theia/theia/milestones?state=open
 - Igor: Comments plugin API PR: https://github.com/eclipse-theia/theia/pull/8539
 
 # Minutes, 2020-09-22
