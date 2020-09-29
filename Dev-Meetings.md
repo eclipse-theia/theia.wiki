@@ -5,8 +5,10 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
+# Agenda, 2020-10-06
+ - add your item here
 
-# Agenda, 2020-09-29
+# Minutes, 2020-09-29
 - [Marc] I will soon be nominating three candidates for project committership. Among them are Colin Grant and Kenneth Marut. They are to thank, along with colleague Nicholas Stenbeck, for our new, much improved Preferences widget: [PR](https://github.com/eclipse-theia/theia/pull/7105). They will join us and introduce themselves
 - Paul: Feedback about breaking API for the NSFW watcher server: https://github.com/eclipse-theia/theia/pull/8546
   - Optimization of watchers will be interesting for Cloud use-cases, where many Theia workspaces run on a given server, and must share a max of ~500k inotify. 
