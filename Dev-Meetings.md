@@ -10,8 +10,9 @@ https://bluejeans.com/242345344
 
 # Minutes, 2020-09-29
 - [Marc] I will soon be nominating three candidates for project committership. Among them are Colin Grant and Kenneth Marut. They are to thank, along with colleague Nicholas Stenbeck, for our new, much improved Preferences widget: [PR](https://github.com/eclipse-theia/theia/pull/7105). They will join us and introduce themselves
+ - The third candidate, Muhammad Anas Shahid was also able to join the meeting and introduce himself
 - Paul: Feedback about breaking API for the NSFW watcher server: https://github.com/eclipse-theia/theia/pull/8546
-  - Optimization of watchers will be interesting for Cloud use-cases, where many Theia workspaces run on a given server, and must share a max of ~500k inotify. 
+  - Optimization of watchers will be interesting for Cloud use-cases, where many Theia workspaces run on a given server, and must share a max of ~500k inotify
 - Artem: GitHub milestones for Theia issues
   - proposition: committers can manually select a milestone for the issues they work-on, signalling the plan to have that item in, for that release.
   - [AI] Artem to create a list of the milestones for several upcoming releases
