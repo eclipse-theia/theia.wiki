@@ -7,6 +7,7 @@ https://bluejeans.com/242345344
 
 # Agenda, 2020-10-06
  - [Marc] started the work on the move of 3 `theia-ide` repos to the foundation: theia-website, vscode-builtin-extensions and generator-theia-extension. Created a wiki entry for each to track progress. Next step: gather permission to re-license.
+ - It's the last day to vote for the newest 3 candidates for project committership.
  - add your item here
 
 # Minutes, 2020-09-29
