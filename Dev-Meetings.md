@@ -5,10 +5,13 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
-# Agenda, 2020-10-06
+# Agenda, 2020-10-13
+ - add your item here
+
+# Minutes, 2020-10-06
  - [Marc] started the work on the move of 3 `theia-ide` repos to the foundation: theia-website, vscode-builtin-extensions and generator-theia-extension. Created a wiki entry for each to track progress. Next step: gather permission to re-license.
  - It's the last day to vote for the newest 3 candidates for project committership.
- - add your item here
+
 
 # Minutes, 2020-09-29
 - [Marc] I will soon be nominating three candidates for project committership. Among them are Colin Grant and Kenneth Marut. They are to thank, along with colleague Nicholas Stenbeck, for our new, much improved Preferences widget: [PR](https://github.com/eclipse-theia/theia/pull/7105). They will join us and introduce themselves
