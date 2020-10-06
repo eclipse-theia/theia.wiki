@@ -11,7 +11,7 @@ https://bluejeans.com/242345344
 # Minutes, 2020-10-06
  - [Marc] started the work on the move of 3 `theia-ide` repos to the foundation: theia-website, vscode-builtin-extensions and generator-theia-extension. Created a wiki entry for each to track progress. Next step: gather permission to re-license.
  - It's the last day to vote for the newest 3 candidates for project committership.
-
+   - Sorry - I was mistaken - the election has already successfully concluded at midnight last night. Welcome to our 3 new committers: Anas, Colin and Ken! 
 
 # Minutes, 2020-09-29
 - [Marc] I will soon be nominating three candidates for project committership. Among them are Colin Grant and Kenneth Marut. They are to thank, along with colleague Nicholas Stenbeck, for our new, much improved Preferences widget: [PR](https://github.com/eclipse-theia/theia/pull/7105). They will join us and introduce themselves
