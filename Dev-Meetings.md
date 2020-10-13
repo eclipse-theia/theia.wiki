@@ -5,10 +5,13 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
-# Agenda, 2020-10-13
+# Agenda, 2020-10-20
+ - This week's meeting might conflict with interesting EclipseCon 2020 presentation or even presenations from project committers. I propose that we hold a meeting if there are further items on the agenda, and skip if not.
+ - add your item here
+
+# Minutes, 2020-10-13
  - Congrats and welcome to the newly elected project committers: Anas, Colin and Ken!
  - Re-licensing of 3 `theia-ide` repos progressing well (`theia-website`, `generator-theia-extension` and `vscode-builtin-extensions`). Thanks Jonas Helming for helping with this. All involved companies have been very responsive and individual contributors have all given permission.
- - add your item here
 
 # Minutes, 2020-10-06
  - [Marc] started the work on the move of 3 `theia-ide` repos to the foundation: theia-website, vscode-builtin-extensions and generator-theia-extension. Created a wiki entry for each to track progress. Next step: gather permission to re-license.
