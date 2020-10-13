@@ -6,6 +6,8 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 https://bluejeans.com/242345344
 
 # Agenda, 2020-10-13
+ - Congrats and welcome to the newly elected project committers: Anas, Colin and Ken!
+ - Re-licensing of 3 `theia-ide` repos progressing well (`theia-website`, `generator-theia-extension` and `vscode-builtin-extensions`). Thanks Jonas Helming for helping with this. All involved companies have been very responsive and individual contributors have all given permission.
  - add your item here
 
 # Minutes, 2020-10-06
