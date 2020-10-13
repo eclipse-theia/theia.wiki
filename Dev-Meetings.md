@@ -6,7 +6,7 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 https://bluejeans.com/242345344
 
 # Agenda, 2020-10-20
- - This week's meeting might conflict with interesting EclipseCon 2020 presentation or even presenations from project committers. I propose that we hold a meeting if there are further items on the agenda, and skip if not.
+ - This week's meeting might conflict with interesting EclipseCon 2020 presentation or even presentations from project committers. I propose that we hold a meeting if there are further items on the agenda, and skip if not.
  - add your item here
 
 # Minutes, 2020-10-13
