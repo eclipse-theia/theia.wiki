@@ -7,8 +7,9 @@ https://bluejeans.com/242345344
 
 # Agenda, 2020-10-20
  - This week's meeting might conflict with interesting EclipseCon 2020 presentation or even presentations from project committers. I propose that we hold a meeting if there are further items on the agenda, and skip if not.
- - add your item here
-
+ - [Rob] Completed desktop installers: https://download.eclipse.org/theia/
+   - From here Arm will take a backseat and I believe Brian King is keen to take this to the next level (branding, plugins, etc.)
+   - Do we want to link to the downloads or repo from the main GitHub repo or the Theia website?
 # Minutes, 2020-10-13
  - Congrats and welcome to the newly elected project committers: Anas, Colin and Ken!
  - Re-licensing of 3 `theia-ide` repos progressing well (`theia-website`, `generator-theia-extension` and `vscode-builtin-extensions`). Thanks Jonas Helming for helping with this. All involved companies have been very responsive and individual contributors have all given permission.
