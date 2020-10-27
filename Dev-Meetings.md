@@ -6,7 +6,7 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 https://bluejeans.com/242345344
 
 # Agenda, 2020-10-27
-- Will switch meeting time starting next week, to `3 PM UTC`, following time change in Europe, then in America soon after. 
+- Will switch meeting time starting next week, to `3 PM UTC`, following time change in Europe, then in America soon after. Forgot this week, so the meeting will appear 1h later than usual in America.
 - Add your item here
 
 # Minutes, 2020-10-20
