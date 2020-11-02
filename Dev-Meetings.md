@@ -7,7 +7,7 @@ https://bluejeans.com/242345344
 
 # Agenda, 2020-11-03
 - Florent: adding again my topic as it was overriden: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing (macos builds )
-  - [Marc] If I read this correctly, as an open-source project/org, we'll get 1000 monthly free minutes of Travis CI. We can beg for more, and maybe have it granted on a case-by-case basis. 
+  - [Marc] If I read this correctly, as an open-source project/org, we'll get 1000 ~monthly~ free minutes of Travis CI. We can beg for more, and maybe have it granted on a case-by-case basis. 
 - Paul: Proposal to deprecate mini-browser, reason: https://bugs.eclipse.org/bugs/show_bug.cgi?id=568018
 - Add your item here
 
