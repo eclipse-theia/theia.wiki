@@ -6,6 +6,7 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://bluejeans.com/242345344
 
 # Agenda, 2020-11-03
+- Florent: adding again my topic as it was overriden: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing (macos builds )
 - [Paul] Proposal to deprecate mini-browser. 
 - Add your item here
 
