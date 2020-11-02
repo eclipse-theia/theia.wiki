@@ -6,11 +6,11 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://bluejeans.com/242345344
 
 # Agenda, 2020-11-03
-- Florent: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing (macos builds ?)
+- [Paul] Proposal to deprecate mini-browser. 
+- Add your item here
 
 # Agenda, 2020-10-27
 - Will switch meeting time starting next week, to `3 PM UTC`, following time change in Europe, then in America soon after. Forgot this week, so the meeting will appear 1h later than usual in America.
-- Add your item here
 
 # Minutes, 2020-10-20
  - This week's meeting might conflict with interesting EclipseCon 2020 presentation or even presentations from project committers. I propose that we hold a meeting if there are further items on the agenda, and skip if not.
