@@ -9,7 +9,7 @@ https://bluejeans.com/242345344
 - [Paul] Proposal to deprecate mini-browser. 
 - Add your item here
 
-# Agenda, 2020-10-27
+# Minutes, 2020-10-27
 - Will switch meeting time starting next week, to `3 PM UTC`, following time change in Europe, then in America soon after. Forgot this week, so the meeting will appear 1h later than usual in America.
 
 # Minutes, 2020-10-20
