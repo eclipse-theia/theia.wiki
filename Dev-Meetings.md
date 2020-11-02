@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
+# Agenda, 2020-11-03
+- Florent: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing (macos builds ?)
+
 # Agenda, 2020-10-27
 - Will switch meeting time starting next week, to `3 PM UTC`, following time change in Europe, then in America soon after. Forgot this week, so the meeting will appear 1h later than usual in America.
 - Add your item here
