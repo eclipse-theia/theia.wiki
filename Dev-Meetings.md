@@ -19,6 +19,7 @@ of Travis CI. We can beg for more, and maybe have it granted on a case-by-case b
        - use some other CI service
        - no one volunteered to investigate this further. By default Marc can keep an eye out, but limited BW ATM.
 - Paul: Proposal to deprecate mini-browser, reason: https://bugs.eclipse.org/bugs/show_bug.cgi?id=568018
+  - Cannot simply remove it, need to re-implement it securely. See https://github.com/eclipse-theia/theia/issues/6562
 - [CI] main repo flaky lately - keep an eye out. Looks like a race condition
 
 
