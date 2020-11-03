@@ -5,12 +5,17 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
-# Agenda, 2020-11-03
+# Agenda, 2020-11-10
+- Add your item here
+
+# Minutes, 2020-11-03
 - Florent: adding again my topic as it was overriden: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing (macos builds )
-  - [Marc] If I read this correctly, as an open-source project/org, we'll get 1000 ~monthly~ free minutes of Travis CI. We can beg for more, and maybe have it granted on a case-by-case basis. 
+  - [Marc] If I read this correctly, as an open-source project/org, we'll get 1000 ~monthly~ free minutes
+of Travis CI. We can beg for more, and maybe have it granted on a case-by-case basis. 
+    - 
 - Paul: Proposal to deprecate mini-browser, reason: https://bugs.eclipse.org/bugs/show_bug.cgi?id=568018
 - [CI] main repo flaky lately - keep an eye out. Looks like a race condition
-- Add your item here
+
 
 # Minutes, 2020-10-27
 - Will switch meeting time starting next week, to `3 PM UTC`, following time change in Europe, then in America soon after. Forgot this week, so the meeting will appear 1h later than usual in America.
