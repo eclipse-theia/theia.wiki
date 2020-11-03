@@ -12,7 +12,12 @@ https://bluejeans.com/242345344
 - Florent: adding again my topic as it was overriden: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing (macos builds )
   - [Marc] If I read this correctly, as an open-source project/org, we'll get 1000 ~monthly~ free minutes
 of Travis CI. We can beg for more, and maybe have it granted on a case-by-case basis. 
-    - 
+    - Florent seems to also interpret that this new way for Travis to monetize its service may apply to more than Mac, and affect us generally. No one else expressed an opinion.
+    - Potential ways forward: 
+       - Check with Travis if they may be willing to keep us-on for free - may need 2 requests, one for `theia-ide` and one for `eclipse-theia` GH orgs. 
+       - Use GitHub actions instead
+       - use some other CI service
+       - no one volunteered to investigate this further. By default Marc can keep an eye out, but limited BW ATM.
 - Paul: Proposal to deprecate mini-browser, reason: https://bugs.eclipse.org/bugs/show_bug.cgi?id=568018
 - [CI] main repo flaky lately - keep an eye out. Looks like a race condition
 
