@@ -6,6 +6,7 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://bluejeans.com/242345344
 
 # Agenda, 2020-11-10
+- Re-licensing for [generator-theia-extension](https://github.com/theia-ide/generator-theia-extension) is [complete](https://github.com/theia-ide/generator-theia-extension/wiki/Re-licensing-theia-ide-generator-theia-extension)!
 - Add your item here
 
 # Minutes, 2020-11-03
