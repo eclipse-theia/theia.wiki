@@ -6,7 +6,7 @@ The `main` side hooks into the diverse Theia extension apis, and forwards calls 
 
 The `main` side should run in the **browser** context, since this is where most of the IDE state is.
 
-The RPC interfaces are defined under [`packages/plugin-ext/src/common/plugin-api-rpc.ts`](https://github.com/eclipse-theia/theia/blob/master/packages/plugin-ext/src/common/plugin-api-rpc.ts). The `ext` side code will run in the "extension host process", keep this in mind as you should expect to not have access to globals or other symbols from that runtime. If you need something from Theia, it has to be fetched over RPC by querying the `main` side from the `ext` side.
+The RPC interfaces are defined under [`packages/plugin-ext/src/common/plugin-api-rpc.ts`](https://github.com/eclipse-theia/theia/blob/master/packages/plugin-ext/src/common/plugin-api-rpc.ts). The `ext` side code will run in the "extension host process", keep this in mind as your code will run isolated from other Theia processes. If you need something from Theia, it has to be fetched over RPC by querying the `main` side from the `ext` side.
 
 - `main` implementations: [`packages/plugin-ext/src/main`](https://github.com/eclipse-theia/theia/tree/master/packages/plugin-ext/src/main)
 - `ext` implementations: [`packages/plugin-ext/src/plugin`](https://github.com/eclipse-theia/theia/tree/master/packages/plugin-ext/src/plugin)
