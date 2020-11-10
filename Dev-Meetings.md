@@ -6,8 +6,10 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://bluejeans.com/242345344
 
 # Agenda, 2020-11-10
-- Re-licensing for [generator-theia-extension](https://github.com/theia-ide/generator-theia-extension) is [complete](https://github.com/theia-ide/generator-theia-extension/wiki/Re-licensing-theia-ide-generator-theia-extension)!
-- Re-licensing for [vscode-builtin-extensions](https://github.com/theia-ide/vscode-builtin-extensions) is [complete](https://github.com/theia-ide/vscode-builtin-extensions/wiki/Re-licensing-theia-ide-vscode-builtin-extensions)!
+- [Maximilian Koegel](https://github.com/koegel) is proposing, on behalf of ST Microelectronics, to continue the work on our Theia example application installers for various platforms. See [issue](https://github.com/eclipse-theia/theia/issues/8707). He agreed to come talk about this initiative with us
+- Re-licensing of 3 `theia-ide` repos, for move to the Eclipse Theia project, is progressing well (`theia-website`, `generator-theia-extension` and `vscode-builtin-extensions`)
+  - Re-licensing for [generator-theia-extension](https://github.com/theia-ide/generator-theia-extension) is [complete](https://github.com/theia-ide/generator-theia-extension/wiki/Re-licensing-theia-ide-generator-theia-extension)!
+  - Re-licensing for [vscode-builtin-extensions](https://github.com/theia-ide/vscode-builtin-extensions) is [complete](https://github.com/theia-ide/vscode-builtin-extensions/wiki/Re-licensing-theia-ide-vscode-builtin-extensions)!
 
 - Add your item here
 
