@@ -1,6 +1,6 @@
 In this document we'll go over the basic mechanics involved for the plugin system.
 
-Plugins are commonly run inside a "host process". It is a sub-process spawned by Theia's backend to run the plugin isolated from the main process. In the code base, those are referred to as `main` (running in the Theia process/es) and `ext` (runnning in the host process).
+Plugins are querying Theia's state via RPC and they are commonly run inside a "host process". It is a sub-process spawned by Theia's backend to run the plugin isolated from the main process. We refer to the plugin code as `ext`, and use `main` when talking about Theia-facing implementations.
 
 The `main` side hooks into the diverse Theia extension apis, and forwards calls to the `ext` side over RPC.
 
