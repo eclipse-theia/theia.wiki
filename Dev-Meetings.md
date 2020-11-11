@@ -5,13 +5,30 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
-# Agenda, 2020-11-10
+# Agenda, 2020-11-17
+- Add your item here
+
+# Minutes, 2020-11-10
 - [Maximilian Koegel](https://github.com/koegel) is proposing, on behalf of ST Microelectronics, to continue the work on our Theia example application installers for various platforms. See [issue](https://github.com/eclipse-theia/theia/issues/8707). He agreed to come talk about this initiative with us
+  - [marc] thanks Maximilian for coming to our dev-meeting and talking with us about our example packaged application. Here are some notes I have taken. I think we have more questions than answers, but I may just have missed some of the later category. Anyone feel free to add or correct:
+  - work planned to happen over the next 3 months. However ST is also putting efforts on their own product, so limited time to spend. 
+  - a few key aspects: testing, marketing efforts (with help from Brian King of the EF), update feature (for end-user to be able to update their Theia app)
+  - Marketing: Good enough to self-host? What do we say this is for? Desktop IDE good enough to locally work on Eclipse Theia? (self dog-fooding as step zero - partially achieved through use of Gitpod by many committers for Theia-related work)
+  - How to position vs Eclipse classic, Che?
+  - Position: ATM this is a bare-bone example Theia application for the Desktop, available in the form of various OS-specific packages.
+  - Agree on which group of people; looking at Theia as platform, want to explore it ASAP, get an installer
+  - Position it from Theia perspective. what did not have before? what now?
+  - danger: to over-promise. Need to be careful about claiming to be vscode competitor
+  - purpose: run it as replacement of vscode or to see what Theia is capable to do as platform?
+  - misc:
+    - For it to be useful OOTB we will need to add a set of so-called [vscode built-in extensions](https://github.com/eclipse-theia/theia/blob/master/package.json#L85-L154), that provide the grammars used to color-highlight the source code in various languages and much more. For some languages like `JS/TS`, LSP support is provided by a build-in ext.
+    - The main challenge was in figuring-out the various packagings and in some cases their signing, and now that it's nicely done, we can enhance the example application easily. 
+    - considerations: 
+      - make available a browser version of the example app too, e.g. for easy inclusion in `docker` images.
+      - name this example application. Something that flows better than "packaged and signed example Theia application" :) 
 - Re-licensing of 3 `theia-ide` repos, for move to the Eclipse Theia project, is progressing well (`theia-website`, `generator-theia-extension` and `vscode-builtin-extensions`)
   - Re-licensing for [generator-theia-extension](https://github.com/theia-ide/generator-theia-extension) is [complete](https://github.com/theia-ide/generator-theia-extension/wiki/Re-licensing-theia-ide-generator-theia-extension)!
   - Re-licensing for [vscode-builtin-extensions](https://github.com/theia-ide/vscode-builtin-extensions) is [complete](https://github.com/theia-ide/vscode-builtin-extensions/wiki/Re-licensing-theia-ide-vscode-builtin-extensions)!
-
-- Add your item here
 
 # Minutes, 2020-11-03
 - Florent: adding again my topic as it was overriden: https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing (macos builds )
