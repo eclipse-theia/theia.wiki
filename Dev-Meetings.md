@@ -7,6 +7,7 @@ https://bluejeans.com/242345344
 
 # Agenda, 2020-11-17
 - Florent: NodeJS 12 LTS, NodeJS 14 LTS https://nodejs.org/en/about/releases/
+
    NodeJS 14 LTS starting 2020-10-27, NodeJS 12 LTS maintenance starting 2020-11-30
 - Add your item here
 
