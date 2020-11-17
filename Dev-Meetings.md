@@ -9,6 +9,7 @@ https://bluejeans.com/242345344
 - Florent: NodeJS 12 LTS, NodeJS 14 LTS https://nodejs.org/en/about/releases/
 
    NodeJS 14 LTS starting 2020-10-27, NodeJS 12 LTS maintenance starting 2020-11-30
+   But Theia is forbidding nodejs 14 https://github.com/eclipse-theia/theia/blob/master/package.json#L7
 - Add your item here
 
 # Minutes, 2020-11-10
