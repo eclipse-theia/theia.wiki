@@ -5,6 +5,12 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
+# Agenda, 2020-11-23
+
+- CI: replace **travis** with **github actions**: https://github.com/eclipse-theia/theia/issues/8772
+  - for the moment the goal would be to bring back at least the build & test (publishing step can be added later).
+  - we likely will need to bring back CI before merging any new changes, especially since we are close to the release (potentially have a release sooner).
+
 # Agenda, 2020-11-17
 - Florent: NodeJS 12 LTS, NodeJS 14 LTS https://nodejs.org/en/about/releases/
 
