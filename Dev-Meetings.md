@@ -6,7 +6,8 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://bluejeans.com/242345344
 
 # Agenda, 2020-12-01
-- Add your item here
+- Will merge https://github.com/eclipse-theia/theia/pull/8759 to fix https://bugs.eclipse.org/bugs/show_bug.cgi?id=568018
+  - Want to double check that everyone is fine with this.
 
 # Minutes, 2020-11-23
 - CI: replace **travis** with **github actions**: https://github.com/eclipse-theia/theia/issues/8772
