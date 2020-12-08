@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
+# Agenda, 2020-12-08
+- Should the plugin host process be extensible via DI? See https://github.com/eclipse-theia/theia/issues/5761
+
 # Agenda, 2020-12-01
 - Will merge https://github.com/eclipse-theia/theia/pull/8759 to fix https://bugs.eclipse.org/bugs/show_bug.cgi?id=568018
   - Want to double check that everyone is fine with this.
