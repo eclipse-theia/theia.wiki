@@ -5,6 +5,10 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
+# Agenda, 2020-12-15
+- Should we release 1.9.0 on 2020-12-15? This will leave more time in the week for post-release support.
+  - Most Ericsson employees will be on vacation at the end of the week.
+
 # Agenda, 2020-12-08
 - Should the plugin host process be extensible via DI? See https://github.com/eclipse-theia/theia/issues/5761
 - Will do a patch release around 2pm EST with a fix for https://bugs.eclipse.org/bugs/show_bug.cgi?id=568018.
