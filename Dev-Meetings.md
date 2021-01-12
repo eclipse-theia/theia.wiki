@@ -5,17 +5,20 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
-# Agenda, 2020-12-15
+# Agenda, 2021-01-12
+- add your item here
+
+# Minutes, 2020-12-15
 - Should we release 1.9.0 on 2020-12-15? This will leave more time in the week for post-release support.
   - Most Ericsson employees will be on vacation at the end of the week.
 
-# Agenda, 2020-12-08
+# Minutes, 2020-12-08
 - Should the plugin host process be extensible via DI? See https://github.com/eclipse-theia/theia/issues/5761
 - Will do a patch release around 2pm EST with a fix for https://bugs.eclipse.org/bugs/show_bug.cgi?id=568018.
 
-# Agenda, 2020-12-01
-- 
-
+# Minutes, 2020-12-01
+- Brian K: performance issues have been talked about. Not much details are remembered offhand.
+   - Brian to open issues. tag issues w "performance" 
 
 # Minutes, 2020-11-23
 - CI: replace **travis** with **github actions**: https://github.com/eclipse-theia/theia/issues/8772
@@ -24,9 +27,10 @@ https://bluejeans.com/242345344
 
 # Minutes, 2020-11-17
 - Florent: NodeJS 12 LTS, NodeJS 14 LTS https://nodejs.org/en/about/releases/
-
-   NodeJS 14 LTS starting 2020-10-27, NodeJS 12 LTS maintenance starting 2020-11-30
-   But Theia is forbidding nodejs 14 https://github.com/eclipse-theia/theia/blob/master/package.json#L7
+   - NodeJS 14 LTS starting 2020-10-27, NodeJS 12 LTS maintenance starting 2020-11-30
+   - But Theia is forbidding nodejs 14 https://github.com/eclipse-theia/theia/blob/master/package.json#L7
+      - because of Electron? what is vscode using ATM? 
+      - important keep compatible with node 14. Careful to keep compatibility w 12 as long as vscode uses it.
 
 # Minutes, 2020-11-10
 - [Maximilian Koegel](https://github.com/koegel) is proposing, on behalf of ST Microelectronics, to continue the work on our Theia example application installers for various platforms. See [issue](https://github.com/eclipse-theia/theia/issues/8707). He agreed to come talk about this initiative with us
