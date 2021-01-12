@@ -6,7 +6,9 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://bluejeans.com/242345344
 
 # Agenda, 2021-01-12
-- add your item here
+- Move of 3 theia-ide repos, to the Eclipse Theia project (theia-website, generator-theia-extension and vscode-builtin-extensions)
+  - Re-licensing almost finished. I think we can go ahead and submit the repos for IP checks
+- [Marc] still lagging behind handling open-source "pings" - sorry about that (lots of internal things to do). If urgent, please ping again or email
 
 # Minutes, 2020-12-15
 - Should we release 1.9.0 on 2020-12-15? This will leave more time in the week for post-release support.
