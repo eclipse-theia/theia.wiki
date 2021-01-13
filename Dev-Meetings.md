@@ -5,7 +5,14 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
-# Agenda, 2021-01-12
+# Agenda, 2021-01-20
+- [Maximilian] Status of Theia Installer
+- [Maximilian] Proposed rename of theia-example repo to theia-blueprint
+- Add your items
+
+
+
+# Minutes, 2021-01-12
 - Move of 3 theia-ide repos, to the Eclipse Theia project (theia-website, generator-theia-extension and vscode-builtin-extensions)
   - Re-licensing almost finished. I think we can go ahead and submit the repos for IP checks
 - [Marc] still lagging behind handling open-source "pings" - sorry about that (lots of internal things to do). If urgent, please ping again or email
