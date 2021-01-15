@@ -8,6 +8,7 @@ https://bluejeans.com/242345344
 # Agenda, 2021-01-20
 - [Maximilian] Status of Theia Installer
 - [Maximilian] Proposed rename of theia-example repo to theia-blueprint
+- [Thomas Mäder] File watcher bug: https://github.com/Axosoft/nsfw/issues/60 let's fix it if we can.
 - Add your items
 
 
