@@ -9,7 +9,7 @@ https://bluejeans.com/242345344
 - [Maximilian] Status of Theia Installer
 - [Maximilian] Proposed rename of theia-example repo to theia-blueprint
 - [Thomas Mäder] File watcher bug: https://github.com/Axosoft/nsfw/issues/60 let's fix it if we can.
-- PR Ready to review: [Support CustomEditor API](https://github.com/eclipse-theia/theia/issues/6636)
+- PR Ready to review: [Support CustomEditor API](https://github.com/eclipse-theia/theia/pull/8910) (see [issue](https://github.com/eclipse-theia/theia/issues/6636))
 - Add your items
 
 
