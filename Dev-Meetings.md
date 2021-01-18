@@ -14,6 +14,7 @@ https://bluejeans.com/242345344
   - changes a bit the way `latest` version are published. If you have a product based on latest, you may want to have a look and test.
 - Move of 3 theia-ide repos, to the Eclipse Theia project 
   - `generator-theia-extension` has moved, while the IP assessment continues in parallel. see: https://github.com/eclipse-theia/generator-theia-extension
+- [Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
 - Add your items
 
 
