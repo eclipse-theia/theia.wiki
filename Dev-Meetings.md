@@ -26,8 +26,6 @@ https://bluejeans.com/242345344
     - Doing timely Monaco update is vital so that Eclipse Theia can keep-up with vscode. An older Monaco prevents us from supporting newer LSP versions and newer vscode extension's API. 
     - It seems knowing how to do/test this ought to be something spread over several committers, to avoid depending too much on a single person and the bottleneck-effect this can have. 
   - we can discuss on [issue #8969](https://github.com/eclipse-theia/theia/issues/8969)
-- Add your items
-
 
 # Minutes, 2021-01-12
 - Move of 3 theia-ide repos, to the Eclipse Theia project (theia-website, generator-theia-extension and vscode-builtin-extensions)
