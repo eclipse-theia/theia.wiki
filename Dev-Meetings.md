@@ -12,7 +12,7 @@ https://bluejeans.com/242345344
 # Minutes, 2021-01-19
 - [Marc] There was a mistake in the agenda date's: Jan 20th instead of 19th. We've never done this meeting on any other day, so I think most probably ignored the date and joined anyway. But some may have missed the meeting, thinking it was happening the next day. Sorry about that. Maximilian did not join because of this and I hope can join next week instead.
 - [Thomas Mäder] File watcher bug: https://github.com/Axosoft/nsfw/issues/60 let's fix it if we can.
-  - interesting problem. Maul M has worked on `nsfw` some and may contribute the discussion and help test an eventual PR
+  - interesting problem. Paul M has worked on `nsfw` some and may contribute the discussion and help test an eventual PR
 - PR Ready to review: [Support CustomEditor API](https://github.com/eclipse-theia/theia/pull/8910) (see [issue](https://github.com/eclipse-theia/theia/issues/6636))
   - quite a big PR, but will help with vscode extensions compatibility, to everyone's benefit.
 - [PR] [Always set exact version when publishing](https://github.com/eclipse-theia/theia/pull/8880)
