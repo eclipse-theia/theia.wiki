@@ -5,18 +5,28 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
-# Agenda, 2021-01-20
+# Agenda, 2021-01-26
 - [Maximilian] Status of Theia Installer
 - [Maximilian] Proposed rename of theia-example repo to theia-blueprint
+
+# Minutes, 2021-01-19
+- [Marc] There was a mistake in the agenda date's: Jan 20th instead of 19th. We've never done this meeting on any other day, so I think most probably ignored the date and joined anyway. But some may have missed the meeting, thinking it was happening the next day. Sorry about that. Maximilian did not join because of this and I hope can join next week instead.
 - [Thomas Mäder] File watcher bug: https://github.com/Axosoft/nsfw/issues/60 let's fix it if we can.
+  - interesting problem. Maul M has worked on `nsfw` some and may contribute the discussion and help test an eventual PR
 - PR Ready to review: [Support CustomEditor API](https://github.com/eclipse-theia/theia/pull/8910) (see [issue](https://github.com/eclipse-theia/theia/issues/6636))
+  - quite a big PR, but will help with vscode extensions compatibility, to everyone's benefit.
 - [PR] [Always set exact version when publishing](https://github.com/eclipse-theia/theia/pull/8880)
   - changes a bit the way `latest` version are published. If you have a product based on latest, you may want to have a look and test.
+  - Please post on the PR if you'd like more time to test - else we'll aim to merge it tomorrow
 - Move of 3 theia-ide repos, to the Eclipse Theia project 
   - `generator-theia-extension` has moved, while the IP assessment continues in parallel. see: https://github.com/eclipse-theia/generator-theia-extension
 - [Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
+- Monaco update: a contributor from SAP wants to try to contribute this. There is no easy step-by-step tutorial one can follow, but looking at how this was previously done can be a good guide. 
+  - Last year Roman Nikitenko [took care of it](https://github.com/eclipse-theia/theia/pull/7149), and can share knowledge and I hope review in-depth
+    - Doing timely Monaco update is vital so that Eclipse Theia can keep-up with vscode. An older Monaco prevents us from supporting newer LSP versions and newer vscode extension's API. 
+    - It seems knowing how to do/test this ought to be something spread over several committers, to avoid depending too much on a single person and the bottleneck-effect this can have. 
+  - we can discuss on [issue #8969](https://github.com/eclipse-theia/theia/issues/8969)
 - Add your items
-
 
 
 # Minutes, 2021-01-12
