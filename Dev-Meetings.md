@@ -6,6 +6,9 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://bluejeans.com/242345344
 
 # Agenda, 2021-01-26
+- [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
+  - so far no volunteer
+- Move of 3 repos to the EF project: one last re-licensing hurdle with relatively minor Red Hat contributions from 2 of the repos. Trying to push through - considering removing the contributions - they could in theory be re-submitted under the new license.
 - [Maximilian] Status of Theia Installer
 - [Maximilian] Proposed rename of theia-example repo to theia-blueprint
 - **v1.10.0** release Thursday
