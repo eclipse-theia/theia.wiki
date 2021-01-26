@@ -5,13 +5,23 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
-# Agenda, 2021-01-26
+# Agenda, 2021-02-02
+- [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
+- add your item
+
+# Minutes, 2021-01-26
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
   - so far no volunteer
 - Move of 3 repos to the EF project: one last re-licensing hurdle with relatively minor Red Hat contributions from 2 of the repos. Trying to push through - considering removing the contributions - they could in theory be re-submitted under the new license.
+  - Florent to try to unblock
 - [Maximilian] Status of Theia Installer
+  - see documentation PR: https://github.com/theia-ide/theia-website/pull/133
+  - see example/blueprint PR: https://github.com/eclipse-theia/theia-example/pull/24
 - [Maximilian] Proposed rename of theia-example repo to theia-blueprint
+  - see issue: https://github.com/eclipse-theia/theia-example/issues/25
 - **v1.10.0** release Thursday
+- [Rob] Announced they will be contributing a new extension, that will permit to run a debug adapter in the browser context. The plan is to provide a mock debug adapter that can be used to test the new feature. 
+  - We can discuss the details in an upcoming PR
 
 # Minutes, 2021-01-19
 - [Marc] There was a mistake in the agenda date's: Jan 20th instead of 19th. We've never done this meeting on any other day, so I think most probably ignored the date and joined anyway. But some may have missed the meeting, thinking it was happening the next day. Sorry about that. Maximilian did not join because of this and I hope can join next week instead.
