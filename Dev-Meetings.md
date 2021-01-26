@@ -8,6 +8,7 @@ https://bluejeans.com/242345344
 # Agenda, 2021-01-26
 - [Maximilian] Status of Theia Installer
 - [Maximilian] Proposed rename of theia-example repo to theia-blueprint
+- **v1.10.0** release Thursday
 
 # Minutes, 2021-01-19
 - [Marc] There was a mistake in the agenda date's: Jan 20th instead of 19th. We've never done this meeting on any other day, so I think most probably ignored the date and joined anyway. But some may have missed the meeting, thinking it was happening the next day. Sorry about that. Maximilian did not join because of this and I hope can join next week instead.
