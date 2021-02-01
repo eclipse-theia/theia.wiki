@@ -7,6 +7,7 @@ https://bluejeans.com/242345344
 
 # Agenda, 2021-02-02
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
+- [Colin+Ken] We've done some internal work on upgrading the theia-cpp-extensions memory view UI and would like to gauge interest in upstreaming our changes.
 - add your item
 
 # Minutes, 2021-01-26
