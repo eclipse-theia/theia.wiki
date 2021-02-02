@@ -5,9 +5,11 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
-Want to use my meeting? Join at https://bluejeans.com/5875892449/
 
 # Agenda, 2021-02-02
+Want to use my meeting? Join at https://bluejeans.com/5875892449/
+
+
 - [Marc] is bluejeans not working for others too? "Sorry no meetings out here" - [Colin: me too]
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
 - [Colin+Ken] We've done some internal work on upgrading the theia-cpp-extensions memory view UI and would like to gauge interest in upstreaming our changes.
