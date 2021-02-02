@@ -5,8 +5,10 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/242345344
 
+# Agenda, 2021-02-09
+- add your item
 
-# Agenda, 2021-02-02
+# Minutes, 2021-02-02
 - [Marc] is bluejeans not working for others too? "Sorry no meetings out here" - [Colin: me too]
   - [issue](https://github.com/eclipse-theia/theia/issues/9019)
   - most likely, the meeting owner has deleted the meeting from their Blue Jeans account
@@ -15,7 +17,9 @@ https://bluejeans.com/242345344
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
 - [Colin+Ken] We've done some internal work on upgrading the theia-cpp-extensions memory view UI and would like to gauge interest in upstreaming our changes.
 - [ci] Recent issue with vscode-builtins addressed by going with a slightly more recent version. Will try to re-publish v1.44.2 under the identity of `open-vsx`.
-- add your item
+- [Reviews] Paul is wondering what the others think about asking for more doc during reviews, to help understand the content
+  - good idea when a reasonable person would not easily understand something
+  - even more important for implicit dependencies, where one just "needs to know"
 
 # Minutes, 2021-01-26
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
