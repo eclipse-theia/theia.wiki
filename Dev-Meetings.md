@@ -3,7 +3,7 @@
 Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
 
 # Meeting details 
-https://bluejeans.com/242345344
+https://bluejeans.com/719612209
 
 # Agenda, 2021-02-09
 - add your item
