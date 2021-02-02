@@ -16,6 +16,7 @@ https://bluejeans.com/242345344
     - thanks Artem!
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
 - [Colin+Ken] We've done some internal work on upgrading the theia-cpp-extensions memory view UI and would like to gauge interest in upstreaming our changes.
+  - demo next week, after other dev-meeting items are done.
 - [ci] Recent issue with vscode-builtins addressed by going with a slightly more recent version. Will try to re-publish v1.44.2 under the identity of `open-vsx`.
 - [Reviews] Paul is wondering what the others think about asking for more doc during reviews, to help understand the content
   - good idea when a reasonable person would not easily understand something
