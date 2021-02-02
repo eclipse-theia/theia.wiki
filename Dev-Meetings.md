@@ -7,12 +7,11 @@ https://bluejeans.com/242345344
 
 
 # Agenda, 2021-02-02
-Want to use my meeting? Join at https://bluejeans.com/5875892449/
-
-
 - [Marc] is bluejeans not working for others too? "Sorry no meetings out here" - [Colin: me too]
+  - [issue](https://github.com/eclipse-theia/theia/issues/9019)
   - most likely, the meeting owner has deleted the meeting from their Blue Jeans account
   - AI for Artem - look at it and update the link
+    - thanks Artem!
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
 - [Colin+Ken] We've done some internal work on upgrading the theia-cpp-extensions memory view UI and would like to gauge interest in upstreaming our changes.
 - [ci] Recent issue with vscode-builtins addressed by going with a slightly more recent version. Will try to re-publish v1.44.2 under the identity of `open-vsx`.
