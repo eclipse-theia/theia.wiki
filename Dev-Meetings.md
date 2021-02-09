@@ -7,8 +7,9 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-02-09
 - [Colin|Ken] Demo: cpp-debug memory view improvements
-- [Rob] Is there an example for writing a `frontend` `theiaPlugin` that works in the browser? My tests have shown this doesn't seem 
-supported.
+- [Rob] Is there an example for writing a `frontend` `theiaPlugin` that works in the browser? My tests have shown this doesn't seem supported.
+- Move of 3 theia-ide repos, to the Eclipse Theia project (theia-website, generator-theia-extension and vscode-builtin-extensions)
+  - The 3 repos have been moved under the `eclipse-theia` GH org. A couple are pending deeper IP analysis and may require more action on our part.
 
 # Minutes, 2021-02-02
 - [Marc] is bluejeans not working for others too? "Sorry no meetings out here" - [Colin: me too]
