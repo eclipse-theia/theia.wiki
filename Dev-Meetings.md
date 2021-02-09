@@ -7,6 +7,8 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-02-09
 - [Colin|Ken] Demo: cpp-debug memory view improvements
+- [Rob] Is there an example for writing a `frontend` `theiaPlugin` that works in the browser? My tests have shown this doesn't seem 
+supported.
 
 # Minutes, 2021-02-02
 - [Marc] is bluejeans not working for others too? "Sorry no meetings out here" - [Colin: me too]
