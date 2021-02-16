@@ -10,9 +10,9 @@ https://bluejeans.com/932461021
 - [Jonas] The project has a big backlog of reported issues, many of the older ones are no longer relevant, in whole or in parts. What to do with these? Some ideas:
   - add a dev-meeting sticky to remind us, use a bot to auto-close the issues after a certain time (differing opinions about how much this helps) 
   - something that could be tackled gradually if many committers are willing to help a bit
-    - Eric and Jonas are willing to commit time for this. Others? Issue: https://github.com/eclipse-theia/theia/issues/9076 
+    - Eric and Jonas are willing to commit time for this. Others? 
+      - Issue: https://github.com/eclipse-theia/theia/issues/9076 
 - [Jonas] Feature suggestion, like activities in Eclipse: [Provide API to filter unwanted contributions from frontend extensions](https://github.com/eclipse-theia/theia/issues/9069)
-https://github.com/eclipse-theia/theia/wiki/Dev-Meetings-(Archive)
   - reminds of an old issue about being able to compose Theia applications in a more granular way,e.g. excluding some extensions that are required by default, for vscode extensions support.
 - Q: how to publish theia-generator-extension? We've been using [np](https://www.npmjs.com/package/np) which does almost everything for you. All that's required extra is a publish token. 
 
