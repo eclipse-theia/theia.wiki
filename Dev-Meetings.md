@@ -5,11 +5,24 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
-# Agenda, 2021-02-23
+# Agenda, 2021-03-02
+- add your item here
+
+# Minutes, 2021-02-23
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
+  - Brian K. reiterated the importance of promptly registering CVEs for security flaws and that these should be a high priority for the project(s)
+  - Volunteers: 
+    - Colin Grant (Ericsson)
+    - ???
+- [Jonas] Is there a blocker, for Theia to adopt ES6? Jonas wants to investigate more closely if we could switch and is curious whether we know of any issues. Related [issue](https://github.com/eclipse-theia/theia/issues/5902)
 - Last week's corrupted wiki was apparently a GH bug - making the wiki shorter by moving older entries did not help. It seems back to normal now.
 - Release `1.11.0` Thursday 25th
-- add your item here
+  - Paul looking into automating for the official releases. We do the `next` releases automatically but have no corresponding release commit (which we want for official releases).
+- Theia Blueprint:  Looks ready for beta release. 
+  - blocker: `theia-website` has updated documentation that is not deployed yet - Netlify account used is a personal one (owner: Jan K.) and the people currently involved do not have access. Jonas to reach-out to Jan to try to get access for the short term. For the longer term, Brian mentioned that the EF uses Netlify, so maybe the Foundation has a Team account that could also be used by projects? Else maybe other infrastructure that could be used instead of it? 
+- Monaco update: Dan and Artem and a few others are working on this (PR submitter and reviewers). Right now publishing the result to npm is blocking the process. 
+  - [Marc] to send an email to Sharon to see if moving this repo in our EF project makes sense. If so we can do it maybe for next time
+  - [Marc] For now I'll add an npm publish token so it can be used in GH Action to publish. from the current `theia-ide` GH org. 
 
 # Minutes, 2021-02-16
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
