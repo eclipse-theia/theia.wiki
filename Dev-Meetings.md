@@ -22,7 +22,7 @@ https://bluejeans.com/932461021
   - blocker: `theia-website` has updated documentation that is not deployed yet - Netlify account used is a personal one (owner: Jan K.) and the people currently involved do not have access. Jonas to reach-out to Jan to try to get access for the short term. For the longer term, Brian mentioned that the EF uses Netlify, so maybe the Foundation has a Team account that could also be used by projects? Else maybe other infrastructure that could be used instead of it? 
 - Monaco update: Dan and Artem and a few others are working on this (PR submitter and reviewers). Right now publishing the result to npm is blocking the process. 
   - [Marc] to send an email to Sharon to see if moving this repo in our EF project makes sense. If so we can do it maybe for next time
-  - [Marc] For now I'll add an npm publish token so it can be used in GH Action to publish. from the current `theia-ide` GH org. 
+  - [Marc] For now I'll add an npm publish token so it can be used in GH Action to publish. from the current `theia-ide` GH org. _[Done]: name `NPM_TOKEN`_
 
 # Minutes, 2021-02-16
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
