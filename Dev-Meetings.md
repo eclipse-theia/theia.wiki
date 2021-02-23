@@ -8,6 +8,7 @@ https://bluejeans.com/932461021
 # Agenda, 2021-02-23
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
 - Last week's corrupted wiki was apparently a GH bug - making the wiki shorter by moving older entries did not help. It seems back to normal now.
+- Release `1.11.0` Thursday 25th
 - add your item here
 
 # Minutes, 2021-02-16
