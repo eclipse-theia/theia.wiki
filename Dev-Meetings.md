@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-03-02
 - Looking for a committer to help perform the project's [release review](https://wiki.eclipse.org/Development_Resources/HOWTO/Release_Reviews). See:  [issue #9120](https://github.com/eclipse-theia/theia/issues/9120)
+- Paul: core change to re-export some packages instead of relying on implicit dependencies.
 - add your item here
 
 # Minutes, 2021-02-23
