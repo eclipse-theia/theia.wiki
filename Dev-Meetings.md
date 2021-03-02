@@ -11,7 +11,7 @@ https://bluejeans.com/932461021
   - Volunteers: 
     - Colin Grant (Ericsson)
     - ???
-- Looking for a committer to help perform the project's [release review](https://wiki.eclipse.org/Development_Resources/HOWTO/Release_Reviews). See:  [issue #9120](https://github.com/eclipse-theia/theia/issues/9120)
+- Looking for a committer to help perform the project's [release review](https://wiki.eclipse.org/Development_Resources/HOWTO/Release_Reviews). See:  [issue #9120](https://github.com/eclipse-theia/theia/issues/9120). Technically the Foundation could ask us to stop performing releases until this is done.
 - Paul: core change to re-export some packages instead of relying on implicit dependencies.
 - [EF] theia-website [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=22942) resolved
 - [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=22482) opened for dry-run of using [dash-licenses](https://github.com/eclipse/dash-licenses) to validate dependencies licenses has been resolved. So as of a few months ago, our `npm` runtime dependencies look good. Next step: integrate the tool our CI and let it guide us to register CQs for dependencies it finds suspicious.
