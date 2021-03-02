@@ -6,8 +6,15 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://bluejeans.com/932461021
 
 # Agenda, 2021-03-02
+- [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
+  - Brian K. reiterated the importance of promptly registering CVEs for security flaws and that these should be a high priority for the project(s)
+  - Volunteers: 
+    - Colin Grant (Ericsson)
+    - ???
 - Looking for a committer to help perform the project's [release review](https://wiki.eclipse.org/Development_Resources/HOWTO/Release_Reviews). See:  [issue #9120](https://github.com/eclipse-theia/theia/issues/9120)
 - Paul: core change to re-export some packages instead of relying on implicit dependencies.
+- [EF] theia-website [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=22942) resolved
+- [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=22482) opened for dry-run of using `dash-licenses` to validate dependencies licenses has been resolved. So as of a few months ago, our `npm` runtime dependencies look good. Next step: integrate the tool our CI and let it guide us to register CQs for dependencies it finds suspicious.
 - add your item here
 
 # Minutes, 2021-02-23
