@@ -23,6 +23,8 @@ https://bluejeans.com/932461021
   - committers mark items they intend to work-on on every release
   - ... (please complete)
 - Others small things all committers can start to do more-of is to help with triage of incoming issues and PRs. It helps and is a good way to gain knowledge in the project. Grooming the issues backlog is also a good way to help, e.g. re-testing older issues and closing if no longer applicable or valid.
+- random thought: would it be possible to add an aspect of [gamification](https://en.wikipedia.org/wiki/Gamification) to the project's contributions? e.g. have "achievements" that are aligned with the project's needs? "most active committer in area <x>", "most active committer on the forums", "committer with most Pull Request review comments", ... 
+- Brian wants to learn more about the project and will do some 1 on 1 interviews with committers. Those who want can reach-out: brian.king@eclipse-foundation.org
 
 # Minutes, 2021-02-23
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
