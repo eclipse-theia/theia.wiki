@@ -5,7 +5,10 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
-# Agenda, 2021-03-02
+# Agenda, 2021-03-09
+- add your item here
+
+# Minutes, 2021-03-02
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
   - Brian K. reiterated the importance of promptly registering CVEs for security flaws and that these should be a high priority for the project(s)
   - Volunteers: 
@@ -16,7 +19,11 @@ https://bluejeans.com/932461021
   - https://github.com/eclipse-theia/theia/pull/9124
 - [EF] theia-website [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=22942) resolved
 - [CQ](http://dev.eclipse.org/ipzilla/show_bug.cgi?id=22482) opened for dry-run of using [dash-licenses](https://github.com/eclipse/dash-licenses) to validate dependencies licenses has been resolved. So as of a few months ago, our `npm` runtime dependencies look good. Next step: integrate the tool our CI and let it guide us to register CQs for dependencies it finds suspicious.
-- add your item here
+- Project Roadmap: none official ATM, though some ongoing activities are implicitly known to us. Desirable to have one though. Jonas suggests a pragmatic approach, where we create the roadmap as part of our daily process. 
+  - labels for each release
+  - committers mark items they intend to work-on on every release
+  - ... (please complete)
+- Others small things all committers can start to do more-of is to help with triage of incoming issues and PRs. It helps and is a good way to gain knowledge in the project. Grooming the issues backlog is also a good way to help, e.g. re-testing older issues and closing if no longer applicable or valid.
 
 # Minutes, 2021-02-23
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
