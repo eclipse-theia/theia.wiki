@@ -10,7 +10,6 @@ https://bluejeans.com/932461021
 
 # Minutes, 2021-03-02
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
-  - Brian K. reiterated the importance of promptly registering CVEs for security flaws and that these should be a high priority for the project(s)
   - Volunteers: 
     - Colin Grant (Ericsson)
     - ???
