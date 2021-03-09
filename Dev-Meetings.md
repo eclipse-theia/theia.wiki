@@ -5,8 +5,13 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
-# Agenda, 2021-03-09
-- [Thomas Mäder] We still have tags like "Java" in github issues. But we don't ship those extensions anymore. Should we remove them? I guess any old issues related to the old "languages" packages should be closed, as well, right?
+# Minutes, 2021-03-09
+- [Jonas Helming] Proposal for a pragmatic roadmap process:
+* Part 1 - Issues: We create a milestone in Github for every release. Developers should assign tickets to the current milestone if the intend to work on it during this period. It is OK to move things or not to complete, but developers should reflect the latest state in the tickets. Additionally, we could create a milestone "next" for important stuff. This way we communicate with the community what the committers plan to work on and also what we find important to do.
+* Part 2 - Wiki Page: A wiki page to which all parties can contribute their high level goals, e.g. per quarter. Does not have to be detailed, but just bullets. Topics can be one time things such as "Improve embedded support via memory view", but also recurring such as "Improve stability" or "Improve VS Code API coverage". The goals should be discussed in the dev meeting once per quarter. The discussion should also collect suggestions on how to drive the project forward. Goals could be potentially map to issue labels, so we could add links to filtered searches.
+
+
+- [Thomas Mäder] We still have tags like "Java" in github issues. But we don't ship those extensions anymore. Should we remove them? I guess any old issues related to the old "languages" packages should be closed, as well, right? => yes
 # Minutes, 2021-03-02
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
   - Volunteers: 
