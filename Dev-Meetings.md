@@ -12,6 +12,8 @@ https://bluejeans.com/932461021
 
 
 - [Thomas Mäder] We still have tags like "Java" in github issues. But we don't ship those extensions anymore. Should we remove them? I guess any old issues related to the old "languages" packages should be closed, as well, right? => yes
+  - Consensus on language extension-related bugs was that we should just close those. I assume that would include removing the related issue labels
+  - Also discussed closing old feature requests. If we believe that they'll never get implemented, just close them as "won't fix". Issue creators will get a notification from github and can reopen if appropriate.
 # Minutes, 2021-03-02
 - [sticky][Marc] I'm looking for volunteers among the committers willing to occasionally help with security vulnerability report handling in the project, as per the [related EF policy](https://www.eclipse.org/security/policy.php).
   - Volunteers: 
