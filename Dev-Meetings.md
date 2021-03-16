@@ -8,7 +8,7 @@ https://bluejeans.com/932461021
 # Agenda, 2021-03-16
 - [Jonas Helming]: Convert answered questions from bugs to discussions?
 - [Jonas Helming]: Online Hackathon for contributors?
-- [Valerii Svydenko] We're considering including this C# extensions: https://open-vsx.org/extension/muhammad-sammy/csharp. Does anyone have experience wiht the extension? 
+- [Valerii Svydenko] We're considering including this C# extension: https://open-vsx.org/extension/muhammad-sammy/csharp. Does anyone have experience with the extension? 
 # Minutes, 2021-03-09
 - [Jonas Helming] Proposal for a pragmatic roadmap process:
 * Part 1 - Issues: We create a milestone in GitHub for every release. Developers should assign tickets to the current milestone if they intend to work on it during this period. It is OK to move things or not to complete, but developers should reflect the latest state in the tickets. Additionally, we could create a milestone "next" for the important stuff. This way we communicate with the community what the committers plan to work on and also what we find important to do.
