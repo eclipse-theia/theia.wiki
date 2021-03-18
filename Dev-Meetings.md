@@ -8,7 +8,7 @@ https://bluejeans.com/932461021
 # Agenda, 2021-03-16
 - This week and next the meeting will be 1h later in North America, since we switched to daylight saving time last weekend. Europe to follow in a couple of weeks, and then we all go back to normal local meeting time.
 - [Jonas Helming]: Convert answered questions from bugs to discussions?
-- [Jonas Helming]: Online Hackathon for contributors?
+- [Jonas Helming]: Online Hackathon for contributors? => see issue https://github.com/eclipse-theia/theia/issues/9219
 - [Valerii Svydenko] We're considering including this C# extension: https://open-vsx.org/extension/muhammad-sammy/csharp. Does anyone have experience with the extension? 
 # Minutes, 2021-03-09
 - [Jonas Helming] Proposal for a pragmatic roadmap process:
