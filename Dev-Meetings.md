@@ -5,7 +5,13 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
-# Agenda, 2021-03-16
+# Agenda, 2021-03-23
+- This week the meeting will be 1h later in North America, since we switched to daylight saving time earlier than Europe. Back to normal local meeting time (2 PM UTC) for everyone next week.
+- Jonas created the first draft of our [quarterly roadmap](https://github.com/eclipse-theia/theia/wiki/Roadmap)
+- Release this week: planned for Thursday March 25th
+- add your item
+
+# minutes, 2021-03-16
 - This week and next the meeting will be 1h later in North America, since we switched to daylight saving time last weekend. Europe to follow in a couple of weeks, and then we all go back to normal local meeting time.
 - [Jonas Helming]: Convert answered questions from bugs to discussions?
 - [Jonas Helming]: Online Hackathon for contributors? => see issue https://github.com/eclipse-theia/theia/issues/9219
