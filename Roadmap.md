@@ -5,6 +5,11 @@
 |:running:         |[Allow removing unwanted UI contributions](https://github.com/eclipse-theia/theia/issues/9069)|@JonasHelming |
 |:running:         |[Blueprint Electron Alpha Releases](https://github.com/eclipse-theia/theia-blueprint)|@jfaltermeier  |
 
+## Planned Releases in Q2/2021
+[1.13.0]https://github.com/eclipse-theia/theia/milestone/19
+[1.14.0]https://github.com/eclipse-theia/theia/milestone/20
+[1.15.0]https://github.com/eclipse-theia/theia/milestone/21
+
 # The Theia Roadmap for Version 1.0
 
 Features for consideration before a version 1.0 release can be reached for Theia.
