@@ -1,3 +1,10 @@
+# The Theia Roadmap for Q2/2021
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:running:         |[Allow removing unwanted UI contributions](https://github.com/eclipse-theia/theia/issues/9069)|@JonasHelming |
+|:running:         |[Blueprint Electron Alpha Releases](https://github.com/eclipse-theia/theia-blueprint)|@jfaltermeier  |
+
 # The Theia Roadmap for Version 1.0
 
 Features for consideration before a version 1.0 release can be reached for Theia.
