@@ -7,7 +7,8 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-03-23
 - This week the meeting will be 1h later in North America, since we switched to daylight saving time earlier than Europe. Back to normal local meeting time (2 PM UTC) for everyone next week.
-- Jonas created the first draft of our [quarterly roadmap](https://github.com/eclipse-theia/theia/wiki/Roadmap) wiki page
+- Jonas created the first draft of our [quarterly roadmap](https://github.com/eclipse-theia/theia/wiki/Roadmap) wiki page. See also [short-term roadmap proposal](https://community.theia-ide.org/t/short-term-roadmap/1570)
+  - will discuss in next week's dev-meeting
 - Release this week: planned for Thursday March 25th
 - add your item
 
