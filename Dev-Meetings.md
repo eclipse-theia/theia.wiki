@@ -10,7 +10,7 @@ https://bluejeans.com/932461021
 - Jonas created the first draft of our [quarterly roadmap](https://github.com/eclipse-theia/theia/wiki/Roadmap) wiki page. See also [short-term roadmap proposal](https://community.theia-ide.org/t/short-term-roadmap/1570)
   - will discuss in next week's dev-meeting
 - Release this week: planned for Thursday March 25th
-- Merging https://github.com/eclipse-theia/theia/pull/9124 ?
+- Paul: Merging https://github.com/eclipse-theia/theia/pull/9124 ?
 - add your item
 
 # minutes, 2021-03-16
