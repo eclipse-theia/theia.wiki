@@ -1,17 +1,21 @@
 # Purpose
 
-Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
+Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
 
 # Meeting details 
 https://bluejeans.com/932461021
 
-# Agenda, 2021-03-23
+# Agenda, 2021-03-30
+- Meeting is back to usual local time for everyone
+- discuss our [quarterly roadmap](https://github.com/eclipse-theia/theia/wiki/Roadmap) wiki page. See also [short-term roadmap proposal](https://community.theia-ide.org/t/short-term-roadmap/1570)
+- add your item
+
+# Minutes, 2021-03-23
 - This week the meeting will be 1h later in North America, since we switched to daylight saving time earlier than Europe. Back to normal local meeting time (2 PM UTC) for everyone next week.
 - Jonas created the first draft of our [quarterly roadmap](https://github.com/eclipse-theia/theia/wiki/Roadmap) wiki page. See also [short-term roadmap proposal](https://community.theia-ide.org/t/short-term-roadmap/1570)
   - will discuss in next week's dev-meeting
 - Release this week: planned for Thursday March 25th
 - Paul: Merging https://github.com/eclipse-theia/theia/pull/9124 ?
-- add your item
 
 # minutes, 2021-03-16
 - This week and next the meeting will be 1h later in North America, since we switched to daylight saving time last weekend. Europe to follow in a couple of weeks, and then we all go back to normal local meeting time.
