@@ -13,6 +13,9 @@ https://bluejeans.com/932461021
   - We will likely need to update `inversify` and `phosphorjs`: https://github.com/eclipse-theia/theia/issues/5902.
 - add your item
 
+# Minutes, 2021-03-30
+- [Rob] We spoke about potential support for [remote containers](https://code.visualstudio.com/docs/remote/containers) which are used as the  underlying technology for the upcoming [GitHub Codespaces](https://github.com/features/codespaces)
+
 # Minutes, 2021-03-23
 - This week the meeting will be 1h later in North America, since we switched to daylight saving time earlier than Europe. Back to normal local meeting time (2 PM UTC) for everyone next week.
 - Jonas created the first draft of our [quarterly roadmap](https://github.com/eclipse-theia/theia/wiki/Roadmap) wiki page. See also [short-term roadmap proposal](https://community.theia-ide.org/t/short-term-roadmap/1570)
