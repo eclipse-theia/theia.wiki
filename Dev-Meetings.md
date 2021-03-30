@@ -8,6 +8,7 @@ https://bluejeans.com/932461021
 # Agenda, 2021-03-30
 - Meeting is back to usual local time for everyone
 - discuss our [quarterly roadmap](https://github.com/eclipse-theia/theia/wiki/Roadmap) wiki page. See also [short-term roadmap proposal](https://community.theia-ide.org/t/short-term-roadmap/1570)
+- [Ken] [Blog post](https://blogs.eclipse.org/post/brian-king/memory-inspector-debugger-theia) and [PR](https://github.com/eclipse-theia/theia-cpp-extensions/pull/119) for Memory Inspector are live. Take a look if you're interested!
 - add your item
 
 # Minutes, 2021-03-23
