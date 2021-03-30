@@ -3,7 +3,7 @@
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:running:         |[Allow removing unwanted UI contributions](https://github.com/eclipse-theia/theia/issues/9069)|@JonasHelming |
-|:running:         |[Blueprint Electron Alpha Releases](https://github.com/eclipse-theia/theia-blueprint)|@jfaltermeier  |
+|:running:         |[Blueprint Electron Alpha Releases](https://github.com/eclipse-theia/theia-blueprint)|@STMicroelectronics, @EclipseSource  |
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint)|@Ericsson, @EclipsSource  |
 |:running:         |[Blueprint browser package](https://github.com/eclipse-theia/theia-blueprint)|@Ericsson  |
 |:running:         |[Blueprint Docker image](https://github.com/eclipse-theia/theia-blueprint)|@Ericsson  |
