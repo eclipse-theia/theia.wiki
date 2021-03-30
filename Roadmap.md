@@ -4,6 +4,11 @@
 |:----------------:| ------------------------------------------|----------|
 |:running:         |[Allow removing unwanted UI contributions](https://github.com/eclipse-theia/theia/issues/9069)|@JonasHelming |
 |:running:         |[Blueprint Electron Alpha Releases](https://github.com/eclipse-theia/theia-blueprint)|@jfaltermeier  |
+|:running:         |[Blueprint browser package](https://github.com/eclipse-theia/theia-blueprint)|@Ericsson  |
+|:running:         |[Blueprint Docker image](https://github.com/eclipse-theia/theia-blueprint)|@Ericsson  |
+|:running:         |[vscode built-ins extension packs](https://github.com/eclipse-theia/vscode-builtin-extensions/issues/40#issuecomment-766996063)|@Ericsson  |
+|:running:         |[Theia file watcher optimizations](https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+watchers+label%3Afile-watchers)|@Ericsson  |
+|:running:         |[Theia Task system improvements](https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+task+label%3Atasks)|@Ericsson  |
 
 ## Planned Releases in Q2/2021
 * [1.13.0](https://github.com/eclipse-theia/theia/milestone/19)
