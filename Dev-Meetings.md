@@ -5,6 +5,10 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-04-06
+- Suggestion which came up in ECDTools working group: Extend roadmap with "Help wanted" epics
+
+
 # Agenda, 2021-03-30
 - Meeting is back to usual local time for everyone
 - discuss our [quarterly roadmap](https://github.com/eclipse-theia/theia/wiki/Roadmap) wiki page. See also [short-term roadmap proposal](https://community.theia-ide.org/t/short-term-roadmap/1570)
