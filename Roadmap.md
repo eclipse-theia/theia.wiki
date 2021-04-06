@@ -4,7 +4,7 @@
 |:----------------:| ------------------------------------------|----------|
 |:running:         |[Allow removing unwanted UI contributions](https://github.com/eclipse-theia/theia/issues/9069)|@STMicroelectronics, @EclipseSource |
 |:running:         |[Blueprint Electron Alpha Releases](https://github.com/eclipse-theia/theia-blueprint)|@STMicroelectronics, @EclipseSource  |
-|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint)|@Ericsson, @EclipseSource, @STMicroelectronics, **ContributionsWanted**, **GoodTopicToContribute**  |
+|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 |:running:         |[Blueprint browser package](https://github.com/eclipse-theia/theia-blueprint)|@Ericsson  |
 |:running:         |[Blueprint Docker image](https://github.com/eclipse-theia/theia-blueprint)|@Ericsson  |
 |:running:         |[vscode built-ins extension packs](https://github.com/eclipse-theia/vscode-builtin-extensions/issues/40#issuecomment-766996063)|@Ericsson  |
