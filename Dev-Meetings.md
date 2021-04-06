@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-04-06
 - Suggestion which came up in ECDTools working group: Extend roadmap with "Help wanted" epics
+- The foundation no longer mandates sign-offs on commits. Do we want to also drop the requirement for the project? 
 
 
 # Agenda, 2021-03-30
