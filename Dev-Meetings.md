@@ -5,7 +5,11 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
-# Agenda, 2021-04-06
+# Agenda, 2021-04-13
+- Blueprint blog post: [Eclipse Theia Blueprint Now Available for Download](https://blogs.eclipse.org/post/brian-king/eclipse-theia-blueprint-now-available-download)
+- add your items
+
+# Minutes, 2021-04-06
 - Suggestion which came up in ECDTools working group: Extend roadmap with "Help wanted" epics
 - The foundation no longer mandates sign-offs on commits. Do we want to also drop the requirement for the project? 
 - Website?
