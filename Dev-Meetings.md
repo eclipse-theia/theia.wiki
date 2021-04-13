@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-04-13
 - Blueprint blog post: [Eclipse Theia Blueprint Now Available for Download](https://blogs.eclipse.org/post/brian-king/eclipse-theia-blueprint-now-available-download)
+- [Artem] [Roadmap items](https://github.com/eclipse-theia/theia/wiki/Roadmap) from Red Hat side
 - add your items
 
 # Minutes, 2021-04-06
