@@ -6,7 +6,7 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 https://bluejeans.com/932461021
 
 # Agenda, 2021-04-20
-[Brian] cloud dev tools call next week, seeking someone to talk about Theia, for ~5 mins (other EF projects will be covered as well). Maximilian will talk about blueprint, so that part is covered. This call is for the wide community, and open to public. This is an opportunity to raise awareness. also get people involved, give a quick project update, mention latest opportunities for collaboration/contributions. 
+- [Brian] cloud dev tools call next week, seeking someone to talk about Theia, for ~5 mins (other EF projects will be covered as well). Maximilian will talk about blueprint, so that part is covered. This call is for the wide community, and open to public. This is an opportunity to raise awareness. also get people involved, give a quick project update, mention latest opportunities for collaboration/contributions. 
   - Marc volunteers, unless someone want to do it. 
 - Misc blueprint updates:
   - Ericson working on a few things: 
