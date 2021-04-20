@@ -6,7 +6,18 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 https://bluejeans.com/932461021
 
 # Agenda, 2021-04-20
-- add your item here
+[Brian] cloud dev tools call next week, seeking someone to talk about Theia, for ~5 mins (other EF projects will be covered as well). Maximilian will talk about blueprint, so that part is covered. This call is for the wide community, and open to public. This is an opportunity to raise awareness. also get people involved, give a quick project update, mention latest opportunities for collaboration/contributions. 
+  - Marc volunteers, unless someone want to do it. 
+- Misc blueprint updates:
+  - Ericson working on a few things: 
+    - browser version of blueprint, suitable for easy integration e.g. in Docker images
+    - will propose new set of bundled extensions, taking advantage of vscode extension packs to make it easy to install several related extensions, at runtime. We can create such packs if they don't already exist or are not suitable for open-vsx. e.g. for Java extensions currently bundled with Blueprint. 
+    - In Blueprint Theia extension, add example, how to programmatically contribute links in the `Help` menu.  e.g. link to documentation site, where to report issues. 
+    - create/use a Blueprint-specific _global configuration folder_ (i.e. in user's home) instead of default `.theia`. This should prevent configuration clashes between several Theia-based apps, all using the same global folder. 
+  - Brian reports there are bugs on Mac version, see #71,#62, #70 
+- [Theia website] The "Try in Gitpod link takes one to the Gitpod annoucement, that they're switching away from theia. Not ideal from a marketing PoV. The web site will soon be featured in (I think) an EF article or blog, which will likely drive traffic, and users to click-around in the site. 
+  - Brian to talk with Gitpod to see if possible, to remove announcement when clicked from our site. 
+  - Add a link to a Red Hat service that uses Theia
 
 # Minutes, 2021-04-13
 - Blueprint blog post: [Eclipse Theia Blueprint Now Available for Download](https://blogs.eclipse.org/post/brian-king/eclipse-theia-blueprint-now-available-download)
