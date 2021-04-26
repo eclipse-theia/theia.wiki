@@ -6,6 +6,7 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 https://bluejeans.com/932461021
 
 # Agenda, 2021-04-27
+- [@vinokurig] Secret API (plugins API) https://github.com/eclipse-theia/theia/issues/9348 problem in encrypting data.
 - [Artem] please, add your topics to the agenda in advance. It would allow people to decide if they need to join before the call begins.
 
 # Agenda, 2021-04-20
