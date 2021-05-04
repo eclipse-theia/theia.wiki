@@ -11,7 +11,7 @@ https://bluejeans.com/932461021
 # Minutes, 2021-05-04
 - [Monaco update] Dan is making good progress in his [PR](https://github.com/eclipse-theia/theia/pull/9154), in collaboration with a few committers. RH is going to assist further (Thomas). 
   - This is a strategic contribution - this Monaco update needs to be done periodically or it will lock us to supporting an older version of LSP, among other things.
-  - The IP aspect needs to be kept in mind. Wayne has given a suggested way forward. Dan is starting to look into opening the required CQ(s)m with Amiram's help (need to be a committer).
+  - The IP aspect needs to be kept in mind. Wayne has given a suggested way forward. Dan is starting to look into opening the required CQ(s), with Amiram's help (need to be a committer).
   - __We are looking for reviewers, to take ownership of a subset of the tests that will need to be run, to validate the PR.__. For now you can write your name besides an item, by editing the PR's description. If you do not have write-access, please post a message on the PR and a committer will edit for you.
 
 # Minutes, 2021-04-27
