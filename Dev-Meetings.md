@@ -6,7 +6,8 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 https://bluejeans.com/932461021
 
 # Agenda, 2021-05-11
-- add your item here
+- Squashed commit policy during reviews - maybe allow GitHub to automatically squash? (Colin)
+- Preferences UI refactor advocacy. (Colin)
 
 # Minutes, 2021-05-04
 - [Monaco update] Dan is making good progress in his [PR](https://github.com/eclipse-theia/theia/pull/9154), in collaboration with a few committers. RH is going to assist further (Thomas). 
