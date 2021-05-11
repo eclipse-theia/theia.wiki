@@ -8,6 +8,8 @@ https://bluejeans.com/932461021
 # Agenda, 2021-05-11
 - Squashed commit policy during reviews - maybe allow GitHub to automatically squash? (Colin)
 - Preferences UI refactor advocacy. (Colin)
+- Please check and test the ES6 update https://github.com/eclipse-theia/theia/pull/9317 (Jonas)
+- Please provide feedback about the suggested website improvements: https://github.com/eclipse-theia/theia-website/issues
 
 # Minutes, 2021-05-04
 - [Monaco update] Dan is making good progress in his [PR](https://github.com/eclipse-theia/theia/pull/9154), in collaboration with a few committers. RH is going to assist further (Thomas). 
