@@ -5,7 +5,11 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
-# Agenda, 2021-05-18
+# Agenda, 2021-05-25
+- Theia May release: ETA May 27th
+- add your item here
+
+# Minutes, 2021-05-18
 - Are involved companies willing to discuss security considerations for online hosting? (Rob)
   - Private channel created no slack.  Artem and Marc have asked to join right away. Committers that want to join can ping Rob
     - Rob will check with Wayne that's fine
