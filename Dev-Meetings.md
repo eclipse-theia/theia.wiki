@@ -11,7 +11,7 @@ https://bluejeans.com/932461021
 
 # Minutes, 2021-05-18
 - Are involved companies willing to discuss security considerations for online hosting? (Rob)
-  - Private channel created no slack.  Artem and Marc have asked to join right away. Committers that want to join can ping Rob
+  - Private channel created on slack. Artem and Marc have asked to join right away. Committers that want to join can ping Rob
     - Rob will check with Wayne that's fine
   - Potential Eclipse Theia security flaws should be reported as per the [EF policy](https://www.eclipse.org/security/)
   - We ought to have a simple example of Blueprint, securely deployed in "cloud configuration", using the browser version of the app. Maybe we can start by documenting how to do this, or commonly faced challenges at least
