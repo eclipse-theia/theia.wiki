@@ -7,7 +7,14 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-05-18
 - Are involved companies willing to discuss security considerations for online hosting? (Rob)
+  - Private channel created no slack.  Artem and Marc have asked to join right away. Committers that want to join can ping Rob
+    - Rob will check with Wayne that's fine
+  - Potential Eclipse Theia security flaws should be reported as per the [EF policy](https://www.eclipse.org/security/)
+  - We ought to have a simple example of Blueprint, securely deployed in "cloud configuration", using the browser version of the app. Maybe we can start by documenting how to do this, or commonly faced challenges at least
 - Paul: Refactor/simplify child process infrastructure for terminals and tasks?
+  - RH ok so long as they have time to adapt
+  - Arm has a use-case where they'd like the terminal to be excluded from the browser version of a Theia app. 
+    - Paul will keep this in mind. He thinks his refactor will make it easier to do so, but extra work will be required
 
 # Agenda, 2021-05-11
 - Squashed commit policy during reviews - maybe allow GitHub to automatically squash? (Colin)
