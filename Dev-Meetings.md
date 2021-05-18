@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-05-18
 - Are involved companies willing to discuss security considerations for online hosting? (Rob)
+- Paul: Refactor/simplify child process infrastructure for terminals and tasks?
 
 # Agenda, 2021-05-11
 - Squashed commit policy during reviews - maybe allow GitHub to automatically squash? (Colin)
