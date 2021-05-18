@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-05-18
+- Are involved companies willing to discuss security considerations for online hosting? (Rob)
+
 # Agenda, 2021-05-11
 - Squashed commit policy during reviews - maybe allow GitHub to automatically squash? (Colin)
 - Preferences UI refactor advocacy. (Colin)
