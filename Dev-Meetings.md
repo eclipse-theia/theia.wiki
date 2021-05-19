@@ -7,7 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-05-25
 - Theia May release: ETA May 27th
-- add your item here
+- Do we want to propose a session at Community day EclipseCon2021 (https://docs.google.com/spreadsheets/d/1xa59lrQ7AufpXNXpLZ4Mm5oUy_LY8tJu7igqieAZBHA/edit?usp=sharing)
 
 # Minutes, 2021-05-18
 - Are involved companies willing to discuss security considerations for online hosting? (Rob)
