@@ -11,7 +11,7 @@ https://bluejeans.com/932461021
 - [Jonas Helming] Community day session
 - [Jonas Helming] Start-up performance measuring
 - [Jonas Helming] Blueprint Beta and planning
-- [Jonas Helming] Please start to update roadmap (update Q2 and add to Q3)
+- [Jonas Helming] Please start to update roadmap (update Q2 and add to Q3) https://github.com/eclipse-theia/theia/wiki/Roadmap
 
 # Agenda, 2021-05-25
 - Theia May release: ETA May 27th
