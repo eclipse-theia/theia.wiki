@@ -1,3 +1,9 @@
+# The Theia Roadmap for Q3/2021
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:running:         |Measure and improve start up performance|@STMicroelectronics, @EclipseSource |
+
 # The Theia Roadmap for Q2/2021
 
 |                  |Feature                                    |Owner     |
