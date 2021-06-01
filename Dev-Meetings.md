@@ -6,6 +6,9 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 https://bluejeans.com/932461021
 
 # Agenda, 2021-05-25
+- [Thomas Mäder] Monaco update (https://github.com/eclipse-theia/theia/pull/9154): how to proceed?
+
+# Agenda, 2021-05-25
 - Theia May release: ETA May 27th
 - Do we want to propose a session at Community day EclipseCon2021 (https://docs.google.com/spreadsheets/d/1xa59lrQ7AufpXNXpLZ4Mm5oUy_LY8tJu7igqieAZBHA/edit?usp=sharing)
 
