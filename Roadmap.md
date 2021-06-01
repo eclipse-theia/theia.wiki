@@ -13,6 +13,7 @@
 |:running:         | Better multi-root support, align it with the VS Code behaviour  [#8987](https://github.com/eclipse-theia/theia/issues/8987) [#8985](https://github.com/eclipse-theia/theia/issues/8985)|Red Hat  |
 |:running:         | VS Code built-in commands support  [#4050](https://github.com/eclipse-theia/theia/issues/4050)|Red Hat  |
 |:running:         | VS Code Secrets API support  [#9348](https://github.com/eclipse-theia/theia/issues/9348)|Red Hat  |
+|:running:         | Localization support [#1327](https://github.com/eclipse-theia/theia/issues/1327)|TypeFox, Arduino  |
 
 ## Planned Releases in Q2/2021
 * [1.13.0](https://github.com/eclipse-theia/theia/milestone/19)
