@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-05-25
 - [Thomas Mäder] Monaco update (https://github.com/eclipse-theia/theia/pull/9154): how to proceed?
+- [Thomas Mäder] Logging in Theia: are we happy? What's missing?
 
 # Agenda, 2021-05-25
 - Theia May release: ETA May 27th
