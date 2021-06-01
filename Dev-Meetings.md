@@ -10,7 +10,8 @@ https://bluejeans.com/932461021
 - [Thomas Mäder] Logging in Theia: are we happy? What's missing?
 - [Jonas Helming] Community day session
 - [Jonas Helming] Start-up performance measureing
-- Jonas Helming] Blueprint Beta and planning
+- [Jonas Helming] Blueprint Beta and planning
+- [Jonas Helming] Please start to update roadmap (update Q3 and add to Q3)
 
 # Agenda, 2021-05-25
 - Theia May release: ETA May 27th
