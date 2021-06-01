@@ -9,7 +9,7 @@ https://bluejeans.com/932461021
 - [Thomas Mäder] Monaco update (https://github.com/eclipse-theia/theia/pull/9154): how to proceed?
 - [Thomas Mäder] Logging in Theia: are we happy? What's missing?
 - [Jonas Helming] Community day session
-- [Jonas Helming] Start-up performance measureing
+- [Jonas Helming] Start-up performance measuring
 - [Jonas Helming] Blueprint Beta and planning
 - [Jonas Helming] Please start to update roadmap (update Q3 and add to Q3)
 
