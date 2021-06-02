@@ -7,7 +7,9 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-06-01
 - [Thomas Mäder] Monaco update (https://github.com/eclipse-theia/theia/pull/9154): how to proceed?
+  - We should merge the PR without my refactoring and open a separate PR for the refactor (in order to not have to re-test everything)
 - [Thomas Mäder] Logging in Theia: are we happy? What's missing?
+  - Opened an epic: https://github.com/eclipse-theia/theia/issues/9545
 - [Jonas Helming] Community day session
 - [Jonas Helming] Start-up performance measuring
 - [Jonas Helming] Blueprint Beta and planning
