@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-06-08
+- Have warnings by default when known unsecure settings are used? https://github.com/eclipse-theia/theia/pull/9563
+
 # Agenda, 2021-06-01
 - [Thomas Mäder] Monaco update (https://github.com/eclipse-theia/theia/pull/9154): how to proceed?
   - We should merge the PR without my refactoring and open a separate PR for the refactor (in order to not have to re-test everything)
