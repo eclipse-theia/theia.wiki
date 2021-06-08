@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-06-08
 - Have warnings by default when known unsecure settings are used? https://github.com/eclipse-theia/theia/pull/9563
+  -  See this interesting [blog post](https://blog.mattbierner.com/vscode-webview-web-learnings/) by the author of vscode webviews. 
 - i18n support: Mark Sujew (Typefox) has created a PR for that. We need reviews and feedbacks. There are still some open questions. https://github.com/eclipse-theia/theia/pull/9538
 - Community day slot at ECE2021: 16:30 - 17:30 CET OK?
 - Please update roadmap for Q2 and Q3 (https://github.com/eclipse-theia/theia/wiki/Roadmap)
