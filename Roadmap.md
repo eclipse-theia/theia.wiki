@@ -10,7 +10,7 @@
 |:----------------:| ------------------------------------------|----------|
 |:running:         |[Allow removing unwanted UI contributions](https://github.com/eclipse-theia/theia/issues/9069)|@STMicroelectronics, @EclipseSource |
 |:heavy_check_mark:          |[Blueprint Electron Alpha Releases](https://github.com/eclipse-theia/theia-blueprint)|@STMicroelectronics, @EclipseSource  |
-|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/3)|@Ericsson, @EclipseSource, @STMicroelectronics  |
+|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/1)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 |:running:         |[Blueprint browser package](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson  |
 |:running:         |[Blueprint Docker image](https://github.com/eclipse-theia/theia-blueprint/issues/75)|@Ericsson  |
 |:running:         |[vscode built-ins extension packs](https://github.com/eclipse-theia/vscode-builtin-extensions/issues/40#issuecomment-766996063)|@Ericsson  |
