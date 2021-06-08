@@ -3,6 +3,8 @@
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:running:         |Measure and improve start up performance|@STMicroelectronics, @EclipseSource |
+|:running:         | Better multi-root support, align it with the VS Code behaviour  [#8987](https://github.com/eclipse-theia/theia/issues/8987) [#8985](https://github.com/eclipse-theia/theia/issues/8985)|Red Hat  |
+|:running:         | VS Code built-in commands support  [#4050](https://github.com/eclipse-theia/theia/issues/4050)|Red Hat  |
 
 # The Theia Roadmap for Q2/2021
 
