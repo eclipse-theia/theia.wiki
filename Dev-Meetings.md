@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-06-08
 - Have warnings by default when known unsecure settings are used? https://github.com/eclipse-theia/theia/pull/9563
+- i18n support: Mark Sujew (Typefox) has created a PR for that. We need reviews and feedbacks. There are still some open questions. https://github.com/eclipse-theia/theia/pull/9538
 
 # Agenda, 2021-06-01
 - [Thomas Mäder] Monaco update (https://github.com/eclipse-theia/theia/pull/9154): how to proceed?
