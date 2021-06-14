@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-06-15
+- [Thomas Mäder] Monaco update (https://github.com/eclipse-theia/theia/pull/9154) are we ready to merge?
+
 # Agenda, 2021-06-08
 - Have warnings by default when known unsecure settings are used? https://github.com/eclipse-theia/theia/pull/9563
   -  See this interesting [blog post](https://blog.mattbierner.com/vscode-webview-web-learnings/) by the author of vscode webviews. 
