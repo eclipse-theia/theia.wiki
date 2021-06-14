@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-06-15
 - [Thomas Mäder] Monaco update (https://github.com/eclipse-theia/theia/pull/9154) are we ready to merge?
+- [Thomas Mäder] Pull request are piling up again: let's produce less and review more!
 
 # Agenda, 2021-06-08
 - Have warnings by default when known unsecure settings are used? https://github.com/eclipse-theia/theia/pull/9563
