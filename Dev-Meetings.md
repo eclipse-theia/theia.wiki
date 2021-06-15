@@ -9,6 +9,7 @@ https://bluejeans.com/932461021
 - [Thomas Mäder] Monaco update (https://github.com/eclipse-theia/theia/pull/9154) are we ready to merge?
 - [Thomas Mäder] Pull request are piling up again: let's produce less and review more!
 - Release: which date should we schedule the next release?
+- [Jonas Helming] Where to host example applications/distributions/products (e.g. CDT like)
 
 # Agenda, 2021-06-08
 - Have warnings by default when known unsecure settings are used? https://github.com/eclipse-theia/theia/pull/9563
