@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-06-22
+- [Marc] OOO for family emergency. Please go ahead with meeting if needed.
+
 # Agenda, 2021-06-15
 - [Thomas Mäder] Monaco update (https://github.com/eclipse-theia/theia/pull/9154) are we ready to merge?
   - Outcome: we try to resolve conversations and retest until the end of the week.
