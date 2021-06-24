@@ -6,7 +6,7 @@
 |:running:         | Better multi-root support, align it with the VS Code behaviour  [#8987](https://github.com/eclipse-theia/theia/issues/8987) [#8985](https://github.com/eclipse-theia/theia/issues/8985)|Red Hat  |
 |:running:         | VS Code built-in commands support  [#4050](https://github.com/eclipse-theia/theia/issues/4050)|Red Hat  |
 |:running:         | Improve Logging  [#9545](https://github.com/eclipse-theia/theia/issues/9545)|Red Hat  |
-|:running:         | Implement missing VS Code API |Red Hat  |
+|:running:         | Implement some missing VS Code API [Status](https://che-incubator.github.io/vscode-theia-comparator/status.html) |Red Hat  |
 
 # The Theia Roadmap for Q2/2021
 
