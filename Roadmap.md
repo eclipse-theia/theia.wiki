@@ -17,7 +17,7 @@
 |:heavy_check_mark:         |[Allow removing unwanted UI contributions](https://github.com/eclipse-theia/theia/issues/9069)|@STMicroelectronics, @EclipseSource |
 |:heavy_check_mark:          |[Blueprint Electron Alpha Releases](https://github.com/eclipse-theia/theia-blueprint)|@STMicroelectronics, @EclipseSource  |
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/1)|@Ericsson, @EclipseSource, @STMicroelectronics  |
-|:running:         |[vscode built-ins extension packs](https://github.com/eclipse-theia/vscode-builtin-extensions/issues/40#issuecomment-766996063)|@Ericsson  |
+|:heavy_check_mark:         |[vscode built-ins extension packs](https://github.com/eclipse-theia/vscode-builtin-extensions/pull/56)|@Ericsson  |
 |:white_check_mark:         |[Theia file watcher optimizations](https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+watchers+label%3Afile-watchers)|@Ericsson  |
 |:white_check_mark:         |[Theia Task system improvements](https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+task+label%3Atasks)|@Ericsson  |
 |:heavy_check_mark:         | VS Code Secrets API support  [#9348](https://github.com/eclipse-theia/theia/issues/9348)|Red Hat  |
