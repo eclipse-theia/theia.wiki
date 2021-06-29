@@ -1,5 +1,5 @@
 The Theia twitter handle "theia-ide" is supposed to promote the projects and news around it.
-As the handle is representing a project and several people (the project leads) have access, we define things to be tweeted and the rules around this in the following.
+As the handle is representing a project and several people (the project leads and Brian King representing the Eclipse Foundation) have access, we define things to be tweeted and the rules around this in the following.
 
 # General rules
 The Code of conduct applies to all tweets: https://github.com/eclipse-theia/theia/blob/master/CODE_OF_CONDUCT.md
