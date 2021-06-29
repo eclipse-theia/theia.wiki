@@ -7,8 +7,8 @@
 |:running:         | VS Code built-in commands support  [#4050](https://github.com/eclipse-theia/theia/issues/4050)|Red Hat  |
 |:running:         | Improve Logging  [#9545](https://github.com/eclipse-theia/theia/issues/9545)|Red Hat  |
 |:running:         | Implement some missing VS Code API [Status](https://che-incubator.github.io/vscode-theia-comparator/status.html) |Red Hat  |
-|:running:         | [Blueprint browser package](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson |
-|:running:         | [Blueprint Docker image](https://github.com/eclipse-theia/theia-blueprint/issues/75)|@Ericsson |
+|:running:         | Blueprint browser package [#74](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson |
+|:running:         | Blueprint Docker image [#75](https://github.com/eclipse-theia/theia-blueprint/issues/75)|@Ericsson |
 |:running:         | Localization support [#1327](https://github.com/eclipse-theia/theia/issues/1327)|TypeFox, Arduino  |
 
 # The Theia Roadmap for Q2/2021
