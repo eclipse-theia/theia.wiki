@@ -12,7 +12,7 @@ Every release shall be anounced in a tweet such as:
 > #ECDTools #eclipsetheia
 
 # Feature announcement (no review)
-Noteworthy PRs shall be tagged by the reviewer like "@TBD: Twitter". When they are merged, they shall be tweeted like this:
+Noteworthy PRs shall be tagged by the reviewer like "@brianking: Twitter". When they are merged, they shall be tweeted like this:
 
 > Eclipse Theia now supports XYZ! See the PR: . This will be part of the 1.xx release!
 > #ECDTools #eclipsetheia
