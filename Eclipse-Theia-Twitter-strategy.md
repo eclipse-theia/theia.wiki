@@ -3,7 +3,7 @@ As the handle is representing a project and several people (the project leads) h
 
 # General rules
 The Code of conduct applies to all tweets: https://github.com/eclipse-theia/theia/blob/master/CODE_OF_CONDUCT.md
-Further, all tweets need to follow the goal to promote the project and the direct ecosystem around it. "Of topic" tweets require review by at least two parties from different organizations.
+Further, all tweets need to follow the goal to promote the project and the direct ecosystem around it. "Off topic" tweets require review by at least two parties from different organizations.
 
 # Release announcement (no review)
 Every release shall be anounced in a tweet such as:
