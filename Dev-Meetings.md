@@ -5,6 +5,10 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-06
+- [Jonas]: New Twitter guidelines: https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Twitter-strategy
+
+
 # Agenda, 2021-06-29
 - Release tomorrow, June 30th
 - [Jonas]: End of Q2/2021 is in one week, please update Roadmap now: (https://github.com/eclipse-theia/theia/wiki/Roadmap). **I will move items by default**
