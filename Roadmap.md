@@ -7,6 +7,8 @@
 |:running:         | VS Code built-in commands support  [#4050](https://github.com/eclipse-theia/theia/issues/4050)|Red Hat  |
 |:running:         | Improve Logging  [#9545](https://github.com/eclipse-theia/theia/issues/9545)|Red Hat  |
 |:running:         | Implement some missing VS Code API [Status](https://che-incubator.github.io/vscode-theia-comparator/status.html) |Red Hat  |
+|:running:         | [Blueprint browser package](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson |
+|:running:         | [Blueprint Docker image](https://github.com/eclipse-theia/theia-blueprint/issues/75)|@Ericsson |
 
 # The Theia Roadmap for Q2/2021
 
@@ -15,11 +17,9 @@
 |:heavy_check_mark:         |[Allow removing unwanted UI contributions](https://github.com/eclipse-theia/theia/issues/9069)|@STMicroelectronics, @EclipseSource |
 |:heavy_check_mark:          |[Blueprint Electron Alpha Releases](https://github.com/eclipse-theia/theia-blueprint)|@STMicroelectronics, @EclipseSource  |
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/1)|@Ericsson, @EclipseSource, @STMicroelectronics  |
-|:running:         |[Blueprint browser package](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson  |
-|:running:         |[Blueprint Docker image](https://github.com/eclipse-theia/theia-blueprint/issues/75)|@Ericsson  |
 |:running:         |[vscode built-ins extension packs](https://github.com/eclipse-theia/vscode-builtin-extensions/issues/40#issuecomment-766996063)|@Ericsson  |
-|:running:         |[Theia file watcher optimizations](https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+watchers+label%3Afile-watchers)|@Ericsson  |
-|:running:         |[Theia Task system improvements](https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+task+label%3Atasks)|@Ericsson  |
+|:white_check_mark:         |[Theia file watcher optimizations](https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+watchers+label%3Afile-watchers)|@Ericsson  |
+|:white_check_mark:         |[Theia Task system improvements](https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+task+label%3Atasks)|@Ericsson  |
 |:heavy_check_mark:         | VS Code Secrets API support  [#9348](https://github.com/eclipse-theia/theia/issues/9348)|Red Hat  |
 |:running:         | Localization support [#1327](https://github.com/eclipse-theia/theia/issues/1327)|TypeFox, Arduino  |
 
