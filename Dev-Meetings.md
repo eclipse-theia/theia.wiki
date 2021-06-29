@@ -12,6 +12,7 @@ https://bluejeans.com/932461021
 [Jonas]: Online "try now" version?
 - [Marc] [Progress review](https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/64) has started. I am the project's representative. We are piloting a new way of doing these reviews, driven by EMO. This is the chance to demonstrate we've been following the rules (generally) and to make small improvements to our process, wherever necessary. 
   - vulnerability management - need to add SECURITY.md in repo root and to state the project's policy (within the bounds of the EF policy). e.g. report new vulnerabilities to the EF security team rather than opening a GH issue. 
+ - [Thomas] Monaco update: what about the IP side?
 
 # Agenda, 2021-06-22
 - [Marc] OOO for family emergency. Please go ahead with meeting if needed.
