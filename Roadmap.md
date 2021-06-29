@@ -9,6 +9,7 @@
 |:running:         | Implement some missing VS Code API [Status](https://che-incubator.github.io/vscode-theia-comparator/status.html) |Red Hat  |
 |:running:         | [Blueprint browser package](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson |
 |:running:         | [Blueprint Docker image](https://github.com/eclipse-theia/theia-blueprint/issues/75)|@Ericsson |
+|:running:         | Localization support [#1327](https://github.com/eclipse-theia/theia/issues/1327)|TypeFox, Arduino  |
 
 # The Theia Roadmap for Q2/2021
 
@@ -17,11 +18,11 @@
 |:heavy_check_mark:         |[Allow removing unwanted UI contributions](https://github.com/eclipse-theia/theia/issues/9069)|@STMicroelectronics, @EclipseSource |
 |:heavy_check_mark:          |[Blueprint Electron Alpha Releases](https://github.com/eclipse-theia/theia-blueprint)|@STMicroelectronics, @EclipseSource  |
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/1)|@Ericsson, @EclipseSource, @STMicroelectronics  |
-|:heavy_check_mark:         |[vscode built-ins extension packs](https://github.com/eclipse-theia/vscode-builtin-extensions/pull/56)|@Ericsson  |
+|:heavy_check_mark:         |[vscode built-ins extension packs](https://github.com/eclipse-theia/vscode-builtin-extensions/pull/56). See on [Open Vsx](https://open-vsx.org/extension/eclipse-theia/builtin-extension-pack)|@Ericsson  |
 |:heavy_check_mark:         |[Theia file watcher optimizations](https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+watchers+label%3Afile-watchers) (upstream [fixes](https://github.com/Axosoft/nsfw/pulls?q=is%3Apr+is%3Aclosed+author%3Apaul-marechal))|@Ericsson  |
-|:white_check_mark:         |[Theia Task system improvements](https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+task+label%3Atasks)|@Ericsson  |
+|:heavy_check_mark:         |[Theia Task system improvements](https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+task+label%3Atasks+is%3Aclosed)|@Ericsson  |
 |:heavy_check_mark:         | VS Code Secrets API support  [#9348](https://github.com/eclipse-theia/theia/issues/9348)|Red Hat  |
-|:running:         | Localization support [#1327](https://github.com/eclipse-theia/theia/issues/1327)|TypeFox, Arduino  |
+
 
 ## Planned Releases in Q2/2021
 * [1.13.0](https://github.com/eclipse-theia/theia/milestone/19)
