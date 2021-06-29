@@ -8,7 +8,7 @@ https://bluejeans.com/932461021
 # Agenda, 2021-06-29
 - [Jonas]: End of Q2/2021 is in one week, please update Roadmap now: (https://github.com/eclipse-theia/theia/wiki/Roadmap). **I will move items by default**
 - [Jonas]: New Gallery on Theia website, please add products to it! https://theia-ide.org/
-
+[Jonas]: Online "try now" version?
 
 # Agenda, 2021-06-22
 - [Marc] OOO for family emergency. Please go ahead with meeting if needed.
