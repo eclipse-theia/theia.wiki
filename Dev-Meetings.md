@@ -11,7 +11,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-06-29
 - Release tomorrow, June 30th
-- [Jonas]: End of Q2/2021 is in one week, please update Roadmap now: (https://github.com/eclipse-theia/theia/wiki/Roadmap). **I will move items by default**
+- [Jonas]: End of Q2/2021 is in one week, please update Roadmap now: (https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap). **I will move items by default**
 - [Jonas]: New Gallery on Theia website, please add products to it! https://theia-ide.org/
 [Jonas]: Online "try now" version?
 - [Marc] [Progress review](https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/64) has started. I am the project's representative. We are piloting a new way of doing these reviews, driven by EMO. This is the chance to demonstrate we've been following the rules (generally) and to make small improvements to our process, wherever necessary. 
