@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-13
+- [Jonas]: [Performance measurement](https://github.com/eclipse-theia/theia/issues/9722)
+
 # Agenda, 2021-06
 - [Jonas]: New Twitter guidelines: https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Twitter-strategy
 
