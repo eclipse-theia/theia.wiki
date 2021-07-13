@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-13
 - [Jonas]: [Performance measurement](https://github.com/eclipse-theia/theia/issues/9722)
+- [Thomas]: Transpiling to ES6 https://github.com/eclipse-theia/theia/pull/9436
 
 # Agenda, 2021-06
 - [Jonas]: New Twitter guidelines: https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Twitter-strategy
