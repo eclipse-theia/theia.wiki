@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-13
 - [Jonas]: [Performance measurement](https://github.com/eclipse-theia/theia/issues/9722)
+- [Jonas]: Theia blueprint Beta is released! https://twitter.com/theia_ide/status/1414926643748081667
 - [Thomas]: Transpiling to ES6 https://github.com/eclipse-theia/theia/pull/9436
 
 # Agenda, 2021-06
