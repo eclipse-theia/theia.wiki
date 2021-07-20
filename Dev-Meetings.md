@@ -5,12 +5,15 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
-# Agenda, 2021-13
+# Agenda, 2021-07-20
+- add your item
+
+# Agenda, 2021-07-13
 - [Jonas]: [Performance measurement](https://github.com/eclipse-theia/theia/issues/9722)
 - [Jonas]: Theia blueprint Beta is released! https://twitter.com/theia_ide/status/1414926643748081667
 - [Thomas]: Transpiling to ES6 https://github.com/eclipse-theia/theia/pull/9436
 
-# Agenda, 2021-06
+# Agenda, 2021-07-06
 - [Jonas]: New Twitter guidelines: https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Twitter-strategy
 
 
