@@ -5,8 +5,8 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
-# Agenda, 2021-07-20
-- add your item
+# Agenda, 2021-07-27
+- [Jonas]: Number of breaking changes, documentation. Seems an issue for adopters.
 
 # Agenda, 2021-07-13
 - [Jonas]: [Performance measurement](https://github.com/eclipse-theia/theia/issues/9722)
