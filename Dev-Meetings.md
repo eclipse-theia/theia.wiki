@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-07-27
 - [Jonas]: Number of breaking changes, documentation. Seems an issue for adopters.
+- [Thomas]: Supported platforms (OS version, Processor, etc.): do we have a policy?
 - Release **1.16.0** scheduled for Thursday, the 29th of July.
 
 # Agenda, 2021-07-13
