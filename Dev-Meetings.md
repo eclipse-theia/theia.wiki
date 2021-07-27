@@ -9,11 +9,11 @@ https://bluejeans.com/932461021
 - [Jonas]: Number of breaking changes, documentation. Seems an issue for adopters.
 Suggestions:
   * Migration guide for all adopters
-* Chain of adopters / early adopters
-* Blueprint nightly against latest
-* Yeoman nightly against latest
-* Define responsible people to watch these test builds
-* More integration tests
+  * Chain of adopters / early adopters
+  * Blueprint nightly against latest
+  * Yeoman nightly against latest
+  * Define responsible people to watch these test builds
+  * More integration tests
 Documentation needed flag / Migration guide necessary flag during review
 
 - [Thomas]: Supported platforms (OS version, Processor, etc.): do we have a policy?
