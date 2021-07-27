@@ -8,7 +8,7 @@ https://bluejeans.com/932461021
 # Agenda, 2021-07-27
 - [Jonas]: Number of breaking changes, documentation. Seems an issue for adopters.
 Suggestions:
-* Migration guide for all adopters
+  * Migration guide for all adopters
 * Chain of adopters / early adopters
 * Blueprint nightly against latest
 * Yeoman nightly against latest
