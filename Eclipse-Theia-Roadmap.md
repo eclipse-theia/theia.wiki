@@ -3,7 +3,8 @@
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:running:         |Measure and improve start up performance|@STMicroelectronics, @EclipseSource |
-|:running:         |Imporve Developer documentation|@STMicroelectronics, @EclipseSource |
+|:running:         |Improve Developer documentation|@STMicroelectronics, @EclipseSource |
+|:running:         |[Update to ES6](https://github.com/eclipse-theia/theia/pull/9436)|@STMicroelectronics, @EclipseSource |
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/2?closed=1)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 |:running:         | Better multi-root support, align it with the VS Code behaviour  [#8987](https://github.com/eclipse-theia/theia/issues/8987) [#8985](https://github.com/eclipse-theia/theia/issues/8985)|Red Hat  |
 |:running:         | VS Code built-in commands support  [#4050](https://github.com/eclipse-theia/theia/issues/4050)|Red Hat  |
