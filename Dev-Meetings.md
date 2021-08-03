@@ -9,6 +9,7 @@ https://bluejeans.com/932461021
 - Created a project vulnerability reporting policy, based on the Eclipse Foundation's. [PR](https://github.com/eclipse-theia/theia/pull/9804). TL;DR: we should now allow vulnerabilities to be reported publicly, e.g. through GH issues or discussions. The issue and PR templates have been updated to reflect that. 
 - Should we rebuild releases on doc changes? What are the criteria?
 - [Jonas] We are investigating the plugin initialization process for performance improvements
+- [Jonas] We will revisit the developer documentation
 
 # Agenda, 2021-07-27
 - [Jonas]: Number of breaking changes, documentation. Seems an issue for adopters.
