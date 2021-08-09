@@ -7,7 +7,8 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-08-10
 - [Marc] "git commit messages" - should we aim to improve them? Is it enough to have the ability to map a commit to its PR/issue? Is the ability to access this information offline important to anyone? e.g. without having to use GitHub
-- add your item here 
+- Paul: Node/Electron upgrades: how to proceed now and forward.
+- Add your item...
 
 # Agenda, 2021-08-03
 - Created a project vulnerability reporting policy, based on the Eclipse Foundation's. [PR](https://github.com/eclipse-theia/theia/pull/9804). TL;DR: we should now allow vulnerabilities to be reported publicly, e.g. through GH issues or discussions. The issue and PR templates have been updated to reflect that. 
