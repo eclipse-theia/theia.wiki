@@ -9,6 +9,7 @@ https://bluejeans.com/932461021
 - [Marc] "git commit messages" - should we aim to improve them? Is it enough to have the ability to map a commit to its PR/issue? Is the ability to access this information offline important to anyone? e.g. without having to use GitHub
 - Paul: Node/Electron upgrades: how to proceed now and forward.
 - Jonas: Start-up Performance: https://github.com/eclipse-theia/theia/issues/9869
+- Jonas: Any more feedback about ES 6 upgrade: Transpiling to ES6 https://github.com/eclipse-theia/theia/pull/9436
 - Add your item...
 
 # Agenda, 2021-08-03
