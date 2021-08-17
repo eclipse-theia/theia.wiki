@@ -5,6 +5,13 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-08-17
+No agenda items:
+
+Notes:
+- Jonas & Marc absent
+- Paul Maréchal is going to move some code related to building theia-electron to the theia-cli package and asked whether there where any objections. None were raised.
+
 # Agenda, 2021-08-10
 - [Marc] "git commit messages" - should we aim to improve them? Is it enough to have the ability to map a commit to its PR/issue? Is the ability to access this information offline important to anyone? e.g. without having to use GitHub
 - Paul: Node/Electron upgrades: how to proceed now and forward.
