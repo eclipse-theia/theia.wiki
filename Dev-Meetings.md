@@ -5,6 +5,11 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-08-24
+
+- [Jonas]: Which extension mechanism do we propagate for new adopters? see https://github.com/eclipse-theia/theia-website/pull/186
+- [Jonas]: CLI application / API for clangd context switching, contribute to cpp-extensions repo?
+
 # Agenda, 2021-08-17
 No agenda items:
 
