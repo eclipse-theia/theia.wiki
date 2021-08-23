@@ -9,6 +9,10 @@ https://bluejeans.com/932461021
 
 - [Jonas]: Which extension mechanism do we propagate for new adopters? see https://github.com/eclipse-theia/theia-website/pull/186
 - [Jonas]: CLI application / API for clangd context switching, contribute to cpp-extensions repo?
+- Paul: Anything to merge before the release on Thursday? Few candidates:
+  - https://github.com/eclipse-theia/theia/pull/9538
+  - https://github.com/eclipse-theia/theia/pull/9436
+  - https://github.com/eclipse-theia/theia/pull/9731
 
 # Agenda, 2021-08-17
 No agenda items:
