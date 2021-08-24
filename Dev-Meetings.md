@@ -13,6 +13,7 @@ https://bluejeans.com/932461021
   - https://github.com/eclipse-theia/theia/pull/9538
   - https://github.com/eclipse-theia/theia/pull/9436
   - https://github.com/eclipse-theia/theia/pull/9731
+- Adding 3PP FOSS license check (dash-licenses) to our CI. [PR](https://github.com/eclipse-theia/theia/pull/9953)
 
 # Agenda, 2021-08-17
 No agenda items:
