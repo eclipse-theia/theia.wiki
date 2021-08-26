@@ -7,7 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-08-31
 
-- [Colin] I'd like to discuss thoughts about our current `WidgetManager` implementation and our relationship to Monaco's internals. Some details [here](https://github.com/eclipse-theia/theia/pull/9754#issuecomment-882134436).
+- [Colin] - I'd like to discuss thoughts about our current `WidgetManager` implementation and our relationship to Monaco's internals. Some details [here](https://github.com/eclipse-theia/theia/pull/9754#issuecomment-882134436).
 
 # Agenda, 2021-08-24
 
