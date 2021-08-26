@@ -7,6 +7,10 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-08-24
 
+- [Colin] I'd like to discuss thoughts about our current `WidgetManager` implementation and our relationship to Monaco's internals. Some details [here](https://github.com/eclipse-theia/theia/pull/9754#issuecomment-882134436).
+
+# Agenda, 2021-08-24
+
 - [Jonas]: Which extension mechanism do we propagate for new adopters? see https://github.com/eclipse-theia/theia-website/pull/186
 - [Jonas]: CLI application / API for clangd context switching, contribute to cpp-extensions repo?
 - Paul: Anything to merge before the release on Thursday? ECMAScript version update: https://github.com/eclipse-theia/theia/pull/9436
