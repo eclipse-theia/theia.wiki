@@ -8,6 +8,10 @@ https://bluejeans.com/932461021
 # Agenda, 2021-08-31
 
 - [Colin] - I'd like to discuss thoughts about our current `WidgetManager` implementation and our relationship to Monaco's internals. Some details [here](https://github.com/eclipse-theia/theia/pull/9754#issuecomment-882134436).
+- Paul: Patch release scheduled, any fix you want in?
+  We want the patch release to include:
+  - https://github.com/eclipse-theia/theia/pull/9995
+  - https://github.com/eclipse-theia/theia/pull/9979
 
 # Agenda, 2021-08-24
 
