@@ -12,6 +12,7 @@ https://bluejeans.com/932461021
   We want the patch release to include the following patches:
   - https://github.com/eclipse-theia/theia/pull/9995
   - https://github.com/eclipse-theia/theia/pull/9979
+- Our project's `progress review` has [successfully completed](https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/64#note_151407)! We are good for 1 year. 
 
 # Agenda, 2021-08-24
 
@@ -19,6 +20,7 @@ https://bluejeans.com/932461021
 - [Jonas]: CLI application / API for clangd context switching, contribute to cpp-extensions repo?
 - Paul: Anything to merge before the release on Thursday? ECMAScript version update: https://github.com/eclipse-theia/theia/pull/9436
 - Adding 3PP FOSS license check (dash-licenses) to our CI. [PR](https://github.com/eclipse-theia/theia/pull/9953)
+
 
 # Agenda, 2021-08-17
 No agenda items:
