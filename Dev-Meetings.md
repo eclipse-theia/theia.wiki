@@ -6,7 +6,7 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 https://bluejeans.com/932461021
 
 # Agenda, 2021-09-07
-- [Mark] I'd like to talk about the next step for internationalization of Theia - explicitely how we plan to support Theia's own localization going forward.
+-
 
 # Agenda, 2021-08-31
 
