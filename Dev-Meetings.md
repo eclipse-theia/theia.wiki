@@ -6,7 +6,7 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 https://bluejeans.com/932461021
 
 # Agenda, 2021-09-07
--
+- First example of vscode built-ins provided by one extension pack. See Blueprint repo and theia-website.
 
 # Agenda, 2021-08-31
 
