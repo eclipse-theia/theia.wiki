@@ -9,6 +9,9 @@ https://bluejeans.com/932461021
 - [Mark] - I'd like to talk about our approach to localizing Theia. See [this issue comment](https://github.com/eclipse-theia/theia/issues/9708#issuecomment-919172671) on my currently planned approach.
 - New(ish) PR CI check: "3PP License Check". Uses Eclipse Foundation `dash-licenses`. [PR](https://github.com/eclipse-theia/theia/pull/9953/commits)
 - Marc and Thomas recently recorded episode 4 of `Cloud Chat` with Jesse Williams. The episode should be available soon. It was the second episode with Theia as the subject - the previous one had Rob as guest: [watch on the EF YouTube channel](https://youtu.be/b0W0eSK-cxw)
+- TheiaCon: The Call For Papers is now open for this event happening in mid-November. Please submit your proposals at https://forms.gle/9jtMmv8ruHKdREYs7. Please also retweet and share this tweet to raise awareness, https://twitter.com/theia_ide/status/1437729831819616258. More information will be coming online about the event soon.
+- Call Agenda and Notes: We discussed posting reminders of this Dev Call weekly at https://community.theia-ide.org/, linking to the wiki and soliciting more topics. We can also briefly summarize what happened at the last call.
+- Forum Categories: Also for https://community.theia-ide.org/, we discussed creating categories to make posts more discoverable. Brian will make a proposal to discuss and decide upon later.
 
 # Agenda, 2021-09-07
 - First example of vscode built-ins provided by one extension pack. See these examples: [Blueprint repo](https://github.com/eclipse-theia/theia-blueprint/blob/master/applications/electron/package.json#L120) and [theia-website](https://github.com/eclipse-theia/theia-website/blob/master/src/docs/composing_applications.md#consuming-vs-code-extensions).
