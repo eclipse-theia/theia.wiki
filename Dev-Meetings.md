@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-09-14
 - [Mark] - I'd like to talk about our approach to localizing Theia. See [this issue comment](https://github.com/eclipse-theia/theia/issues/9708#issuecomment-919172671) on my currently planned approach.
+- New(ish) PR CI check: "3PP License Check". Uses Eclipse Foundation `dash-licenses`. [PR](https://github.com/eclipse-theia/theia/pull/9953/commits)
 
 # Agenda, 2021-09-07
 - First example of vscode built-ins provided by one extension pack. See these examples: [Blueprint repo](https://github.com/eclipse-theia/theia-blueprint/blob/master/applications/electron/package.json#L120) and [theia-website](https://github.com/eclipse-theia/theia-website/blob/master/src/docs/composing_applications.md#consuming-vs-code-extensions).
