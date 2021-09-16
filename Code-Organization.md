@@ -9,4 +9,4 @@ The code is fully implemented in [TypeScript](https://github.com/microsoft/types
 - `-electron-browser`: Source code that requires the [Electron renderer-process](https://github.com/atom/electron/tree/master/docs#modules-for-the-renderer-process-web-page) APIs
   - may use code from: `common`, `browser`, `node`
 - `-electron-main`: Source code that requires the [Electron main-process](https://github.com/atom/electron/tree/master/docs#modules-for-the-main-process) APIs
-  - may use code from: `common`, `node`
+  - may use code from: `electron-node`, `common`, `node`
