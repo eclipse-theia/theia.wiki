@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-09-28
+- [Marc] Following the [Travis CI potential secrets leak](https://www.eclipse.org/lists/cross-project-issues-dev/msg18647.html), we have deleted all existing publish token from our npm account. A new token was generated and set on the main Theia repo (eclipse-theia/theia). Please let me know if other, among our repos, also need this token. 
+
 # Agenda, 2021-09-21
 - [Marc] We are ramping-down our efforts maintaining the [theia-ide/theia-apps](https://github.com/theia-ide/theia-apps) repo, which pre-dates Theia joining the Eclipse Foundation. Instead we want to concentrate supporting the best, most polished example app based on Theia: [Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint)! See this related community forum [post](https://community.theia-ide.org/t/ramp-down-of-theia-ide-theia-apps-stop-publishing-to-docker-hub/1963) for more info.
 - add your item
