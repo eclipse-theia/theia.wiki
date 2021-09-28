@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-09-28
 - [Marc] Following the [Travis CI potential secrets leak](https://www.eclipse.org/lists/cross-project-issues-dev/msg18647.html), we have deleted all existing publish token from our npm account. A new token was generated and set on the main Theia repo (eclipse-theia/theia). Please let me know if other, among our repos, also need this token. 
+- [Thomas] We've asked committers to either rotate tokens giving access to Theia that may have been leaked on Travis or to confirm they did not store such tokens on Travis. So far, we have 7 responses: what to do with other committers?
 - add your item
 
 # Agenda, 2021-09-21
