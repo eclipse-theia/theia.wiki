@@ -10,6 +10,7 @@ https://bluejeans.com/932461021
 - [Mark] Localization is finished and waiting for reviewers. See the Epic at [#10188](https://github.com/eclipse-theia/theia/issues/10188) for more information.
 - last week to [submit presentation proposals](https://docs.google.com/forms/d/e/1FAIpQLSeGtLyd3ZYflIdo7n6sfCSpp65m6Ya9l9hhbeGqLvUakOUUBA/viewform) for TheiaCon. Please consider a flash talk: 5 minutes to share something useful is a very good payoff/effort ratio.
 - CI mostly back on track - still an issue with some of the TypeDoc generation
+- [Artem] npm packages naming https://www.npmjs.com/package/@theia/plugin-ext
 
 # Agenda, 2021-09-28
 - [Marc] Following the [Travis CI potential secrets leak](https://www.eclipse.org/lists/cross-project-issues-dev/msg18647.html), we have deleted all existing publish token from our npm account. A new token was generated and set on the main Theia repo (eclipse-theia/theia). Please let me know if other, among our repos, also need this token. 
