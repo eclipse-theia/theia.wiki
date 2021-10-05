@@ -7,7 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-10-05
 - [Thomas] 18 (of 38) replies from committers re: secret leaks. 
-- last week to submit presentation proposals for TheiaCon. Please consider a flash talk: 5 minutes to share something useful is a very good payoff/effort ratio.
+- last week to [submit presentation proposals](https://docs.google.com/forms/d/e/1FAIpQLSeGtLyd3ZYflIdo7n6sfCSpp65m6Ya9l9hhbeGqLvUakOUUBA/viewform) for TheiaCon. Please consider a flash talk: 5 minutes to share something useful is a very good payoff/effort ratio.
 - CI mostly back on track - still an issue with some of the TypeDoc generation
 
 # Agenda, 2021-09-28
