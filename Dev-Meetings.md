@@ -7,6 +7,8 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-10-05
 - [Thomas] 18 (of 38) replies from committers re: secret leaks. 
+- last week to submit presentation proposals for TheiaCon. Please consider a flash talk: 5 minutes to share something useful is a very good payoff/effort ratio.
+- CI mostly back on track - still an issue with some of the TypeDoc generation
 
 # Agenda, 2021-09-28
 - [Marc] Following the [Travis CI potential secrets leak](https://www.eclipse.org/lists/cross-project-issues-dev/msg18647.html), we have deleted all existing publish token from our npm account. A new token was generated and set on the main Theia repo (eclipse-theia/theia). Please let me know if other, among our repos, also need this token. 
