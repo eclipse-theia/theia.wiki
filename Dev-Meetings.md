@@ -5,6 +5,11 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-10-12
+- [Colin] Merging - 
+  1. accidents with (not) squashing (mea culpa). Should we only allow the squash button?
+  1. Who merges, and when? With PR's from committers, author is usually left to merge. With PR's from non-committers, reviewing committer has to merge. With PR's from non-committers from organizations with committers, should they be responsible (in the ideal case) for merging after approval?
+
 # Agenda, 2021-10-05
 - [Thomas] 18 (of 38) replies from committers re: secret leaks. 
 - [Mark] Localization is finished and waiting for reviewers. See the Epic at [#10188](https://github.com/eclipse-theia/theia/issues/10188) for more information.
