@@ -10,6 +10,7 @@ https://bluejeans.com/932461021
   1. accidents with (not) squashing (mea culpa). Should we only allow the squash button?
   1. Who merges, and when? With PR's from committers, author is usually left to merge. With PR's from non-committers, reviewing committer has to merge. With PR's from non-committers from organizations with committers, should they be responsible (in the ideal case) for merging after approval?
 - Hackathon, who be willing to be a mentor
+- Public test suite for adopter
 
 # Agenda, 2021-10-05
 - [Thomas] 18 (of 38) replies from committers re: secret leaks. 
