@@ -3,8 +3,7 @@
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:running:         |Measure and improve start up performance|@STMicroelectronics, @EclipseSource |
-|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5
-)|@Ericsson, @EclipseSource, @STMicroelectronics  |
+|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 
 # The Theia Roadmap for Q3/2021
 
