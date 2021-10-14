@@ -1,11 +1,17 @@
-# The Theia Roadmap for Q3/2021
+# The Theia Roadmap for Q4/2021
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:running:         |Measure and improve start up performance|@STMicroelectronics, @EclipseSource |
-|:running:         |Improve Developer documentation|@STMicroelectronics, @EclipseSource |
-|:running:         |[Update to ES6](https://github.com/eclipse-theia/theia/pull/9436)|@STMicroelectronics, @EclipseSource |
-|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/2?closed=1)|@Ericsson, @EclipseSource, @STMicroelectronics  |
+
+# The Theia Roadmap for Q3/2021
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:heavy_check_mark:         |Measure and improve start up performance|@STMicroelectronics, @EclipseSource |
+|:heavy_check_mark:         |Improve Developer documentation|@STMicroelectronics, @EclipseSource |
+|:heavy_check_mark:         |[Update to ES6](https://github.com/eclipse-theia/theia/pull/9436)|@STMicroelectronics, @EclipseSource |
+|:heavy_check_mark:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/2?closed=1)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 |:running:         | Better multi-root support, align it with the VS Code behaviour  [#8987](https://github.com/eclipse-theia/theia/issues/8987) [#8985](https://github.com/eclipse-theia/theia/issues/8985)|Red Hat  |
 |:running:         | VS Code built-in commands support  [#4050](https://github.com/eclipse-theia/theia/issues/4050)|Red Hat  |
 |:running:         | Improve Logging  [#9545](https://github.com/eclipse-theia/theia/issues/9545)|Red Hat  |
