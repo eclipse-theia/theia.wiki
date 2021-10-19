@@ -18,7 +18,6 @@
 |:heavy_check_mark:         |[Update to ES6](https://github.com/eclipse-theia/theia/pull/9436)|@STMicroelectronics, @EclipseSource |
 |:heavy_check_mark:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/2?closed=1)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 |:heavy_check_mark:         | Localization support [#1327](https://github.com/eclipse-theia/theia/issues/1327)|TypeFox, Arduino  |
-|:running:         | Improve Logging  [#9545](https://github.com/eclipse-theia/theia/issues/9545)|Red Hat  |
 |:running:         | Blueprint browser package [#74](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson |
 |:running:         | Blueprint Docker image [#75](https://github.com/eclipse-theia/theia-blueprint/issues/75)|@Ericsson |
 
