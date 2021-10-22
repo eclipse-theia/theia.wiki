@@ -117,6 +117,37 @@ bind(TaskDefinitionRegistry).toSelf().inSingletonScope();
 ## null and undefined
 Use `undefined`, do not use `null`.
 
+## Internationalization/Localization
+
+<a name="nls-localize"></a>
+* [1.](#nls-localize) Always localize user facing text with the `nls.localize(key, defaultValue, ...args)` function.
+
+> What is user facing text? Any strings that are hardcoded (not calculated) that could be in any way visible to the user, be it labels for commands and menus, messages/notifications/dialogs, quick input placeholders or preferences. 
+
+<a name="nls-localize-args"></a>
+* [1.1.](#nls-localize-args) Parameters for messages should be passed as the `args` of the `localize` function. They are inserted at the location of the placeholders - in the form of `{\d+}` - in the localized text. E.g. `{0}` will be replaced with the first `arg`, `{1}` with the second, etc.
+
+```ts
+// bad
+nls.localize('hello', `Hello there ${name}.`);
+
+// good
+nls.localize('hello', 'Hello there {0}.', name);
+```
+
+<a name="nls-localize-key"></a>
+* [1.2.](#nls-localize-key) If possible, try to use the appropriate localization key contributed by the vscode language packs. They use the form of `vscode/<filename>/<id>`, where the `id` is the original ID used in the localize call inside of the vscode codebase and the `filename` the name of the file (without extension) that contains the localize call. A tool is currently in the works to simplify this process and will be linked here, once it's done. When there's no appropriate translation in vscode, just use a new key with the syntax `theia/<package>/<id>`.
+
+<a name="nls-utilities"></a>
+* [2.](#nls-utilities) Use utility functions where possible:
+```ts
+// bad
+command: Command = { label: nls.localize(key, defaultValue), originalLabel: defaultValue };
+
+// good
+command = Command.toLocalizedCommand({ id: key, label: defaultValue });
+```
+
 ## Style
 * Use arrow functions `=>` over anonymous function expressions
 * Only surround arrow function parameters when necessary. For example, `(x) => x + x` is wrong but the following are correct:
