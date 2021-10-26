@@ -9,6 +9,7 @@ https://bluejeans.com/932461021
 - Vince has been awarded the "Top Committer" title at this year's Eclipse Foundation Community Awards. Congrats Vince! 
   - `"This award is to recognize the Eclipse committer who best exemplifies community support - through code contributions, fixing bugs, forum and mailing list posts, conference presentations, blogs and other areas."`. [source](https://www.eclipse.org/org/foundation/eclipseawards/)
 - [Federico] discussion about this issue: https://github.com/eclipse-theia/theia/issues/6580
+  - Thomas provides this link: https://martinfowler.com/eaaDev/PresentationModel.html
 
 # Agenda, 2021-10-19
 - [Jonas]: Please urgently update the [road map](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap). We will likely have some new visitors next week due to EclipseCon, should be in a good state by then. Please add new items, close or move items from the last milestone
