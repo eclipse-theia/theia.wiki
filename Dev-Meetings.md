@@ -5,6 +5,10 @@ Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-10-26
+- Vince has been awarded the "Top Committer" title at this year's Eclipse Foundation Community Awards. Congrats Vince! 
+  - `"This award is to recognize the Eclipse committer who best exemplifies community support - through code contributions, fixing bugs, forum and mailing list posts, conference presentations, blogs and other areas."`. [source](https://www.eclipse.org/org/foundation/eclipseawards/)
+
 # Agenda, 2021-10-19
 - [Jonas]: Please urgently update the [road map](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap). We will likely have some new visitors next week due to EclipseCon, should be in a good state by then. Please add new items, close or move items from the last milestone
 
