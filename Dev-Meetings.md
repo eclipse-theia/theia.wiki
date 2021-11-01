@@ -1,9 +1,13 @@
 # Purpose
 
-Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
+Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
 
 # Meeting details 
 https://bluejeans.com/932461021
+
+# Agenda, 2021-11-02
+- switching meeting time starting this week, to 3 PM UTC, following time change in Europe. America will follow next week.
+
 
 # Agenda, 2021-10-26
 - Vince has been awarded the "Top Committer" title at this year's Eclipse Foundation Community Awards. Congrats Vince! 
