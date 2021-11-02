@@ -9,6 +9,7 @@ https://bluejeans.com/932461021
 - switching meeting time starting this week, to 3 PM UTC, following time change in Europe. America will follow next week.
 - [Rob] Disk usage for theia-blueprint downloads
   - [Marc] Saw that email too, and created an [issue](https://github.com/eclipse-theia/theia-blueprint/issues/172)
+  - Rob will look into moving older Blueprint installers to the archive storage. Longer term a solution in CI would work best
 
 # Agenda, 2021-10-26
 - Vince has been awarded the "Top Committer" title at this year's Eclipse Foundation Community Awards. Congrats Vince! 
