@@ -7,8 +7,9 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-11-09
 - meeting back at usual local time for most of Europe and North America
-- Blueprint CI: still not working but good progress made. Mac signing service now works
 - TheiaCon: time to push for registrations. Register here: https://events.eclipse.org/2021/theiacon/
+- Blueprint CI: still not working but good progress made. Mac signing service now works
+
 
 # Agenda, 2021-11-02
 - switching meeting time starting this week, to 3 PM UTC, following time change in Europe. America will follow next week.
