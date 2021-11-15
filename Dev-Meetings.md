@@ -6,6 +6,9 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://bluejeans.com/932461021
 
 # Agenda, 2021-11-09
+- Paul: Enable TypeScript strict checks? https://github.com/eclipse-theia/theia/issues/10417
+
+# Agenda, 2021-11-09
 - meeting back at usual local time for most of Europe and North America
 - TheiaCon: time to push for registrations. Register here: https://events.eclipse.org/2021/theiacon/
 - Blueprint CI: still not working but good progress made. Mac signing service now works
