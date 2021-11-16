@@ -7,7 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-11-16
 - Paul: Enable TypeScript strict checks? https://github.com/eclipse-theia/theia/issues/10417
-- TheiaCon this week!
+- [TheiaCon](https://events.eclipse.org/2021/theiacon/) this week!
 
 # Agenda, 2021-11-09
 - meeting back at usual local time for most of Europe and North America
