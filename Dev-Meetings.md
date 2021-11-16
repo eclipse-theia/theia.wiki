@@ -9,6 +9,8 @@ https://bluejeans.com/932461021
 - Paul: Enable TypeScript strict checks? https://github.com/eclipse-theia/theia/issues/10417
 - [TheiaCon](https://events.eclipse.org/2021/theiacon/) this week!
 - Blueprint CI Fixed, [new packages](https://projects.eclipse.org/projects/ecd.theia/downloads) published for first time in a couple of months
+- Jonas: Please register for the Theia Hackathon NOW! https://forms.gle/DKNGprHEK5B5LPR49
+
 
 # Agenda, 2021-11-09
 - meeting back at usual local time for most of Europe and North America
