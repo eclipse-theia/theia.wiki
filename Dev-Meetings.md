@@ -10,6 +10,8 @@ https://bluejeans.com/932461021
 - [TheiaCon](https://events.eclipse.org/2021/theiacon/) this week!
 - Blueprint CI Fixed, [new packages](https://projects.eclipse.org/projects/ecd.theia/downloads) published for first time in a couple of months
 - Jonas: Please register for the Theia Hackathon NOW! https://forms.gle/DKNGprHEK5B5LPR49
+- Mark: Are we able to use the DeepL Web-API to translate Theia? See PR [#10187](https://github.com/eclipse-theia/theia/pull/10187).
+  - Result of the discussion: Create a CQ, the legal team will decide whether it's alright.
 
 
 # Agenda, 2021-11-09
