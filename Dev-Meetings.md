@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-11-23
+- Jonas : Performance PRs: https://github.com/eclipse-theia/theia/issues/10443
+
 # Agenda, 2021-11-16
 - Paul: Enable TypeScript strict checks? https://github.com/eclipse-theia/theia/issues/10417
 - [TheiaCon](https://events.eclipse.org/2021/theiacon/) this week!
