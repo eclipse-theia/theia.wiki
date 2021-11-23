@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-11-23
 - Jonas : Performance PRs: https://github.com/eclipse-theia/theia/issues/10443
+- Thomas: Performance implications of json encoding RPC: https://github.com/eclipse-theia/theia/issues/9514#issuecomment-976650156
 
 # Agenda, 2021-11-16
 - Paul: Enable TypeScript strict checks? https://github.com/eclipse-theia/theia/issues/10417
