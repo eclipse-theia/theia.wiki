@@ -5,6 +5,10 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+
+# Agenda, 2021-11-30
+- Theia 1.20.0 was released last Thursday. Blueprint is [being updated](https://github.com/eclipse-theia/theia-blueprint/pull/182) to use it. 
+
 # Agenda, 2021-11-23
 - Jonas : Performance PRs: https://github.com/eclipse-theia/theia/issues/10443
 - Thomas: Performance implications of json encoding RPC: https://github.com/eclipse-theia/theia/issues/9514#issuecomment-976650156
