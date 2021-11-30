@@ -7,7 +7,9 @@ https://bluejeans.com/932461021
 
 
 # Agenda, 2021-11-30
-- Theia 1.20.0 was released last Thursday. Blueprint is [being updated](https://github.com/eclipse-theia/theia-blueprint/pull/182) to use it. 
+- Theia 1.20.0 was released last Thursday. Blueprint is [being updated](https://github.com/eclipse-theia/theia-blueprint/pull/182) to use it.
+- [Colin] Breaking changes to `WindowService` in [10379](https://github.com/eclipse-theia/theia/pull/10379).
+- [Colin] Direction of the `callhierarchy` package.
 
 # Agenda, 2021-11-23
 - Jonas : Performance PRs: https://github.com/eclipse-theia/theia/issues/10443
