@@ -135,8 +135,16 @@ nls.localize('hello', `Hello there ${name}.`);
 nls.localize('hello', 'Hello there {0}.', name);
 ```
 
-<a name="nls-localize-key"></a>
-* [1.2.](#nls-localize-key) If possible, try to use the appropriate localization key contributed by the vscode language packs. They use the form of `vscode/<filename>/<id>`, where the `id` is the original ID used in the localize call inside of the vscode codebase and the `filename` the name of the file (without extension) that contains the localize call. A tool is currently in the works to simplify this process and will be linked here, once it's done. When there's no appropriate translation in vscode, just use a new key with the syntax `theia/<package>/<id>`.
+<a name="nls-localize-by-default"></a>
+* [1.2.](#nls-localize-by-default) The `nls.localizeByDefault` function automatically finds the translation key for vscode's language packs just by using the default value as its argument and translates it into the currently used locale. If the `nls.localizeByDefault` function is not able to find a key for the supplied default value, a warning will be shown in the browser console. When there's no appropriate translation in vscode, just use the `nls.localize` function with a new key using the syntax `theia/<package>/<id>`.
+
+```ts
+// bad
+nls.localize('vscode/dialogService/close', 'Close');
+
+// good
+nls.localizeByDefault('Close');
+```
 
 <a name="nls-utilities"></a>
 * [2.](#nls-utilities) Use utility functions where possible:
