@@ -5,8 +5,10 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, 2021-12-014
+- [Ken] Toolbar demo (at end of meeting). See [discussion topic](https://github.com/eclipse-theia/theia/discussions/10501)
 
-# Agenda, 2021-12-7
+# Agenda, 2021-12-07
 - [Colin] Breaking changes to `WindowService` in [10379](https://github.com/eclipse-theia/theia/pull/10379).
 - [Colin] Direction of the `callhierarchy` package.
 - [Ken] Posted [discussion topic](https://github.com/eclipse-theia/theia/discussions/10501) about upstreaming our toolbar. Plan to demo next week.
