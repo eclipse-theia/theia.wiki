@@ -10,6 +10,8 @@ https://bluejeans.com/932461021
 - [Colin] Breaking changes to `WindowService` in [10379](https://github.com/eclipse-theia/theia/pull/10379).
 - [Colin] Direction of the `callhierarchy` package.
 - [Ken] Posted [discussion topic](https://github.com/eclipse-theia/theia/discussions/10501) about upstreaming our toolbar. Plan to demo next week.
+- [Jonas]: Where to host Page Object Model for System Test: PR open to enable PlayWright tests: https://github.com/eclipse-theia/theia/pull/10494
+
 
 # Agenda, 2021-11-30
 - Page Object Model for System Test: PR open to enable PlayWright tests: https://github.com/eclipse-theia/theia/pull/10494
