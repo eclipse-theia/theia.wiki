@@ -7,6 +7,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-12-14
 - [Ken] Toolbar demo (at end of meeting). See [discussion topic](https://github.com/eclipse-theia/theia/discussions/10501)
+- [Gabriel B.] Inclusion of [10448](https://github.com/eclipse-theia/theia/pull/10448)
 
 # Agenda, 2021-12-07
 - [Colin] Breaking changes to `WindowService` in [10379](https://github.com/eclipse-theia/theia/pull/10379).
