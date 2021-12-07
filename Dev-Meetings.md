@@ -12,6 +12,7 @@ https://bluejeans.com/932461021
 - [Ken] Posted [discussion topic](https://github.com/eclipse-theia/theia/discussions/10501) about upstreaming our toolbar. Plan to demo next week.
 - [Jonas]: Where to host Page Object Model for System Test: PR open to enable PlayWright tests: https://github.com/eclipse-theia/theia/pull/10494
 - [Mark] Refactoring the communication layer by using `socket.io`. See PR [#10514](https://github.com/eclipse-theia/theia/pull/10514).
+- Project `theia-dev` mailing list: subscribe and find the archive [here](https://accounts.eclipse.org/mailing-list/theia-dev)
 
 # Agenda, 2021-11-30
 - Page Object Model for System Test: PR open to enable PlayWright tests: https://github.com/eclipse-theia/theia/pull/10494
