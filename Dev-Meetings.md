@@ -8,6 +8,8 @@ https://bluejeans.com/932461021
 # Agenda, 2021-12-14
 - [Ken] Toolbar demo (at end of meeting). See [discussion topic](https://github.com/eclipse-theia/theia/discussions/10501)
 - [Gabriel B.] Inclusion of [10448](https://github.com/eclipse-theia/theia/pull/10448)
+- [Thomas] File system performance [9514](https://github.com/eclipse-theia/theia/issues/9514): we can fix it, but it's a big change
+
 - Release scheduled for December 16th due to holidays
 
 # Agenda, 2021-12-07
