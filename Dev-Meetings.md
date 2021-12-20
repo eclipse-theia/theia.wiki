@@ -8,7 +8,7 @@ https://bluejeans.com/932461021
 
 # Agenda, 2021-12-21
 - [Marc] No dev-meeting for next week (December 28th). I will not be back on January 4th but a meeting can still occur. I will be back on January 11th. 
-- add your item here
+- [Jonas]: Please update the roadmap: https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap
 
 # Agenda, 2021-12-14
 - [Ken] Toolbar demo (at end of meeting). See [discussion topic](https://github.com/eclipse-theia/theia/discussions/10501)
