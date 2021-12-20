@@ -1,9 +1,21 @@
+# The Theia Roadmap for Q1/2022
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:running:         |Improve start up performance for large workspaces|@STMicroelectronics, @EclipseSource |
+|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
+|:running:         | Full localization of Theia [#10188](https://github.com/eclipse-theia/theia/issues/10188)|TypeFox, Arduino  |
+|:running:         | Better multi-root support, align it with the VS Code behaviour  [#8987](https://github.com/eclipse-theia/theia/issues/8987) [#8985](https://github.com/eclipse-theia/theia/issues/8985)|Red Hat  |
+|:running:         | VS Code built-in commands support  [#4050](https://github.com/eclipse-theia/theia/issues/4050)|Red Hat  |
+|:running:         | Implement some missing VS Code API [Status](https://che-incubator.github.io/vscode-theia-comparator/status.html) |Red Hat  |
+|:running:         | Blueprint browser package [#74](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson |
+|:running:         | Blueprint Docker image [#75](https://github.com/eclipse-theia/theia-blueprint/issues/75)|@Ericsson |
 # The Theia Roadmap for Q4/2021
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
-|:running:         |Measure and improve start up performance|@STMicroelectronics, @EclipseSource |
-|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
+|:heavy_check_mark: |Measure and improve start up performance|@STMicroelectronics, @EclipseSource |
+|:heavy_check_mark: |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 |:running:         | Full localization of Theia [#10188](https://github.com/eclipse-theia/theia/issues/10188)|TypeFox, Arduino  |
 |:running:         | Better multi-root support, align it with the VS Code behaviour  [#8987](https://github.com/eclipse-theia/theia/issues/8987) [#8985](https://github.com/eclipse-theia/theia/issues/8985)|Red Hat  |
 |:running:         | VS Code built-in commands support  [#4050](https://github.com/eclipse-theia/theia/issues/4050)|Red Hat  |
