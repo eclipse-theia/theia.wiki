@@ -7,7 +7,7 @@ https://bluejeans.com/932461021
 
 
 # Agenda, 2021-12-21
-- [Marc] No dev-meeting for the next week (December 28th). I will not be back on January 4th but a meeting can still occur. I will be back on January 11th. 
+- [Marc] No dev-meeting for next week (December 28th). I will not be back on January 4th but a meeting can still occur. I will be back on January 11th. 
 - add your item here
 
 # Agenda, 2021-12-14
