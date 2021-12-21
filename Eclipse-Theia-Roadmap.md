@@ -12,7 +12,6 @@
 |:heavy_check_mark: |Measure and improve start up performance|@STMicroelectronics, @EclipseSource |
 |:heavy_check_mark: |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 |:running:         | Full localization of Theia [#10188](https://github.com/eclipse-theia/theia/issues/10188)|TypeFox, Arduino  |
-|:running:         | Implement some missing VS Code API [Status](https://che-incubator.github.io/vscode-theia-comparator/status.html) |Red Hat  |
 |:running:         | Blueprint browser package [#74](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson |
 |:running:         | Blueprint Docker image [#75](https://github.com/eclipse-theia/theia-blueprint/issues/75)|@Ericsson |
 
