@@ -5,6 +5,10 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://bluejeans.com/932461021
 
+# Agenda, Next
+- [Jonas] This page is too long, I cannot edit it anymore :-)
+- [Jonas] Milestones ar not used at all at the moment, shall we use them?
+
 
 # Agenda, 2021-12-21
 - [Marc] No dev-meeting for next week (December 28th). I will not be back on January 4th but a meeting can still occur. I will be back on January 11th. 
