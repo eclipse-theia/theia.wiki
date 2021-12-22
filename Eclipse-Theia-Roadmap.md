@@ -4,6 +4,10 @@
 |:----------------:| ------------------------------------------|----------|
 |:running:         |Improve start up performance for large workspaces|@STMicroelectronics, @EclipseSource |
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
+|:running:         |[Monthly Blueprint update to latest Theia and yarn upgrade](https://github.com/eclipse-theia/theia-blueprint/)|@Ericsson |
+|:running:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson |
+|:running:         | Blueprint browser package [#74](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson |
+|:running:         | Blueprint Docker image [#75](https://github.com/eclipse-theia/theia-blueprint/issues/75)|@Ericsson |
 
 # The Theia Roadmap for Q4/2021
 
@@ -12,8 +16,7 @@
 |:heavy_check_mark: |Measure and improve start up performance|@STMicroelectronics, @EclipseSource |
 |:heavy_check_mark: |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 |:running:         | Full localization of Theia [#10188](https://github.com/eclipse-theia/theia/issues/10188)|TypeFox, Arduino  |
-|:running:         | Blueprint browser package [#74](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson |
-|:running:         | Blueprint Docker image [#75](https://github.com/eclipse-theia/theia-blueprint/issues/75)|@Ericsson |
+
 
 # The Theia Roadmap for Q3/2021
 
