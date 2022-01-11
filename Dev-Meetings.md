@@ -7,8 +7,8 @@ https://bluejeans.com/932461021
 
 # Agenda, 2022-01-11
 - Theia hackathon tomorrow
-- @theia/git extension uses a fork of dugite, still hosted on the `theia-ide` org. 
-  - a long time ago we decided that the theia git extension should be moved out of the main repo. Now might be a good time. Is anyone interested enough in the extension, to maintain it in a separate repo? 
+- @theia/git extension uses a fork of [dugite](https://github.com/theia-ide/dugite) and related [dugite-extra](https://github.com/theia-ide/dugite-extra), both still hosted on the `theia-ide` org. It seems there is some maintenance to be done on these repos. 
+  - a long time ago we decided that the theia git extension should be moved out of the main repo. Now might be a good time to do that, or get rid of the git extension. Is anyone interested enough in the extension, to maintain it in a separate repo? 
 
 
 # Agenda, 2022-01-04
