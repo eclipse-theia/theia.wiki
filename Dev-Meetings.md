@@ -3,7 +3,11 @@
 Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
 
 # Meeting details 
-https://bluejeans.com/932461021
+https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+
+# Agenda, 2022-01-18
+- Note that we have moved the meeting to the [EF Zoom](https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09): Thanks Brian!
+- add your item here
 
 # Agenda, 2022-01-11
 - Theia hackathon tomorrow
