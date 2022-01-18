@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - Note that we have moved the meeting to the [EF Zoom](https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09): Thanks Brian!
 - [Brian] Theia forums categories proposal: https://docs.google.com/document/d/1ucNQvTsIMtfRxQLb91GvXRXB-9ZmHCAwfOB8DYZYXjs/edit?usp=sharing
 - [Jonas] IBM is publishing the app images https://quay.io/repository/zowe-explorer/theia?tab=tags Please share this information!
+- [Jonas] Monaco Upgrade?
 - add your item here
 
 # Agenda, 2022-01-11
