@@ -10,7 +10,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Brian] Theia forums categories proposal: https://docs.google.com/document/d/1ucNQvTsIMtfRxQLb91GvXRXB-9ZmHCAwfOB8DYZYXjs/edit?usp=sharing
 - [Jonas] Theia website is down, were an on it
 - [Jonas] IBM is publishing the app images https://quay.io/repository/zowe-explorer/theia?tab=tags Please share this information!
-- [Jonas] Monaco Upgrade?
+- [Jonas] Electron Update?
+- [Jonas] Monaco Update?
 - add your item here
 
 # Agenda, 2022-01-11
