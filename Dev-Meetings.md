@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Number of open PRs
 - [Jonas] VS Code compatibility report and process
 - Monthly Theia release, ETA Thursday
+- Paul: [Socket.io PR](https://github.com/eclipse-theia/theia/pull/10514) and what to do with it?
 
 # Agenda, 2022-01-18
 - Note that we have moved the meeting to the [EF Zoom](https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09): Thanks Brian!
