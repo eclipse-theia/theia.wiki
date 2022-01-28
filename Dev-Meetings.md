@@ -7,6 +7,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Next
 - [Jonas] New contributors on releases
+- [Jonas] Move VS Code Coverage check for extensions to Theia (https://github.com/theia-ide/theia-vscodecov)
 
 # Agenda, 2022-01-25
 - [Jonas] Number of open PRs
