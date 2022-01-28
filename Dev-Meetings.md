@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Next
+- [Jonas] New contributors on releases
+
 # Agenda, 2022-01-25
 - [Jonas] Number of open PRs
 - [Jonas] VS Code compatibility report and process
