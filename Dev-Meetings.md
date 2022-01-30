@@ -6,6 +6,7 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Next
+- [Jonas] Update to TS 4.x https://github.com/eclipse-theia/theia/pull/10355
 - [Jonas] New contributors on releases
 - [Jonas] Release process: How to ensure the nightlys of the generator and Blueprint have passed
 - [Jonas] Move VS Code Coverage check for extensions to Theia (https://github.com/theia-ide/theia-vscodecov)
