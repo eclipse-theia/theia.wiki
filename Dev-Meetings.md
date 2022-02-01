@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Move VS Code Coverage check for extensions to Theia (https://github.com/theia-ide/theia-vscodecov)
 - [Jonas] RPC performance improvements epic https://github.com/eclipse-theia/theia/issues/10684
 - [Thomas] Align "Monaco" package version to VS Code, not the standalone monaco package. (Currently, it's nigh impossible to see find out what we run)
+- [Matthew] Update from Ericsson team.
 - [Matthew] (Optional) Understanding of Technical debt?
 
 # Agenda, 2022-01-25
