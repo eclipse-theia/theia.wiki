@@ -10,7 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] New contributors on releases
 - [Jonas] Release process: How to ensure the nightlys of the generator and Blueprint have passed
 - [Jonas] Move VS Code Coverage check for extensions to Theia (https://github.com/theia-ide/theia-vscodecov)
-- [Jonas] RPC performance imporvements epic https://github.com/eclipse-theia/theia/issues/10684
+- [Jonas] RPC performance improvements epic https://github.com/eclipse-theia/theia/issues/10684
 
 # Agenda, 2022-01-25
 - [Jonas] Number of open PRs
