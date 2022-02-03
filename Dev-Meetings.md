@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Next
 - Paul: Stricter static analysis from TS? [#10435](https://github.com/eclipse-theia/theia/pull/10435)
 - Thomas: Dependabot: what's our process?
+- Jonas: When to run and maintain the UI test page object model (https://github.com/eclipse-theia/theia/pull/10708)
 
 # Agenda, 2022-02-01
 - [Jonas] Update to TS 4.x https://github.com/eclipse-theia/theia/pull/10355
