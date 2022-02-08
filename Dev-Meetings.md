@@ -5,9 +5,11 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
-# Next
+# Agenda, 2022-02-08
 - Paul: Stricter static analysis from TS? [#10435](https://github.com/eclipse-theia/theia/pull/10435)
 - Thomas: Dependabot: what's our process?
+- Jonas: Old and inactive PRs
+- Jonas: Suggestion for identifying technical debt
 - Jonas: When to run and maintain the UI test page object model (https://github.com/eclipse-theia/theia/pull/10708)
 
 # Agenda, 2022-02-01
