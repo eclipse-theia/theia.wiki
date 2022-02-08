@@ -7,7 +7,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-02-08
 - Paul: Stricter static analysis from TS? [#10435](https://github.com/eclipse-theia/theia/pull/10435)
-- Thomas: Dependabot: what's our process?
+- Thomas: Dependabot: what's our process? Vicent is watching the dependency alerts and will let the community know when he does not.
 - Jonas: Old and inactive PRs
 - Jonas: Suggestion for identifying technical debt
 - Jonas: When to run and maintain the UI test page object model (https://github.com/eclipse-theia/theia/pull/10708)
