@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-02-15
+- Matthew: Cloud IDE day discussion?
+
 # Agenda, 2022-02-08
 - Paul: Stricter static analysis from TS? [#10435](https://github.com/eclipse-theia/theia/pull/10435)
 - Thomas: Dependabot: what's our process? Vicent is watching the dependency alerts and will let the community know when he does not.
