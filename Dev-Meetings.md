@@ -6,6 +6,7 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-02-15
+- Jonas: Record the meeting? https://community.theia-ide.org/t/how-to-attend-theia-dev-meeting/1551
 - Matthew: Cloud IDE day discussion?
 - Jonas: Please contribute to collection of technical debt: https://github.com/eclipse-theia/theia/discussions/categories/improvements
 - Jonas: Please check "decision_needed" and generally PRs assigned to you: https://github.com/eclipse-theia/theia/pulls?q=is%3Apr+is%3Aopen+label%3Adecision_needed
