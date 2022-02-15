@@ -7,6 +7,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-02-15
 - Matthew: Cloud IDE day discussion?
+- Jonas: Please contribute to collection of technical debt: https://github.com/eclipse-theia/theia/discussions/categories/improvements
+- Jonas: Please check "decision_needed" and generally PRs assigned to you: https://github.com/eclipse-theia/theia/pulls?q=is%3Apr+is%3Aopen+label%3Adecision_needed
 
 # Agenda, 2022-02-08
 - Paul: Stricter static analysis from TS? [#10435](https://github.com/eclipse-theia/theia/pull/10435)
