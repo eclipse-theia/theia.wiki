@@ -5,12 +5,24 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-02-22
+
 # Agenda, 2022-02-15
 - Jonas: Record the meeting? https://community.theia-ide.org/t/how-to-attend-theia-dev-meeting/1551
-- Matthew: Cloud IDE day discussion?
+  - We decided to write down the minutes in the wiki instead of recording.
 - Jonas: Please contribute to collection of technical debt: https://github.com/eclipse-theia/theia/discussions/categories/improvements
+  - Ongoing work.
 - Jonas: Please check "decision_needed" and generally PRs assigned to you: https://github.com/eclipse-theia/theia/pulls?q=is%3Apr+is%3Aopen+label%3Adecision_needed
+  - Ongoing work.
 - Ken: Toolbar PR posted [here](https://github.com/eclipse-theia/theia/pull/10731)
+  - In need of reviews!
+- Paul: Will merge https://github.com/eclipse-theia/theia/pull/10737
+  - No objections.
+  - Contributors will most likely need to update their PRs.
+- Jonas: RPC improvements?
+  - Ongoing work following https://github.com/eclipse-theia/theia/issues/10684
+- Matthew: Cloud IDE day discussion?
+  - See https://ecdtools.eclipse.org/events/cloudideday2022/
 
 # Agenda, 2022-02-08
 - Paul: Stricter static analysis from TS? [#10435](https://github.com/eclipse-theia/theia/pull/10435)
