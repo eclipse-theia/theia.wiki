@@ -10,4 +10,5 @@ Meeting link: not yet setup...
 
 ### 23/02/2022
 
-- [Paul] Presentation of my proposed messaging refactor (WIP). Does it cover your use cases (RPC, custom connections, etc)?
+- [Paul] Presentation of my proposed messaging refactor (WIP)
+  - Does it cover your use cases (RPC, custom connections, etc)?
