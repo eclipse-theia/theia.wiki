@@ -6,7 +6,7 @@ Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discus
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-02-22
-- Rob: Tackling shared functionality between frontend and backend, aka guidelines for moving functionality from node plugin host to browser
+- [Rob] Tackling shared functionality between frontend and backend, aka guidelines for moving functionality from node plugin host to browser
 
 # Agenda, 2022-02-15
 - Jonas: Record the meeting? https://community.theia-ide.org/t/how-to-attend-theia-dev-meeting/1551
