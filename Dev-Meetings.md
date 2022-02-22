@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Release process, please ensure the nightly of generator and blueprint ran on the latest state
 - [Jonas] Discussions about technical debt - https://github.com/eclipse-theia/theia/discussions/categories/improvements
 - [Colin] Update on the Monaco uplift
+- Paul: "Technical meetings" on Wednesday, 9:00 EST / 14:00 GMT ?
 - Release is scheduled this Thursday, 24th of February 
 
 # Agenda, 2022-02-15
