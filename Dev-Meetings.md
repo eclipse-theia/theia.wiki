@@ -7,13 +7,26 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-02-22
 - [Rob] Tackling shared functionality between frontend and backend, aka guidelines for moving functionality from node plugin host to browser
+  - Encountered issues with some assumptions made by the debug system (which is backend-centric)
+  - More work needed to polish frontend-plugin support
 - [Rob] Introducing Sophie and UX support
+  - Hi Sophie!
+  - To give feedback on some `ui/ux` issues? https://github.com/eclipse-theia/theia/issues?q=is:open+is:issue+label:ui/ux
 - [Jonas] Congrats to Paul for beeing elected as a new co project lead
+  - Thanks :)
 - [Jonas] Release process, please ensure the nightly of generator and blueprint ran on the latest state
+  - This is a reminder for the upcoming release
 - [Jonas] Discussions about technical debt - https://github.com/eclipse-theia/theia/discussions/categories/improvements
+  - Ongoing work
 - [Colin] Update on the Monaco uplift
-- Paul: "Technical meetings" on Wednesday, 9:00 EST / 14:00 GMT ?
-- Release is scheduled this Thursday, 24th of February 
+  - In a functional state
+  - Should be up for review soon
+- [Paul] "Technical meetings" on Wednesday, ~~9:00 EST/14:00 GMT~~?
+  - Will be on Wednesday, 10:00 EST/15:00 GMT
+  - Not sure if one this week, will add a new wiki page for the agenda and minutes
+  - Add items you wish to discuss details on
+  - Only join if you have a stake in the features and wish to provide feedback
+- Release is scheduled this Thursday, 24th of February
 
 # Agenda, 2022-02-15
 - Jonas: Record the meeting? https://community.theia-ide.org/t/how-to-attend-theia-dev-meeting/1551
