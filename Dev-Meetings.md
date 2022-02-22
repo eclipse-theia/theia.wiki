@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Congrats to Paul for beeing elected as a new co project lead
 - [Jonas] Release process, please ensure the nightly of generator and blueprint ran on the latest state
 - [Jonas] Discussions about technical debt - https://github.com/eclipse-theia/theia/discussions/categories/improvements
+- [Colin] Update on the Monaco uplift
 - Release is scheduled this Thursday, 24th of February 
 
 # Agenda, 2022-02-15
