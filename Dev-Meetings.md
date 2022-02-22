@@ -7,6 +7,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-02-22
 - [Rob] Tackling shared functionality between frontend and backend, aka guidelines for moving functionality from node plugin host to browser
+- [Rob] Introducing Sophie and UX support
 - Release is scheduled this Thursday, 24th of February 
 
 # Agenda, 2022-02-15
