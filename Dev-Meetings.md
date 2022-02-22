@@ -8,6 +8,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-02-22
 - [Rob] Tackling shared functionality between frontend and backend, aka guidelines for moving functionality from node plugin host to browser
 - [Rob] Introducing Sophie and UX support
+- [Jonas] Congrats to Paul for beeing elected as a new co project lead
+- [Jonas] Release process, please ensure the nightly of generator and blueprint ran on the latest state
+- [Jonas] Discussions about technical debt - https://github.com/eclipse-theia/theia/discussions/categories/improvements
 - Release is scheduled this Thursday, 24th of February 
 
 # Agenda, 2022-02-15
