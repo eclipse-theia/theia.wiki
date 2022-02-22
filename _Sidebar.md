@@ -6,6 +6,7 @@
   - [2020](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings-2020)
   - [2019](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings-2019)
   - [2018](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings-2018)
+- [Technical Meetings](https://github.com/eclipse-theia/theia/wiki/Technical-Meeting)
 - [Registering CQs](https://github.com/eclipse-theia/theia/wiki/Registering-CQs)
 
 **Documentation**
