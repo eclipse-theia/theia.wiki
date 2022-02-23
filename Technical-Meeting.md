@@ -1,10 +1,16 @@
+## Time
+
+Wednesdays at 15:00 GMT (10:00 EST)
+
+## General Information
+
 Technical meetings are meant for discussions about nitty-gritty details.
 
 It is a good idea to setup an item to discuss when your work may impact others, in order to discuss design and gather feedback.
 
 **Only attend if you think you have a stake in what's being discussed.** The goal of this meeting is to validate or correct ongoing works.
 
-Meeting link: not yet setup...
+Meeting link: https://meet.google.com/uny-kjsa-nfd (temporary)
 
 ## Agenda
 
