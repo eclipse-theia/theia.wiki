@@ -27,6 +27,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Not sure if one this week, will add a new wiki page for the agenda and minutes
   - Add items you wish to discuss details on
   - Only join if you have a stake in the features and wish to provide feedback
+  - See: https://github.com/eclipse-theia/theia/wiki/Technical-Meeting
 - Release is scheduled this Thursday, 24th of February
 
 # Agenda, 2022-02-15
