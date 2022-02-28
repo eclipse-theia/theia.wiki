@@ -5,6 +5,8 @@ We have a backup session **every Tuesday at 3 PM UTC** for more detailled discus
 
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+# Agenda, 2022-01-01
+- [Thomas] Testing monaco uplift: I think we need a plan.
 
 # Agenda, 2022-02-22
 - [Rob] Tackling shared functionality between frontend and backend, aka guidelines for moving functionality from node plugin host to browser
