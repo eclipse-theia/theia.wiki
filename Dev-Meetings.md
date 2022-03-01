@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - VS Code compatibility
   - Monaco uplift
   - review others
+- [Jonas]: If you are on Twitter, please retweet Theia release: https://twitter.com/theia_ide/status/1498599062798483462?s=20&t=38uJukSXMursachhj9jLcg
 
 # Agenda, 2022-02-22
 - [Rob] Tackling shared functionality between frontend and backend, aka guidelines for moving functionality from node plugin host to browser
