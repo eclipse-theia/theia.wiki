@@ -41,3 +41,43 @@ This document explains how LSP and Monaco are integrated together in Theia.
 - Upgrade [TypeFox/monaco-editor-core](https://www.npmjs.com/package/@typefox/monaco-editor-core) to the latest [Microsoft/monaco-editor-core](https://www.npmjs.com/package/monaco-editor-core).
 - Upgrade Theia to the latest [monaco-languageclient](https://github.com/TypeFox/monaco-languageclient) and [TypeFox/monaco-editor-core](https://www.npmjs.com/package/@typefox/monaco-editor-core).
   - See https://github.com/theia-ide/theia/pull/5901#issue-305955861 for testing guidance.
+
+#### Testing a Monaco Uplift (drawn from #7149)
+
+- [ ] test language features with VS Code extension:
+  - [ ] test that features are available in the editor context menu and in quick command palette (automated)
+  - [ ] a declaration is revealed when following the reference (automated)
+  - [ ] focus belongs to a proper editor after following a reference (for internal and outside references, from editor to editor preview and view versa) (automated)
+  - [ ] reference peek is still opened after following a reference (for internal and outside references, from editor to editor preview and view versa) (automated)
+  - [ ] esc closes reference peek widget (automated)
+  - [ ] completion items are properly resolved and inserted (automated)
+  - [ ] focus belongs to a proper editor on peek definition (for internal and outside references, from editor to editor preview and view versa) (automated)
+  - [ ] check that rename work inside the file and across files (automated)
+  - [ ] check that arguments are proposed by the signature help (automated)
+  - [ ] check that hover is present with properly rendered docs (automated)
+  - [ ] check that symbol occurrences is highlighted when a declaration or reference is selected (automated)
+  - [ ] check that go to (type|implementation) definition works properly, i.e. definition is revealed (automated)
+  - [ ] check that code lens work properly (automated)
+      - [ ] run/debug code lenses: https://github.com/kasecato/vscode-javadebug-sample. One has to install vscode java, debug and test extensions.
+  - [ ] check that code actions work properly (quick fixes) (automated)
+  - [ ] check that document and selection formatting work properly (automated)
+  - [ ] check color provider with css colors
+  - [ ] check link provider with links in html
+  - [ ] check that folding ranges are properly provided for js, css and html
+  - [ ] check go to symbol command
+  - [ ] check open workspace symbol command
+- [ ] test quick palette:
+  - [ ] proper keys are displayed for the quick command palette, i.e. they are displayed and a corresponding Monaco command can be triggered by such keybinding
+  - [ ] use sample vscode extension
+  - [ ] use fuzzy search
+- [ ] test vscode tree view (that context keys work properly)
+- [ ] test plugin editor decorations, for example with power mode extension
+- [ ] test debug console input editor
+- [ ] test debug breakpoint editor
+- [ ] test that preferences are propagated as config key values: change editor preferences and check whether they are reflected
+- [ ] test language auto detection
+- [ ] test `edit` menu with editor
+- [ ] test `selection` menu with editor
+- [ ] test editor context menu
+- [ ] smoke test some VS Code extensions like go, python, just use editor for a bit, check backend and frontend logs for errors
+- [ ] test manually task related functionality https://github.com/eclipse-theia/theia/pull/7149#issuecomment-604067026
