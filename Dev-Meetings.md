@@ -8,7 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-01-01
 - [Thomas] Testing monaco uplift: I think we need a plan.
 - [Jonas] Technical debt:
-  - VS Code compatibility
+  - VS Code compatibility (start ith items here: https://github.com/eclipse-theia/theia/issues/9863)
   - Monaco uplift
   - review others
 - [Jonas]: If you are on Twitter, please retweet Theia release: https://twitter.com/theia_ide/status/1498599062798483462?s=20&t=38uJukSXMursachhj9jLcg
