@@ -14,6 +14,10 @@ Meeting link: https://meet.google.com/uny-kjsa-nfd (temporary)
 
 ## Agenda
 
+### 01/03/2022
+
+- [Paul] Theia extension improvements?
+
 ### 23/02/2022
 
 - [Paul] Presentation of my proposed messaging refactor (WIP)
