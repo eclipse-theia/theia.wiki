@@ -1,1 +1,1 @@
-This page is deprecated, please refer to https://github.com/eclipse-theia/theia/wiki/Theia-Plugin-Implementation
+This page is deprecated, please refer to https://github.com/eclipse-theia/theia/blob/master/doc/Plugin-API.md
