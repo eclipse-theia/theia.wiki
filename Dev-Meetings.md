@@ -7,10 +7,16 @@ We have a backup session **every Tuesday at 3 PM UTC** for more detailled discus
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-01-01
 - [Thomas] Testing monaco uplift: I think we need a plan.
+  - Make a downloadable "build" of the example apps for reviewers to test?
 - [Jonas] Technical debt:
-  - VS Code compatibility (start ith items here: https://github.com/eclipse-theia/theia/issues/9863)
+  - VS Code compatibility
+    - Start by looking for tasks here: https://github.com/eclipse-theia/theia/issues/9863
+    - Assign the issue to yourself when you decide to fix one.
   - Monaco uplift
-  - review others
+    - Aim for quarterly update.
+  - Review others
+    - Fix warnings (remove deprecated APIs, take care of our dependencies) https://github.com/eclipse-theia/theia/discussions/10750
+    - Cleanup the `theia` API namespace implementation: https://github.com/eclipse-theia/theia/discussions/10756
 - [Jonas]: If you are on Twitter, please retweet Theia release: https://twitter.com/theia_ide/status/1498599062798483462?s=20&t=38uJukSXMursachhj9jLcg
 
 # Agenda, 2022-02-22
