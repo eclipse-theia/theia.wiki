@@ -5,7 +5,12 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailled disc
 
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
-# Agenda, 2022-01-01
+
+# Agenda, 2022-03-08
+
+- add your items here
+
+# Agenda, 2022-02-27
 - [Thomas] Testing monaco uplift: I think we need a plan.
   - Make a downloadable "build" of the example apps for reviewers to test?
 - [Jonas] Technical debt:
