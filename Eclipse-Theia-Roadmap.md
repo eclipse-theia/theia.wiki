@@ -3,7 +3,7 @@
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:running:         |Support detachable views|@STMicroelectronics, @EclipseSource, @Ericsson, @Arm |
-|:running:         |Improve VS Code compatibility|@STMicroelectronics, @EclipseSource |
+|:running:         |Improve VS Code compatibility|@STMicroelectronics, @EclipseSource, @Arm |
 |:running:         |Improve start up performance for large workspaces|@STMicroelectronics, @EclipseSource |
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 
