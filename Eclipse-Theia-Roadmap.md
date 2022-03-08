@@ -2,6 +2,14 @@
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
+|:running:         |Improve VS Code compatibility|@STMicroelectronics, @EclipseSource |
+|:running:         |Improve start up performance for large workspaces|@STMicroelectronics, @EclipseSource |
+|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
+
+# The Theia Roadmap for Q1/2022
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
 |:running:         |Improve start up performance for large workspaces|@STMicroelectronics, @EclipseSource |
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 |:running:         |[Monthly Blueprint update to latest Theia and yarn upgrade](https://github.com/eclipse-theia/theia-blueprint/)|@Ericsson |
