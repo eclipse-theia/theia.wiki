@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-03-08
 
+- [Jonas] Please update [Roadmap for Q2](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 - add your items here
 
 # Agenda, 2022-02-27
