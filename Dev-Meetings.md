@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Next
 - [Jonas] Change of order in adopters list on website (https://github.com/eclipse-theia/theia-website/pull/277#issuecomment-1062647766)
+- [Jonas] Definition of project goals: https://github.com/eclipse-theia/theia-website/pull/280
 
 # Agenda, 2022-03-08
 
