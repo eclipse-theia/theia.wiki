@@ -10,6 +10,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 - [Mark] Opinions on [updating the tabbar styles](https://github.com/eclipse-theia/theia/issues/10906)?
 - [Colin] Last chance to comment on the [Monaco uplift](https://github.com/eclipse-theia/theia/pull/10736).
+- [Jonas] OK to merge definition of project goals: https://github.com/eclipse-theia/theia-website/pull/280
+- [Jonas] Please update [Roadmap for Q2](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
+- add your items here
 
 # Agenda, 2022-03-15
 - [Jonas] Change of order in adopters list on website (https://github.com/eclipse-theia/theia-website/pull/277#issuecomment-1062647766)
