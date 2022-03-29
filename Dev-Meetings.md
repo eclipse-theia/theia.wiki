@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] OK to merge definition of project goals: https://github.com/eclipse-theia/theia-website/pull/280
 - [Jonas] Please update [Roadmap for Q2](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap) 
 - [Jonas] Please block VS Code tickets before starting to work
+- [Jonas] Please look at decision_needed PRs assigned to you: https://github.com/eclipse-theia/theia/issues?q=is%3Aopen+assignee%3A%40me
 - add your items here
 
 # Agenda, 2022-03-22
