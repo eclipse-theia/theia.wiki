@@ -6,7 +6,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailled disc
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-04-05
 - [Matthew] Way to designate experimental features. 🧪?
+- [Jonas] Chinese document translation (https://github.com/eclipse-theia/theia/discussions/10957#discussioncomment-2480887)
 
 # Agenda, 2022-03-29
 - [Jonas] OK to merge definition of project goals: https://github.com/eclipse-theia/theia-website/pull/280
