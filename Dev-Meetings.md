@@ -1,7 +1,7 @@
 # Purpose
 
 Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
-We have a backup session **every Wednesday at 3 PM UTC** for more detailled discussions identified on Tuesday (same meeting link)
+We have a backup session **every Wednesday at 3 PM UTC** for more detailed discussions identified on Tuesday (same meeting link)
 
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-04-05
 - [Matthew] Way to designate experimental features. 🧪?
 - [Jonas] Chinese document translation (https://github.com/eclipse-theia/theia/discussions/10957#discussioncomment-2480887)
+- [Mark] Incentivizing downstream apps to think about their icon themes? Or use `theia-file-icon` as default? See discussions [here](https://github.com/eclipse-theia/theia/discussions/10980) and [there](https://github.com/eclipse-theia/theia/discussions/10985)
 
 # Agenda, 2022-03-29
 - [Jonas] OK to merge definition of project goals: https://github.com/eclipse-theia/theia-website/pull/280
