@@ -14,6 +14,10 @@ Meeting link: https://meet.google.com/uny-kjsa-nfd (temporary)
 
 ## Agenda
 
+### 06/04/2022
+
+- [Paul] Go over https://github.com/eclipse-theia/theia/pull/10809 and discuss potential improvements.
+
 ### 01/03/2022
 
 - [Paul] Theia extension improvements?
