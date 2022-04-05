@@ -14,6 +14,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Setting to turn them on needs to be marked with "Experimental: " (TBD)
 - [Jonas] Chinese document translation (https://github.com/eclipse-theia/theia/discussions/10957#discussioncomment-2480887)
 - [Mark] Incentivizing downstream apps to think about their icon themes? Or use `theia-file-icon` as default? See discussions [here](https://github.com/eclipse-theia/theia/discussions/10980) and [there](https://github.com/eclipse-theia/theia/discussions/10985)
+  - Let's use `theia-file-icon` by default unless it brings bugs.
 - [Jonas] Join the discussion: [Make it easier to consume Theia](https://github.com/eclipse-theia/theia/discussions/10791)
 
 # Agenda, 2022-03-29
