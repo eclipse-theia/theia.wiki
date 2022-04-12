@@ -11,8 +11,11 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark] Opinions on a PR backlog project like [TypeScript uses](https://github.com/microsoft/TypeScript/projects/13)?
 - [Jonas] [Make it easier to maintain and consume Theia extensions](https://github.com/eclipse-theia/theia/discussions/10791)
   - Start to declare a small stable API, push vs. pull
+    - See https://github.com/eclipse-theia/theia/discussions/10772
   - Do "stable" releases with a lower release cadence
+    - Need to see interest from dependants
   - Provide tooling for detecting duplicate extensions with contributions
+    - Use `theia check:hoisted`?
 
 # Agenda, 2022-04-05
 - [Matthew] Way to designate experimental features. 🧪?
