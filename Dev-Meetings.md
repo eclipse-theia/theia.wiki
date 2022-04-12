@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-04-12
 
 - [Mark] Opinions on a PR backlog project like [TypeScript uses](https://github.com/microsoft/TypeScript/projects/13)?
+  - Get open PRs down to 30 and then reconsider
 - [Jonas] [Make it easier to maintain and consume Theia extensions](https://github.com/eclipse-theia/theia/discussions/10791)
   - Start to declare a small stable API, push vs. pull
     - See https://github.com/eclipse-theia/theia/discussions/10772
