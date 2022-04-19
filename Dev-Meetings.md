@@ -9,6 +9,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-04-19
 
 - [Jonas] Reviewers needed for performance improvement: https://github.com/eclipse-theia/theia/pull/11011
+- [Mark] I will be on vacation for 3 weeks starting next week
+  - Also, someone willing to look into my [proxy PR](https://github.com/eclipse-theia/theia/pull/10958)? :)
 
 # Agenda, 2022-04-12
 
