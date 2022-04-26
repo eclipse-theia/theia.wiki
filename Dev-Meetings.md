@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-04-26
 
 - [Jonas] Please comment on proposal of "community releases" (https://github.com/eclipse-theia/theia/discussions/11047)
+- [Jonas] Support for detachable web views: https://github.com/eclipse-theia/theia/pull/11048
 
 # Agenda, 2022-04-19
 
