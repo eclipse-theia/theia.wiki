@@ -8,7 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-05-10
 - [Jonas] Proposed to add Theia to downloads.eclipse.org with the new [Getting started section](https://theia-ide.org/#gettingstarted)
-- [Jonas] Community release decision?
+- [Jonas] Community release latest comments
 
 # Agenda, 2022-05-03
 - [Jonas] Please look at decision_needed PRs assigned to you: https://github.com/eclipse-theia/theia/issues?q=is%3Aopen+assignee%3A%40me+label%3Adecision_needed
