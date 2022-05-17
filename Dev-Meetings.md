@@ -7,6 +7,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 - [Jonas] Intend to merge [RPC performance improvement](https://github.com/eclipse-theia/theia/pull/11011) today. Follow-up: https://github.com/eclipse-theia/theia/pull/11093
+- [Paul] Stable API:
+  - https://github.com/eclipse-theia/theia/discussions/11125
+  - https://github.com/eclipse-theia/theia/discussions/11124
 
 # Agenda, 2022-05-10
 - [Jonas] Proposed to add Theia to downloads.eclipse.org with the new [Getting started section](https://theia-ide.org/#gettingstarted)
