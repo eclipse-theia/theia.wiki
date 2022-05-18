@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+
+[Colin] Dropping Node 12 support. Newer plugins [e.g. TS@1.62.3](https://github.com/eclipse-theia/theia/pull/11083) use syntax not supported by Node 12. [See also](https://github.com/eclipse-theia/theia/issues/10013)
+
+# Agenda, 2022-05-17
 - [Jonas] Intend to merge [RPC performance improvement](https://github.com/eclipse-theia/theia/pull/11011) today. Follow-up: https://github.com/eclipse-theia/theia/pull/11093
 - [Paul] Stable API:
   - https://github.com/eclipse-theia/theia/discussions/11125
