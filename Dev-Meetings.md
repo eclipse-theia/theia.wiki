@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Colin] Dropping Node 12 support. Newer plugins [e.g. TS@1.62.3](https://github.com/eclipse-theia/theia/pull/11083) use syntax not supported by Node 12. [See also](https://github.com/eclipse-theia/theia/issues/10013).
 - [Jonas] Proposal for a community driven test suite: https://github.com/eclipse-theia/theia/discussions/11164
 - [Colin] [#11084](https://github.com/eclipse-theia/theia/pull/11084) & Plugin Metadata.
+- Reminder: Release is scheduled for May 26th (last Thursday of the month).
 
 # Agenda, 2022-05-17
 - [Jonas] Intend to merge [RPC performance improvement](https://github.com/eclipse-theia/theia/pull/11011) today. Follow-up: https://github.com/eclipse-theia/theia/pull/11093
