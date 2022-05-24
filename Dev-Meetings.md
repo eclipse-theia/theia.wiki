@@ -11,6 +11,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Proposal for a community driven test suite: https://github.com/eclipse-theia/theia/discussions/11164
 - [Colin] [#11084](https://github.com/eclipse-theia/theia/pull/11084) & Plugin Metadata.
 - Reminder: Release is scheduled for May 26th (last Thursday of the month).
+- [Jonas] Merge [RPC performance improvement](https://github.com/eclipse-theia/theia/pull/11011) today or on Friday? Jonas prefers Friday. Follow-up: https://github.com/eclipse-theia/theia/pull/11093
+- [Jonas] ES can contribute to community release
+
 
 # Agenda, 2022-05-17
 - [Jonas] Intend to merge [RPC performance improvement](https://github.com/eclipse-theia/theia/pull/11011) today. Follow-up: https://github.com/eclipse-theia/theia/pull/11093
