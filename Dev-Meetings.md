@@ -7,7 +7,7 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-05-31
-- [Colin] Handling deprecations, à propos https://github.com/eclipse-theia/theia/pull/11185. Timing? Notification? Policy?
+- [Colin] Handling deprecations, à propos [this PR](https://github.com/eclipse-theia/theia/pull/11185). Timing? Notification? Policy?
 - [Colin] Follow-up on dropping Node 12 support (placeholder in case anything interesting pops up in [the discussion](https://github.com/eclipse-theia/theia/discussions/11198)).
 
 # Agenda, 2022-05-24
