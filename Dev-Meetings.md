@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-05-31
 - [Colin] Handling deprecations, à propos [this PR](https://github.com/eclipse-theia/theia/pull/11185). Timing? Notification? Policy?
 - [Colin] Follow-up on dropping Node 12 support (placeholder in case anything interesting pops up in [the discussion](https://github.com/eclipse-theia/theia/discussions/11198)).
+  - See PR: https://github.com/eclipse-theia/theia/pull/11210
 
 # Agenda, 2022-05-24
 - [Colin] Dropping Node 12 support. Newer plugins [e.g. TS@1.62.3](https://github.com/eclipse-theia/theia/pull/11083) use syntax not supported by Node 12. [See also](https://github.com/eclipse-theia/theia/issues/10013).
