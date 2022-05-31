@@ -11,6 +11,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Colin] Follow-up on dropping Node 12 support (placeholder in case anything interesting pops up in [the discussion](https://github.com/eclipse-theia/theia/discussions/11198)).
   - See PR: https://github.com/eclipse-theia/theia/pull/11210
 - [Matthew] Potential contribution from student. https://github.com/dorsal-lab/tracecompass_nodejs_support / https://github.com/dorsal-lab/node_lttng_instrumentated
+- [Matthew] 
+![image](https://user-images.githubusercontent.com/419535/171191612-2e08f89c-4f47-47e9-bdc2-8df1d4af617e.png)
+We have a partnership with a university, and would like to submit 4th year project. Caveat, communication is in French, but we can take care of it. Any ideas that you think 4-6 students can solve in 12 weeks?
 
 # Agenda, 2022-05-24
 - [Colin] Dropping Node 12 support. Newer plugins [e.g. TS@1.62.3](https://github.com/eclipse-theia/theia/pull/11083) use syntax not supported by Node 12. [See also](https://github.com/eclipse-theia/theia/issues/10013).
