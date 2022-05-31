@@ -1,6 +1,6 @@
 # Purpose
 
-Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
+Developers and everyone interested meet **every Tuezsday at 3 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
 We have a backup session **every Wednesday at 3 PM UTC** for more detailed discussions identified on Tuesday (same meeting link)
 
 # Meeting details 
