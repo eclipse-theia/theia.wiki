@@ -8,7 +8,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-06-07
 
-- [Mark] The certificate for the [Theia Discourse](https://community.theia-ide.org/) has run out on 31/05 and contacting the original owners of the domain has proven quite difficult. Do we want to fully switch to GitHub Discussions? 
+- [Mark] The certificate for the [Theia Discourse](https://community.theia-ide.org/) has run out on 31/05 and contacting the original owners of the domain has proven quite difficult. Do we want to fully switch to GitHub Discussions?
+- [Matthew/Herve] Demo of Node tracing with theia
 
 # Agenda, 2022-05-31
 - [Colin] Handling deprecations, à propos [this PR](https://github.com/eclipse-theia/theia/pull/11185). Timing? Notification? Policy?
