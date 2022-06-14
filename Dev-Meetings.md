@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-06-14
 
 - [Jonas] Can we merge multi window support (https://github.com/eclipse-theia/theia/pull/11048)
+- [Thomas] Status of community page outage?
 
 # Agenda, 2022-06-07
 
