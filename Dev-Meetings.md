@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-06-14
+
+- [Jonas] Can we merge multi window support (https://github.com/eclipse-theia/theia/pull/11048)
+
 # Agenda, 2022-06-07
 
 - [Mark] The certificate for the [Theia Discourse](https://community.theia-ide.org/) has run out on 31/05 and contacting the original owners of the domain has proven quite difficult. Do we want to fully switch to GitHub Discussions?
