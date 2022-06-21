@@ -2,7 +2,10 @@
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
-|:running:         |Community Release Suite|@STMicroelectronics, @EclipseSource|
+|:running:         |Community Release Suite|@STMicroelectronics,@EclipseSource|
+|:running:         |Community Release Test Suite|@EclipseSource|
+|:running:         |Improve VS Code compatibility|@STMicroelectronics, @EclipseSource, @Arm |
+|:running:         |Improve performance for large workspaces|@STMicroelectronics, @EclipseSource |
 
 
 
@@ -11,9 +14,9 @@
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:running:         |Support detachable views|@STMicroelectronics, @EclipseSource, @Ericsson, @Arm |
-|:running:         |Improve VS Code compatibility|@STMicroelectronics, @EclipseSource, @Arm |
-|:running:         |Improve start up performance for large workspaces|@STMicroelectronics, @EclipseSource |
-|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
+|:heavy_check_mark:|Improve VS Code compatibility|@STMicroelectronics, @EclipseSource, @Arm |
+|:heavy_check_mark:|Improve start up performance for large workspaces|@STMicroelectronics, @EclipseSource |
+|:heavy_check_mark:|[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 |:running:         |[Monthly Blueprint update to latest Theia and yarn upgrade](https://github.com/eclipse-theia/theia-blueprint/)|@Ericsson |
 |:running:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson |
 |:running:         | Blueprint browser package [#74](https://github.com/eclipse-theia/theia-blueprint/issues/74)|@Ericsson |
