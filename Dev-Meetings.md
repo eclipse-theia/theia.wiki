@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Community release train
 - [Jonas] Community test suite
 - [Jonas] Please update the [roadmap](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
+- [Colin] Doing another Monaco uplift - only one hurdle left.
 
 # Agenda, 2022-06-14
 
