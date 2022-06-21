@@ -1,3 +1,11 @@
+# The Theia Roadmap for Q3/2022
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:running:         |Community Release Suite|@STMicroelectronics, @EclipseSource|
+
+
+
 # The Theia Roadmap for Q2/2022
 
 |                  |Feature                                    |Owner     |
