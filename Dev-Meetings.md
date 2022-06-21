@@ -6,6 +6,12 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-06-21
+
+- [Jonas] Community release train
+- [Jonas] Community test suite
+- [Jonas] Please update the [roadmap](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
+
 # Agenda, 2022-06-14
 
 - [Jonas] Can we merge multi window support (https://github.com/eclipse-theia/theia/pull/11048)
