@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-06-28
+
+- Reminder: `1.27.0` release this Thursday (June 30th).
+
 # Agenda, 2022-06-21
 
 - [Matthew] Security
