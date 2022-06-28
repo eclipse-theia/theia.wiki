@@ -6,14 +6,14 @@
 |:running:         |Community Release Test Suite|@EclipseSource|
 |:running:         |Improve VS Code compatibility|@STMicroelectronics, @EclipseSource, @Arm |
 |:running:         |Improve performance for large workspaces|@STMicroelectronics, @EclipseSource |
-
+|:running:         |Support detachable views|@STMicroelectronics, @EclipseSource, @Ericsson, @Arm |
+|:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
 
 
 # The Theia Roadmap for Q2/2022
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
-|:running:         |Support detachable views|@STMicroelectronics, @EclipseSource, @Ericsson, @Arm |
 |:heavy_check_mark:|Improve VS Code compatibility|@STMicroelectronics, @EclipseSource, @Arm |
 |:heavy_check_mark:|Improve start up performance for large workspaces|@STMicroelectronics, @EclipseSource |
 |:heavy_check_mark:|[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, @EclipseSource, @STMicroelectronics  |
