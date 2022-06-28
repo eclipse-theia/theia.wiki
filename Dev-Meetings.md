@@ -9,6 +9,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-06-28
 
 - Reminder: `1.27.0` release this Thursday (June 30th).
+- [Jonas] [Update to React 17?](https://github.com/eclipse-theia/theia/issues/11355)
+- [Jonas] Please update the [roadmap](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 
 # Agenda, 2022-06-21
 
