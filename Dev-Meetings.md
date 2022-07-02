@@ -7,6 +7,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-06-28
+- [Jonas] Version number for community release? last release + 0.0.1?
+
+# Agenda, 2022-06-28
 
 - Reminder: `1.27.0` release this Thursday (June 30th).
 - [Jonas] [Update to React 17?](https://github.com/eclipse-theia/theia/issues/11355)
