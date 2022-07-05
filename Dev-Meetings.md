@@ -8,7 +8,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-07-05
 - [Jonas] Version number for community release? last release + 0.0.1?
-  - Paul: tagged releases? e.g. `1.0.0-community`
+  - Paul: ~~tagged releases? e.g. `1.0.0-community`~~
+  - Keep doing releases as we've been doing, but properly advertise what minor release is a community release?
 
 # Agenda, 2022-06-28
 
