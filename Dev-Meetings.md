@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-07-12
+- [Jonas]: What was the decision about the community release version last week, I do not get it :-)
+
 # Agenda, 2022-07-05
 - [Jonas] Version number for community release? last release + 0.0.1?
   - Paul: ~~tagged releases? e.g. `1.0.0-community`~~
