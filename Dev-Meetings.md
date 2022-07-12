@@ -8,6 +8,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-07-12
 - [Jonas]: What was the decision about the community release version last week, I do not get it :-)
+  - Community release is the monthly release from one month before
+  - Just use the version number of the month before if there were not fixes
+  - Do it on the same day
 - [Colin]: Merging [Monaco uplift](https://github.com/eclipse-theia/theia/pull/11331), unless there are objections.
 
 # Agenda, 2022-07-05
