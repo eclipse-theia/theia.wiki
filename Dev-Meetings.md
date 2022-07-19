@@ -6,6 +6,11 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-07-26
+
+- [Thomas] Use of Visiual Studio Code code in Theia \
+  We now can easily use code from VS Code (thanks to the work from Colin). But is it a good idea? Depending on internal classes from VS Code makes updating to newer versions of "monaco" harder. On the up-side, we don't have to implement some stuff ourselves. Discuss!
+
 # Agenda, 2022-07-19
 
 - [Jonas] Do a release party for the community release? see https://www.youtube.com/watch?v=eiRrggf1EF4
