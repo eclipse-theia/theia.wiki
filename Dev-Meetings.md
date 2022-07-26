@@ -13,6 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] React 18 Update https://github.com/eclipse-theia/theia/pull/11455
 - [Philip] Community test suite PR opened: https://github.com/eclipse-theia/theia-e2e-test-suite/pull/1
 - [Philip] Enhance [check-hoisting](https://github.com/eclipse-theia/theia/blob/master/dev-packages/cli/src/check-hoisting.ts) to find builds mixing multiple Theia versions?
+- [Matthew] OpenVSX outage, any discussions?
 - Reminder: `v1.28.0` release scheduled for this Thursday, 28th.
 
 # Agenda, 2022-07-19
