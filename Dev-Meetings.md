@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Thomas] Use of Visiual Studio Code code in Theia \
   We now can easily use code from VS Code (thanks to the work from Colin). But is it a good idea? Depending on internal classes from VS Code makes updating to newer versions of "monaco" harder. On the up-side, we don't have to implement some stuff ourselves. Discuss!
 - [Jonas] React 18 Update https://github.com/eclipse-theia/theia/pull/11455
+- Reminder: `v1.28.0` release scheduled for this Thursday, 28th.
 
 # Agenda, 2022-07-19
 
