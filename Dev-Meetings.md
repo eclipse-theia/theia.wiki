@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas]: Please think about submissions for the Theia community day at EclipseCon
 - [Jonas]: TheiaCon, who is interested to be on the program committee?
 - [Jonas]: Community Release in September. @vince: What should we take over?
+- [Jonas]: VS Code compatibility: 1.55 is almost done, next target: 1.65
 
 # Agenda, 2022-07-26
 
