@@ -8,7 +8,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-08-02
 
-- 
+- [Jonas]: Please think about submissions for the Theia community day at EclipseCon
+- [Jonas]: TheiaCon, who is interested to be on the program committee?
+- [Jonas]: Community Release in September. @vince: What should we take over?
 
 # Agenda, 2022-07-26
 
