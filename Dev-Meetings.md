@@ -6,9 +6,13 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-08-02
+
+- 
+
 # Agenda, 2022-07-26
 
-- [Thomas] Use of Visiual Studio Code code in Theia \
+- [Thomas] Use of Visual Studio Code code in Theia \
   We now can easily use code from VS Code (thanks to the work from Colin). But is it a good idea? Depending on internal classes from VS Code makes updating to newer versions of "monaco" harder. On the up-side, we don't have to implement some stuff ourselves. Discuss!
 - [Jonas] React 18 Update https://github.com/eclipse-theia/theia/pull/11455
 - [Philip] Community test suite PR opened: https://github.com/eclipse-theia/theia-e2e-test-suite/pull/1
@@ -179,7 +183,7 @@ We have a partnership with a university, and would like to submit 4th year proje
 - [Rob] Introducing Sophie and UX support
   - Hi Sophie!
   - To give feedback on some `ui/ux` issues? https://github.com/eclipse-theia/theia/issues?q=is:open+is:issue+label:ui/ux
-- [Jonas] Congrats to Paul for beeing elected as a new co project lead
+- [Jonas] Congrats to Paul for being elected as a new co project lead
   - Thanks :)
 - [Jonas] Release process, please ensure the nightly of generator and blueprint ran on the latest state
   - This is a reminder for the upcoming release
