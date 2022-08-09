@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-08-09
 - [Jonas] [Community release page](https://github.com/eclipse-theia/theia-website/pull/308)
+- [Thomas] [VS Code Usage Policy](https://github.com/eclipse-theia/theia/pull/11537)
 - Please add your items!
 
 # Agenda, 2022-08-02
