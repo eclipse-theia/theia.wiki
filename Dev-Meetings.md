@@ -7,7 +7,7 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-08-16
-- [Jonas] Theia is no on [eclipse.org/downloads](https://www.eclipse.org/downloads/)
+- [Jonas] Theia is now on [eclipse.org/downloads](https://www.eclipse.org/downloads/)
 
 # Agenda, 2022-08-09
 - [Jonas] [Community release page](https://github.com/eclipse-theia/theia-website/pull/308)
