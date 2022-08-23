@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-08-23
 - [Paul] Should we handle running Electron when `localhost` is not a valid domain? [#11578](https://github.com/eclipse-theia/theia/issues/11578)
+- Reminder: `v1.29.0` release scheduled for Thursday, 25th.
 
 # Agenda, 2022-08-16
 - [Jonas] Theia is now on [eclipse.org/downloads](https://www.eclipse.org/downloads/)
