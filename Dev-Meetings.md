@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-09-06
+- [Marc] main repo size is getting huge: close to 3GB. I investigated and opened an issue: [#11625](https://github.com/eclipse-theia/theia/issues/11625). TL;DR the bulk of the repo's size is from the `gh-pages` branch, that we use to publish our API documentation. Do we know if it's useful for anyone to keep the history of this branch (vs only keeping the latest version)?
+
 # Agenda, 2022-08-30
 
 # Agenda, 2022-08-23
