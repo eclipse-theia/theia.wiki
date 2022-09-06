@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Chinese Translation: https://github.com/eclipse-theia/theia/discussions/10957#discussioncomment-3526367
 - [Jonas] Release Video
 - [Jonas] Please [submit to the Theia community day](https://docs.google.com/forms/d/e/1FAIpQLSeJ9TMpcscM43BrsoPsEAhp3rioU8J-JS48eoUAbbDCCbar4w/viewform) at ECE 2022 now! 
+- [Jonas] Add VS Code extension template to Theia extension generator? https://github.com/eclipse-theia/generator-theia-extension/pull/155
 - Please add your items!
 
 # Agenda, 2022-08-30
