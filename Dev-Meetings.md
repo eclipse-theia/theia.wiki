@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-09-13
 - [Marc] update about repo size. See updated [issue](https://github.com/eclipse-theia/theia/issues/11625) and proposed [fix](https://github.com/eclipse-theia/theia/pull/11653)
+- [Jonas] The Call for Presentations is now open for TheiaCon 2022! The virtual event will be held on November 30th - December 1st 2022. Please submit your proposals by September 30th using the following form: https://forms.gle/WsTsS4zPU6EEp3Sv7
 - Please add your items!
 
 # Agenda, 2022-09-06
