@@ -5,6 +5,9 @@ We have a backup session **every Wednesday at 2 PM UTC** for more detailed discu
 
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+# Agenda, 2022-09-27
+- [Jonas] Coordination on VS Code compatibility
+
 # Agenda, 2022-09-20
  - [Thomas] PhospohrJS has been archived for three years now (see  [remove deps to phosphorjs #6501](https://github.com/eclipse-theia/theia/issues/6501)). We've started to patch the project in the build for the "extractable widgets" feature. Now's the time to start on a real solution.
  - [Jonas] Please start to update the [roadmap for Q4](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
