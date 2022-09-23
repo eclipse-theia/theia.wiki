@@ -1,3 +1,9 @@
+# The Theia Roadmap for Q4/2022
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:running:         |Quarterly Monaco Uplift|@Ericsson|
+
 # The Theia Roadmap for Q3/2022
 
 |                  |Feature                                    |Owner     |
