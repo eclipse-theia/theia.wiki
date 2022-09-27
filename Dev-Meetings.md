@@ -7,6 +7,7 @@ We have a backup session **every Wednesday at 2 PM UTC** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-09-27
 - [Jonas] Coordination on VS Code compatibility
+- [Philip] Should we stub all missing VS Code API?
 - [Jonas] "Stretch" the community release process (https://github.com/eclipse-theia/theia-website/pull/329)
 - [Vince] Archive https://github.com/eclipse-theia/theia-cpp-extensions ?
 
