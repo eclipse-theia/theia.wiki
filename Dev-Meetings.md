@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Philip] Should we stub all missing VS Code API?
 - [Jonas] "Stretch" the community release process (https://github.com/eclipse-theia/theia-website/pull/329)
 - [Vince] Archive https://github.com/eclipse-theia/theia-cpp-extensions ?
+- [Jonas] Added section "user docu" https://theia-ide.org/docs/user_getting_started/
 
 # Agenda, 2022-09-20
  - [Thomas] PhospohrJS has been archived for three years now (see  [remove deps to phosphorjs #6501](https://github.com/eclipse-theia/theia/issues/6501)). We've started to patch the project in the build for the "extractable widgets" feature. Now's the time to start on a real solution.
