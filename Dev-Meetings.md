@@ -8,10 +8,11 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-10-11
 - [Colin] Policy change when we reach 30 open PR's?
+- [Marc] PR to update `lerna`: #11738. Gets rid of currently known (high, severe) vulnerabilities in our dev environment
 
 # Agenda, 2022-10-04
 - [Colin] Policy change when we reach 30 open PR's?
-  - will bring back this item for next week;s meeting
+  - will bring back this item for next week's meeting
 
 # Agenda, 2022-09-27
 - [Vince] Archive https://github.com/eclipse-theia/theia-cpp-extensions ?
