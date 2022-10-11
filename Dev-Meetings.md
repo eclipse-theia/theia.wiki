@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Colin] Policy change when we reach 30 open PR's?
 - [Marc] PR to update `lerna`: [#11738](https://github.com/eclipse-theia/theia/pull/11738) . Gets rid of currently known (high, severe) vulnerabilities in our dev environment
 - [Thomas] PhosphorJS: not much going on here: https://github.com/eclipse-theia/theia/issues/6501
+- [Jonas] [Roadmap!?](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings)
 
 # Agenda, 2022-10-04
 - [Colin] Policy change when we reach 30 open PR's?
