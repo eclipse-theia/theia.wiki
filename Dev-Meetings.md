@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-10-18
 - [Jonas] EclipseCon Slack channel, who wants to be in?
+- [Jonas] VS Code Compatibility Status check
 
 
 # Agenda, 2022-10-11
