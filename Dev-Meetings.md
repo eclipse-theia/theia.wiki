@@ -9,7 +9,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-10-18
 - [Jonas] EclipseCon Slack channel, who wants to be in?
 - [Jonas] VS Code Compatibility Status check
-
+- [Marc] Users of `@theia/git`: We have a [PR](https://github.com/eclipse-theia/theia/pull/11782) that updates `dugite-extra`/`dugite-no-gpl` (significant update on the later - fork uplift - almost 3 years of upstream commits).
+- [Marc] [Security]: we are momentarily rid of all high/critical vulnerabilities in both prod and dev! 
+ 
 
 # Agenda, 2022-10-11
 - [Colin] Policy change when we reach 30 open PR's?
