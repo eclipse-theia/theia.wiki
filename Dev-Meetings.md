@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 2 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-10-25
+- Many community members will be at EclipseCon this week. We will still hold the meeting. Join on time, since it might be a short meeting!
+
 # Agenda, 2022-10-18
 - [Jonas] EclipseCon Slack channel, who wants to be in?
 - [Jonas] VS Code Compatibility Status check
