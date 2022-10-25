@@ -8,7 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-10-25
 - Many community members will be at EclipseCon this week. We will still hold the meeting. Join on time, since it might be a short meeting!
-- Release: Release scheduled for October 27th, 2022.
+- Reminder: Release scheduled for October 27th, 2022.
 
 # Agenda, 2022-10-18
 - [Jonas] EclipseCon Slack channel, who wants to be in?
