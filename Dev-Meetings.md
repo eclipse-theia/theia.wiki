@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 2 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Agenda, 2022-11-01
+- add your item
+
 # Agenda, 2022-10-25
 - Many community members will be at EclipseCon this week. We will still hold the meeting. Join on time, since it might be a short meeting!
 - Reminder: Release scheduled for October 27th, 2022.
