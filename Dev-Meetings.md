@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Agenda, 2022-11-01
 - Europe back to "normal time". No one came at 2PM UTC - will come back at 3PM UTC in case some join then.
 - [Vince] Potentially release `v1.31.1` to fix CVE from `socket.io-parser` (https://github.com/eclipse-theia/theia/pull/11819)
+  - everyone apresent agrees to do this ASAP. We will also look into releasing a new bugfix community release, containing that fix on top of the current one.
 - [Vince] `monaco` upgrade (currently version `v1.72.3`) - https://github.com/eclipse-theia/theia/pull/11787
 - [Matthew] GitHub "good first issue" tag is useful to attract new contributors. Whenever a simple to fix issue is found, consider adding the tag and letting someone else fix it. 
 
