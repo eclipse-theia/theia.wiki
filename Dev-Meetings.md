@@ -7,6 +7,7 @@ We have a backup session **every Wednesday at 2 PM UTC** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-11-01
+- Europe back to "normal time". No one came at 2PM UTC - will come back at 3PM UTC in case some join then.
 - [Vince] Potentially release `v1.31.1` to fix CVE from `socket.io-parser` (https://github.com/eclipse-theia/theia/pull/11819)
 - [Vince] `monaco` upgrade (currently version `v1.72.3`) - https://github.com/eclipse-theia/theia/pull/11787
 - add your item
