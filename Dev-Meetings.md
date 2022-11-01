@@ -1,16 +1,19 @@
 # Purpose
 
-Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
-We have a backup session **every Wednesday at 2 PM UTC** for more detailed discussions identified on Tuesday (same meeting link)
+Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
+We have a backup session **every Wednesday at 3 PM UTC** for more detailed discussions identified on Tuesday (same meeting link)
 
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+
+# Agenda, 2022-11-08
+- add your item here
 
 # Agenda, 2022-11-01
 - Europe back to "normal time". No one came at 2PM UTC - will come back at 3PM UTC in case some join then.
 - [Vince] Potentially release `v1.31.1` to fix CVE from `socket.io-parser` (https://github.com/eclipse-theia/theia/pull/11819)
 - [Vince] `monaco` upgrade (currently version `v1.72.3`) - https://github.com/eclipse-theia/theia/pull/11787
-- add your item
+- [Matthew] GitHub "good first issue" tag is useful to attract new contributors. Whenever a simple to fix issue is found, consider adding the tag and letting someone else fix it. 
 
 # Agenda, 2022-10-25
 - Many community members will be at EclipseCon this week. We will still hold the meeting. Join on time, since it might be a short meeting!
