@@ -7,6 +7,8 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-11-08
+- bugfix [v1.31.1](https://github.com/eclipse-theia/theia/releases/tag/v1.31.1) done last week to address runtime vulnerability with 3PP dependency `socket.io-parser`. 
+   - Anyone interested in an updated community release with the same fix (minimal update so it stays as compatible as possible)? 
 - add your item here
 
 # Agenda, 2022-11-01
