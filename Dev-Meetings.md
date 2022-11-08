@@ -15,6 +15,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Vince]: `monaco uplift` (https://github.com/eclipse-theia/theia/pull/11787) was approved, do we merge to catch any potential regressions until the end of the month?
 - [Jonas]: Hackathon?
 
+
 # Agenda, 2022-11-01
 - Europe back to "normal time". No one came at 2PM UTC - will come back at 3PM UTC in case some join then.
 - [Vince] Potentially release `v1.31.1` to fix CVE from `socket.io-parser` (https://github.com/eclipse-theia/theia/pull/11819)
