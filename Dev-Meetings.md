@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Delay next community release by one month to avoid publishing it during Christmas? :-)
 - [Jonas]: Please respond to TheiaCon org
 - [Jonas]: Review process for website changes?
+- [Vince]: `monaco uplift` (https://github.com/eclipse-theia/theia/pull/11787) was approved, do we merge to catch any potential regressions until the end of the month?
 
 # Agenda, 2022-11-01
 - Europe back to "normal time". No one came at 2PM UTC - will come back at 3PM UTC in case some join then.
