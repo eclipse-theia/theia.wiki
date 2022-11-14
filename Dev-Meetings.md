@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas]: There is a Theia / VS Code fork: https://github.com/opensumi/core
 - [Vince]: Potentially update `download:plugins` script so it resolves plugins sequentially to not hit rate limiting issues [#11861](https://github.com/eclipse-theia/theia/issues/11861)
 - [Vince]: Should we enforce CI checks such as ECA, 3PP, Linting before merging? ([docs](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches#require-status-checks-before-merging))
+- [Mark] Opinions on [removing the circular dependency check webpack plugin](https://github.com/eclipse-theia/theia/discussions/11863)?
 
 # Agenda, 2022-11-08
 - bugfix [v1.31.1](https://github.com/eclipse-theia/theia/releases/tag/v1.31.1) done last week to address runtime vulnerability with 3PP dependency `socket.io-parser`. 
