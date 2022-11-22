@@ -6,11 +6,13 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+
 # Agenda, 2022-11-22
 - [Jonas]: Theia Git extension, does somebody still use it?
   - Ericsson still uses it, but is evaluating to switch to the VS Code extension
   - Arm?
 - [Vince]: Reminder: the release is scheduled for this Thursday, November 24th 2022.
+- [Jonas] Please help advertising [TheiaCon2022](https://events.eclipse.org/2022/theiacon/), Noc 30th-Dec1 (next week)
 
 # Agenda, 2022-11-15
 - [Jonas]: There is a Theia / VS Code fork: https://github.com/opensumi/core
