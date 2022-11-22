@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas]: Theia Git extension, does somebody still use it?
   - Ericsson still uses it, but is evaluating to switch to the VS Code extension
   - Arm?
+- [Vince]: Reminder: the release is scheduled for this Thursday, November 24th 2022.
 
 # Agenda, 2022-11-15
 - [Jonas]: There is a Theia / VS Code fork: https://github.com/opensumi/core
