@@ -9,7 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-11-22
 - [Jonas]: Theia Git extension, does somebody still use it?
-  - Ericsson still uses it, but is evaluating to switch to the VS Code extension
+  - Ericsson still uses it, but is evaluating to switch to the VS Code extension. (hitting [this issue](https://github.com/eclipse-theia/theia/issues/11730))
   - Arm?
 - [Vince]: Reminder: the release is scheduled for this Thursday, November 24th 2022.
 - [Jonas] Please help advertising [TheiaCon2022](https://events.eclipse.org/2022/theiacon/), Noc 30th-Dec1 (next week)
