@@ -8,7 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 
 # Agenda, 2022-11-29
-- TheiaCon this week!
+- [TheiaCon](https://events.eclipse.org/2022/theiacon/) this week!
 - [Matthew] Four students will be joining the theia project for at least 4 months. They will work on the VS Code API.
     - Closing the gap on API compatibility.
     - Create a tool that displays a list of APIs called by a given extension to prioritize the implementation of APIs that have better value for customers. (e.g. if Python needs a compiler API, it will take precedence over Pascal's)
