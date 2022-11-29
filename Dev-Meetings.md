@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 
 # Agenda, 2022-11-29
+- TheiaCon this week!
 - [Matthew] Four students will be joining the theia project for at least 4 months. They will work on the vscode API.
     - Added "Tab" support. The domain is described here: https://code.visualstudio.com/api/references/vscode-api#Tab
     - Added support for "Terminal" operations. The command line is still a high-visibility product for developer tools. https://code.visualstudio.com/api/references/vscode-api#Terminal
