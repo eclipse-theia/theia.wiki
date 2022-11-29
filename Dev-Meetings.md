@@ -7,6 +7,13 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 
+# Agenda, 2022-11-29
+- [Matthew] Four students will be joining the theia project for at least 4 months. They will work on the vscode API.
+    - Added "Tab" support. The domain is described here: https://code.visualstudio.com/api/references/vscode-api#Tab
+    - Added support for "Terminal" operations. The command line is still a high-visibility product for developer tools. https://code.visualstudio.com/api/references/vscode-api#Terminal
+    - Create a tool that displays a list of APIs called by a given extension to prioritize the implementation of APIs that have better value for customers. (e.g. if Python needs a compiler API, it will take precedence over Pascal's)
+    - A suggestion from the team. If you want to implement a particular API (see https://eclipse-theia.github.io/vscode-theia-comparator/status.html) submit it!
+
 # Agenda, 2022-11-22
 - [Jonas]: Theia Git extension, does somebody still use it?
   - Ericsson still uses it, but is evaluating to switch to the VS Code extension. (hitting [this issue](https://github.com/eclipse-theia/theia/issues/11730))
