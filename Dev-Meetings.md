@@ -13,6 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - Closing the gap on API compatibility.
     - Create a tool that displays a list of APIs called by a given extension to prioritize the implementation of APIs that have better value for customers. (e.g. if Python needs a compiler API, it will take precedence over Pascal's)
     - A suggestion from the team. If you want to implement a particular API (see https://eclipse-theia.github.io/vscode-theia-comparator/status.html) and submit it!
+- [Jonas] Achive [1.64.x compat](https://github.com/eclipse-theia/theia/issues/11520) for next community release?
 
 # Agenda, 2022-11-22
 - [Jonas]: Theia Git extension, does somebody still use it?
