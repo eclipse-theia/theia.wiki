@@ -11,7 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Marc] Theia hackathon next week on December 14. Register using this [form](https://docs.google.com/forms/d/e/1FAIpQLSf0l4UZkfTbRE2hkJavRPdIo1Jq8oOUyK4SY_isnGlrQ-XzNQ/viewform)
 - [Mark] We now have only one page of PRs (<=25 entries). Time for a GitHub project for tracking PR status?
 - [Jonas] Release date for December?
-
+- [Jonas] Achive [1.64.x compat](https://github.com/eclipse-theia/theia/issues/11520) for next community release?
 
 # Agenda, 2022-11-29
 - [TheiaCon](https://events.eclipse.org/2022/theiacon/) this week!
