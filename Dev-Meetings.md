@@ -7,6 +7,11 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 
+# Agenda, 2022-12-06
+- [Marc] Theia hackathon next week on December 14. Register using this [form](https://docs.google.com/forms/d/e/1FAIpQLSf0l4UZkfTbRE2hkJavRPdIo1Jq8oOUyK4SY_isnGlrQ-XzNQ/viewform)
+- add your item
+
+
 # Agenda, 2022-11-29
 - [TheiaCon](https://events.eclipse.org/2022/theiacon/) this week!
 - [Matthew] Four students will be joining the theia project for at least 4 months. They will work on the VS Code API.
