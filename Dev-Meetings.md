@@ -8,7 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-12-13
 - [Marc] new proposed release date for Theia 1.33.0: 2nd week of January 2023. 
-- [Jonas] Maybe skipt the December release completely and always?
+- [Jonas] Maybe skip the December release completely and always?
 - [Thomas] VS Code 1.64.2 support: Status and Endgame?
 
 # Agenda, 2022-12-06
