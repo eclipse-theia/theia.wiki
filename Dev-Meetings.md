@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Thomas] VS Code 1.64.2 support: Status and Endgame?
 - [Jonas] Roadmap for Q1 / 2022
 - [Mark] [PR backlog](https://github.com/orgs/eclipse-theia/projects/1) project is now publicly available.
+- [Matthew] Instrumenting Node.js status update
 
 # Agenda, 2022-12-06
 - [Marc] Theia hackathon next week on December 14. Register using this [form](https://docs.google.com/forms/d/e/1FAIpQLSf0l4UZkfTbRE2hkJavRPdIo1Jq8oOUyK4SY_isnGlrQ-XzNQ/viewform)
