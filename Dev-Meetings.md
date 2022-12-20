@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Agenda, 2022-12-20
 
+- [Jonas]: I will likely not make it today, Paul, please take over!
 - Reminder, release scheduled for Dec 20th, 2022.
 
 # Agenda, 2022-12-13
