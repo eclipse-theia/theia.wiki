@@ -10,7 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 - [Jonas]: I will likely not make it today, Paul, please take over!
 - Reminder, release scheduled for Dec 20th, 2022.
-- Expected reduced activity and attendance for the next following two weeks, happy holidays!
+- Expect reduced activity and attendance for the next following two weeks, happy holidays!
 
 # Agenda, 2022-12-13
 - [Marc] new proposed release date for Theia 1.33.0: 2nd week of January 2023. 
