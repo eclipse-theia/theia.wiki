@@ -1,4 +1,4 @@
-# The Theia Roadmap for Q4/2022
+# The Theia Roadmap for Q1/2023
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
@@ -10,6 +10,17 @@
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
 |:running:         |[Monthly Blueprint update to latest Theia and yarn upgrade](https://github.com/eclipse-theia/theia-blueprint/)|@Ericsson|
 |:running:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson |
+
+# The Theia Roadmap for Q4/2022
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:heavy_check_mark:|Quarterly Monaco Uplift|@Ericsson|
+|:heavy_check_mark:|Community Release|@STMicroelectronics,@EclipseSource|
+|:heavy_check_mark:|Improve VS Code compatibility|@STMicroelectronics, @EclipseSource, @Arm |
+|:heavy_check_mark:|[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
+|:heavy_check_mark:|[Monthly Blueprint update to latest Theia and yarn upgrade](https://github.com/eclipse-theia/theia-blueprint/)|@Ericsson|
+|:heavy_check_mark:|[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson |
 
 # The Theia Roadmap for Q3/2022
 
@@ -23,7 +34,6 @@
 |:heavy_check_mark:|[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
 |:heavy_check_mark:|[Monthly Blueprint update to latest Theia and yarn upgrade](https://github.com/eclipse-theia/theia-blueprint/)|@Ericsson|
 |:heavy_check_mark:|[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson |
-
 
 # The Theia Roadmap for Q2/2022
 
