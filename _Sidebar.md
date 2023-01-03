@@ -2,6 +2,7 @@
 
 - [Roadmap](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 - [Dev Meetings](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings)
+  - [2022](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings-2022)
   - [2021](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings-2021)
   - [2020](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings-2020)
   - [2019](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings-2019)
