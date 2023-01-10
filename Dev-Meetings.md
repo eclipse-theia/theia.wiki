@@ -9,6 +9,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-01-10
 
 - [List extensions from multiple OpenVSX registries PR is out](https://github.com/eclipse-theia/theia/pull/12040), please give feedback if interested in the feature.
+- Jan release will be community release candidate
+  - We aim at VS Code compat 1.64 and potentially 1.66
 
 # 2023-01-03
 
