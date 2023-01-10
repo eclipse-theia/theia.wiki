@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Jan release will be community release candidate
   - We aim at VS Code compat [1.64](https://github.com/eclipse-theia/theia/issues/11520) and potentially [1.68](https://github.com/eclipse-theia/theia/issues/12029)
   - Anything else to watch?
+- [Jonas] VS Code mock ticket
 
 # 2023-01-03
 
