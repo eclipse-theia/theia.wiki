@@ -6,4 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-01-10
+
+- [List extensions from multiple OpenVSX registries PR is out](https://github.com/eclipse-theia/theia/pull/12040), please give feedback if interested in the feature.
+
 # 2023-01-03
+
+No items.
