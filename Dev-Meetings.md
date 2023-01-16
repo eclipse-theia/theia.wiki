@@ -5,6 +5,8 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+# 2023-01-17
+- [Thomas] Are we on track for [1.64](https://github.com/eclipse-theia/theia/issues/11520) or [1.68](https://github.com/eclipse-theia/theia/issues/12029) compat in the Jan. release?
 
 # 2023-01-10
 
