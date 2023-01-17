@@ -10,6 +10,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Thomas] State of UI tests: they only run on Ubuntu and are flaky and output spurious error messages. IMO, this is starting to impact our velocity. How can we improve this?
 - [Jonas] Arduino asks for input on [their PR](https://github.com/eclipse-theia/theia/pull/11984)
 - [Jonas] End game for community release candidate on Jan 26th
+   - [Multiple openVSX instance](https://github.com/eclipse-theia/theia/pull/12040)
+   - [Support for Tab API](https://github.com/eclipse-theia/theia/issues/11692) (currently stubbed)
 
 # 2023-01-10
 
