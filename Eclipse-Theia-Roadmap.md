@@ -7,7 +7,8 @@
 |:running:         |Improve VS Code compatibility|@STMicroelectronics, @EclipseSource, @Arm |
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
 |:running:         |[Monthly Blueprint update to latest Theia and yarn upgrade](https://github.com/eclipse-theia/theia-blueprint/)|@Ericsson|
-|:running:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson |
+|:running:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson|
+|:running:         |Tentatively [support multiple OpenVSX registries](https://github.com/eclipse-theia/theia/pull/12040)|@Ericsson|
 
 # The Theia Roadmap for Q4/2022
 
