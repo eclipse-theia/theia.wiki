@@ -9,6 +9,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-01-24
 
 - Reminder: release scheduled for Thursday January 26th, 2023
+- Will include stepping supported vscode extensions API to v1.68.1
+  - note: vscode builtins are not yet published for that API. In the meantime v1.64.2 should work well.
 
 # 2023-01-17
 - [Thomas] Are we on track for [1.64](https://github.com/eclipse-theia/theia/issues/11520) or [1.68](https://github.com/eclipse-theia/theia/issues/12029) compat in the Jan. release? Also: https://github.com/eclipse-theia/theia/issues/10102
