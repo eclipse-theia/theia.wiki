@@ -9,7 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-01-24
 
 - Reminder: release scheduled for Thursday January 26th, 2023
-- Will include stepping supported vscode extensions API to ~~v1.68.1~~ v1.67.0
+- Will include stepping supported vscode extensions API to ~~v1.68.1~~ v1.67.2
   - note: vscode builtins are not yet published for that API. In the meantime v1.64.2 should work well.
 
 # 2023-01-17
