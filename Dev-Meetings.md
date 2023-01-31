@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-01-31
 
 - [Mark]: Revisit the decision to allow to move any widget anywhere (related to [tab API implementation PR](https://github.com/eclipse-theia/theia/pull/1210))
+- [Jonas] We will backport the tab API support to the community release
 
 # 2023-01-24
 
