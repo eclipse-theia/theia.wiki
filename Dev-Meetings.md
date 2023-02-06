@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-02-07
+- [Thomas] Self-hosting Theia: should we pursue it?
+
 # 2023-01-31
 
 - [Mark]: Revisit the decision to allow to move any widget anywhere (related to [tab API implementation PR](https://github.com/eclipse-theia/theia/pull/12109))
