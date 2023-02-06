@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-02-07
 - [Thomas] Self-hosting Theia: should we pursue it?
+It's no secret the lots of developers use VS Code to develop Theia. From experience, I believe our code base would benefit greatly from being used by our contributors. The question is: why don't we? What is keeping us from self-hosting and does the community believe this would be a goal worth putting time and money into?
 
 # 2023-01-31
 
