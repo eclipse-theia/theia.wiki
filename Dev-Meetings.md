@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-02-07
 - [Thomas] Self-hosting Theia: should we pursue it?
 It's no secret the lots of developers use VS Code to develop Theia. From experience, I believe our code base would benefit greatly from being used by our contributors. The question is: why don't we? What is keeping us from self-hosting and does the community believe this would be a goal worth putting time and money into?
+- [Vince] potentially drop support for Node 14. Plugins targeting the `1.68.1` API are developed for Node 16 and we should probably follow the same [runtime present in VS Code](https://github.com/microsoft/vscode/blob/30d9c6cd9483b2cc586687151bcbcd635f373630/build/npm/preinstall.js#L12-L18).
 
 # 2023-01-31
 
