@@ -10,7 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Self Hosting Theia: https://github.com/eclipse-theia/theia/issues/12163
 - [Jonas] VS Code 1.74 to be picked up: https://github.com/eclipse-theia/theia/issues/12019
 - [Jonas] PRs are piling up a bit
-- [Jonas] Add compatible technologies to community release page: https://theia-ide.org/releases/
+- [Jonas] Add compatible technologies to community release page: https://theia-ide.org/releases/ (Sprotty, Langium, Tracecompass?)
 
 # 2023-02-07
 - [Thomas] Self-hosting Theia: should we pursue it?
