@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-02-21
+ - [Thomas] Does "ShellTerminalProfile modify method broken" [#12197](https://github.com/eclipse-theia/theia/issues/12197) warrant a bugfix release?
+
 # 2023-02-14
 - [Jonas] Self Hosting Theia: https://github.com/eclipse-theia/theia/issues/12163
 - [Jonas] VS Code 1.74 to be picked up: https://github.com/eclipse-theia/theia/issues/12019
