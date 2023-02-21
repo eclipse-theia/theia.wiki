@@ -15,7 +15,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Marc] [Flaky browser test suite](https://github.com/eclipse-theia/theia/issues/12081): a [PR](https://github.com/eclipse-theia/theia/pull/12117) is under review that should make that suite useful again. 
 - [Thomas] [Electron Isolated Browser Window](https://github.com/eclipse-theia/theia/issues/2018). Thoughts? Experiences?
 - [Matthew] Ericsson statement about Theia
-- [Marc] an old bug resurfaced in the work on the browser test suite: [[python] plugin-storage/global-state.json: Unexpected end of JSON input](https://github.com/eclipse-theia/theia/issues/8384)
+- [Marc] an old bug resurfaced in the work on the browser test suite: [[python] plugin-storage/global-state.json: Unexpected end of JSON input](https://github.com/eclipse-theia/theia/issues/8384). Root cause: potential race condition between nodejs read/write functions. Need to flush in between. See vscode [fix](https://github.com/microsoft/vscode/commit/974bce453ec0d39996bda3d4bf31707ca1825c94)
 
 # 2023-02-14
 - [Jonas] Self Hosting Theia: https://github.com/eclipse-theia/theia/issues/12163
