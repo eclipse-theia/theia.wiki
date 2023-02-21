@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] VS Code Compat: All 1.74 tickets are assigned, we will create an umbrella for 1.75 already
 - [Jonas] State from the testing API?
 - [Jonas] Notebook API update
+- [Marc] Flaky browser test suite: a [PR](12081) is under review that should make that suite useful again. 
 
 # 2023-02-14
 - [Jonas] Self Hosting Theia: https://github.com/eclipse-theia/theia/issues/12163
