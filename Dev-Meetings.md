@@ -9,6 +9,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-02-21
 - [Thomas] Does "ShellTerminalProfile modify method broken" [#12197](https://github.com/eclipse-theia/theia/issues/12197) warrant a bugfix release?
 - [Vince] Reminder that `v1.35.0` is scheduled for this Thursday, February 23rd 2023. 
+- [Jonas] VS Code Compat: All 1.74 tickets are assigned, we will create an umbrella for 1.75 already
+- [Jonas] State from the testing API?
+- [Jonas] Notebook API update
 
 # 2023-02-14
 - [Jonas] Self Hosting Theia: https://github.com/eclipse-theia/theia/issues/12163
