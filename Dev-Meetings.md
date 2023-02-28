@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark] We should start upgrading Electron soon. We're starting to run into issues with its built-in Node.js version (see also [here](https://github.com/eclipse-theia/theia/pull/12192#issuecomment-1446453032))
 - [Paul] Need help to review https://github.com/eclipse-theia/theia/pull/11499
 - [Jonas]: Community patch update done (1.34.2)
+- [Marc] The browser test suite should be back to being relatively stable. Please rebase your PRs if they still fail on that suite and pay attention to error reported. Ping me if unsure.
 
 # 2023-02-21
 - [Thomas] Does "ShellTerminalProfile modify method broken" [#12197](https://github.com/eclipse-theia/theia/issues/12197) warrant a bugfix release?
