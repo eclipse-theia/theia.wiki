@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 - [Thomas] We're planning to introduce context isolation to fix "Electron security considerations" [#2018](https://github.com/eclipse-theia/theia/issues/2018). This would mean no-more nodejs in the electron browser code and no more electron-remote. What's the impact on adopters?
 - [Paul] Introduction of a backend-wide file locking mechanism: https://github.com/eclipse-theia/theia/pull/12236
+- [Rob] Proxy issues: https://github.com/eclipse-theia/theia/issues/11911
 
 # 2023-02-28
 
