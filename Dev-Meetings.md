@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-03-14
+
+-[Thomas] We've got requests for another community patch release: [#12297](https://github.com/eclipse-theia/theia/issues/12297)
+
 # 2023-03-07
 
 - [Thomas] We're planning to introduce context isolation to fix "Electron security considerations" [#2018](https://github.com/eclipse-theia/theia/issues/2018). This would mean no-more nodejs in the electron browser code and no more electron-remote. What's the impact on adopters?
