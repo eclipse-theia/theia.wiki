@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-03-14
 
 - [Thomas] We've got requests for another community patch release: [#12297](https://github.com/eclipse-theia/theia/issues/12297)
+- [Emil] Additional parameters for Theia CLI, e.g. --list-extensions and --install-extensions
 
 # 2023-03-07
 
