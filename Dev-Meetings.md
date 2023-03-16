@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-03-21
+- [Marc] For PRs, enable strict __Require branches to be up to date before merging__ setting? See [here](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches#require-status-checks-before-merging) for more details about this option (first one in the table below).
+
 # 2023-03-14
 
 - [Thomas] We've got requests for another community patch release: [#12297](https://github.com/eclipse-theia/theia/issues/12297)
