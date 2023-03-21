@@ -4,7 +4,7 @@
 |:----------------:| ------------------------------------------|----------|
 |:running:         |Enhance Workbench UX and Flexibility|@STMicroelectronics,@EclipseSource|
 |:running:         |Initial Support for Notebooks (via VS Code API)|@TypeFox,@STMicroelectronics,@EclipseSource|
-|:running:         |Test API (via VS Code API)|@TypeFox,@STMicroelectronics,@EclipseSource|
+|:running:         |Test API (via VS Code API)|@Contributor|
 |:running:         |Quarterly Monaco Uplift|@Ericsson|
 |:running:         |Community Release|@STMicroelectronics,@EclipseSource|
 |:running:         |VS Code compatibility 1.76.x|@STMicroelectronics, @EclipseSource, @Arm |
