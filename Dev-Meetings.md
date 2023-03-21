@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Please update [Roadmap for Q2/23](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap).
 - [Paul] Ongoing review for [Electron context isolation](https://github.com/eclipse-theia/theia/pull/12299).
 
+
 # 2023-03-14
 
 - [Thomas] We've got requests for another community patch release: [#12297](https://github.com/eclipse-theia/theia/issues/12297)
