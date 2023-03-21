@@ -8,7 +8,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-03-21
 - [Marc] For PRs, enable strict __Require branches to be up to date before merging__ setting? See [here](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches#require-status-checks-before-merging) for more details about this option (first one in the table below).
-- [Jonas] Please update [Roadmap for Q2/23](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
+- [Jonas] Please update [Roadmap for Q2/23](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap).
+- [Paul] Ongoing review for https://github.com/eclipse-theia/theia/pull/12299.
 
 # 2023-03-14
 
