@@ -1,10 +1,15 @@
 # Purpose
 
-Developers and everyone interested meet **every Tuesday at 3 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
+Developers and everyone interested meet **every Tuesday at 2 PM UTC**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
 We have a backup session **every Wednesday at 3 PM UTC** for more detailed discussions identified on Tuesday (same meeting link)
 
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+
+
+# 2023-03-28
+- the meeting is back to the regular time for participants from North America
+- __Require branches to be up to date before merging__ PR option: there are some drawbacks, as stated by Vince's email on the mailing list. Let's discuss it.
 
 # 2023-03-21
 - [Marc] For PRs, enable strict __Require branches to be up to date before merging__ setting? See [here](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches#require-status-checks-before-merging) for more details about this option (first one in the table below).
