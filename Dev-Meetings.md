@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - the meeting is back to the regular time for participants from North America
 - __Require branches to be up to date before merging__ PR option: there are some drawbacks, as stated by Vince's email on the mailing list. Let's discuss it.
 - PRs are piling up, please consider to review some
+- Please update [Roadmap for Q2/23](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap).
 
 # 2023-03-21
 - [Marc] For PRs, enable strict __Require branches to be up to date before merging__ setting? See [here](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/defining-the-mergeability-of-pull-requests/about-protected-branches#require-status-checks-before-merging) for more details about this option (first one in the table below).
