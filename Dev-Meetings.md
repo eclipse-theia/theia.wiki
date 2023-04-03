@@ -6,6 +6,11 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-04-04
+
+- [Mark] TypeFox will be working on a few features:
+    - Remote SSH Support (i.e. working on remote systems with Electron)
+    - Is backend code bundling in this context also interesting for Theia adopters?
 
 # 2023-03-28
 - the meeting is back to the regular time for participants from North America
