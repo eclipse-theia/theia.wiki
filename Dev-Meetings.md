@@ -12,6 +12,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - Remote SSH Support (i.e. working on remote systems with Electron)
     - Is backend code bundling in this context also interesting for Theia adopters?
 - [Jonas] Check the proposal on [Telemetry API](https://github.com/eclipse-theia/theia/issues/12232)
+- Update on Test API
+- [Marc] Attempting to solidify the Playwright test suite: [#12373](https://github.com/eclipse-theia/theia/pull/12373)
 
 # 2023-03-28
 - the meeting is back to the regular time for participants from North America
