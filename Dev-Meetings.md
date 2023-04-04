@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark] TypeFox will be working on a few features:
     - Remote SSH Support (i.e. working on remote systems with Electron)
     - Is backend code bundling in this context also interesting for Theia adopters?
+- [Jonas] Check the proposal on [Telemetry API](https://github.com/eclipse-theia/theia/issues/12232)
 
 # 2023-03-28
 - the meeting is back to the regular time for participants from North America
