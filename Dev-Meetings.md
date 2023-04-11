@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-04-18
+
+- [Jonas]: Bug voting and "community pulse" label
+
 # 2023-04-11
 
 - [Jonas]: Reminder: Next release is the candidate for the next community release. We should try to merge from our pile of PRs.
