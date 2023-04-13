@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-04-18
 
 - [Jonas]: Bug voting and "community pulse" label
+- [Jonas]: Re-adding the licenses to our repository? Currently, license detection is broken.
 
 # 2023-04-11
 
