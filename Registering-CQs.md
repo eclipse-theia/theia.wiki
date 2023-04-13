@@ -1,3 +1,43 @@
+# Warning: construction zone!
+
+<!-- 
+Roadwork image License info: https://en.wikipedia.org/wiki/Roadworks#/media/File:Road_work.png
+-->
+![RoadWork](https://upload.wikimedia.org/wikipedia/commons/d/d0/Road_work.png)
+
+
+
+# Eclipse Theia guide: Intellectual Property (IP)
+
+Important links:
+
+1: Eclipse Foundation project handbook: https://www.eclipse.org/projects/handbook/#ip
+
+2: Eclipse Foundation IP Team issue tracker: https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/issues
+
+## 3PP License Check 
+
+### Triggered using `yarn license:check`
+
+### Used in CI
+
+## Other Intellectual Property assessments
+
+### case: Electron upgrade and bundled FFmpeg library
+
+### case: vscode built-in extensions
+
+
+### case: Monaco
+
+
+
+
+
+-----------------------------
+
+Old:
+
 ##### Shortcuts
 I want to...
 
