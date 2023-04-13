@@ -1,7 +1,9 @@
 # Warning: construction zone!
 
 <!-- 
-Roadwork image License info: https://commons.wikimedia.org/wiki/File:Road_work.png
+"Road work.png" image 
+Author: Gameguest38: https://commons.wikimedia.org/wiki/User:Gameguest38
+License info and more: https://commons.wikimedia.org/wiki/File:Road_work.png
 -->
 ![RoadWork](https://upload.wikimedia.org/wikipedia/commons/d/d0/Road_work.png)
 
