@@ -9,13 +9,13 @@ License info and more: https://commons.wikimedia.org/wiki/File:Road_work.png
 
 
 
-# Eclipse Theia guide: Intellectual Property (IP)
+# Eclipse Theia contributors: Intellectual Property (IP) guide
 
-Important links:
+## Important links:
 
-1: Eclipse Foundation project handbook: https://www.eclipse.org/projects/handbook/#ip
+(1): Eclipse Foundation project handbook: https://www.eclipse.org/projects/handbook/#ip
 
-2: Eclipse Foundation IP Team issue tracker: https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/issues
+(2): Eclipse Foundation IP Team issue tracker: https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/issues
 
 ## 3PP License Check 
 
@@ -38,7 +38,7 @@ Important links:
 
 -----------------------------
 
-Old:
+Old wiki page: **Registering CQs**
 
 ##### Shortcuts
 I want to...
