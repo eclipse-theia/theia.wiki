@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas]: Bug voting and "community pulse" label
 - [Jonas]: Re-adding the licenses to our repository? Currently, license detection is broken.
     - [Mark]: I've prepared [this PR](https://github.com/eclipse-theia/theia/pull/12424) to fix the issue. See this change in action over at [the test repo](https://github.com/msujew/license-test).
+- [Mark]: We have a few issues with the newest version of Inversify. See [this PR](https://github.com/eclipse-theia/theia/pull/12425). How do we deal with that?
 
 # 2023-04-11
 
