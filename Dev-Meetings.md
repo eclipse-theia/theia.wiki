@@ -13,6 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - [Mark]: I've prepared [this PR](https://github.com/eclipse-theia/theia/pull/12424) to fix the issue. See this change in action over at [the test repo](https://github.com/msujew/license-test).
 - [Mark]: We have a few issues with the newest version of Inversify. See [this PR](https://github.com/eclipse-theia/theia/pull/12425). How do we deal with that?
 - [Paul]: Call for feedback on multi-ovsx registries. We need people that plan on using the feature to test and [give feedback on the implementation](https://github.com/eclipse-theia/theia/pull/12040).
+- [Thomas] "Competing" PRs for context isolation: (https://github.com/eclipse-theia/theia/pull/12299 vs. https://github.com/eclipse-theia/theia/pull/12380) How to proceed?
 
 # 2023-04-11
 
