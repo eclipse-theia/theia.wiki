@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-05-02
 - [Jonas] Urgent reviewers needed for VS Code 1.76 (maybe 1.77): https://github.com/eclipse-theia/theia/pull/12453 and https://github.com/eclipse-theia/theia/pull/12454
 - [Jonas] Initial Notebook supprt: https://github.com/eclipse-theia/theia/pull/12442
+- [Jonas] Community release candidate this Thursday, please try to get PRs merged
 - [Kevin] Hand over of test feature
 
 # 2023-04-25
