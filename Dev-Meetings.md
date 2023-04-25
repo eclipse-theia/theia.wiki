@@ -9,12 +9,11 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-05-02
 
 - [Marc] GitHub repo setting: _Require branches to be up to date before merging_ : we've been using it for one month. Now is the chance to evaluate our experience and decide whether we keep it or not, going forward. As already reported, it brings extra friction when trying to merge a contribution from a non-committers, sometimes from "difficult" timezone vs reviewer?
+- [Paul] Handling of proposed APIs? https://github.com/eclipse-theia/theia/discussions/12450
 - [Kevin] Hand over of test feature
-
 
 # 2023-04-25
 
-- [Paul] Handling of proposed APIs? https://github.com/eclipse-theia/theia/discussions/12450
 - [Jonas] Urgent reviewers needed for VS Code 1.76 (maybe 1.77): https://github.com/eclipse-theia/theia/pull/12453 and https://github.com/eclipse-theia/theia/pull/12454
 - [Jonas] Initial Notebook supprt: https://github.com/eclipse-theia/theia/pull/12442
 - [Jonas] Community release candidate this Thursday, please try to get PRs merged
