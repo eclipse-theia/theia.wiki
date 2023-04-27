@@ -1,4 +1,6 @@
-# Warning: construction zone!
+# Eclipse Theia Intellectual Property (IP) guide
+
+__Warning: construction zone!__
 
 <!-- 
 "Road work.png" image 
@@ -7,17 +9,13 @@ License info and more: https://commons.wikimedia.org/wiki/File:Road_work.png
 -->
 ![RoadWork](https://upload.wikimedia.org/wikipedia/commons/d/d0/Road_work.png)
 
+## Important links
 
+(1): [Eclipse Foundation project handbook](https://www.eclipse.org/projects/handbook/#ip)
 
-# Eclipse Theia contributors: Intellectual Property (IP) guide
+(2): [Eclipse Foundation IP Team issue tracker](https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/issues)
 
-## Important links:
-
-(1): Eclipse Foundation project handbook: https://www.eclipse.org/projects/handbook/#ip
-
-(2): Eclipse Foundation IP Team issue tracker: https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/issues
-
-## 3PP License Check 
+## 3PP License Check
 
 ### Triggered using `yarn license:check`
 
