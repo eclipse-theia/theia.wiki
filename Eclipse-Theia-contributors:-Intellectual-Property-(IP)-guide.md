@@ -29,6 +29,8 @@ License info and more: https://commons.wikimedia.org/wiki/File:Road_work.png
 
 ### case: vscode built-in extensions
 
+See the [built-ins repo wiki](https://github.com/eclipse-theia/vscode-builtin-extensions/wiki/Produce-and-Publish-the-set-of-vscode-built-in-extensions#3pp-license-check) for the details. 
+
 ### case: Monaco
 
 ### case: EF Project Review
