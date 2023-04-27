@@ -16,7 +16,7 @@ License info and more: https://commons.wikimedia.org/wiki/File:Road_work.png
       - [Implementation](#implementation)
       - [Filter mechanism](#filter-mechanism)
       - [How to run the license check](#how-to-run-the-license-check)
-      - [CI](#ci)
+      - [License check run in CI](#license-check-run-in-ci)
   - [Other Intellectual Property assessments](#other-intellectual-property-assessments)
     - [case: Electron upgrade and bundled FFmpeg library](#case-electron-upgrade-and-bundled-ffmpeg-library)
     - [case: vscode built-in extensions](#case-vscode-built-in-extensions)
@@ -56,8 +56,7 @@ yarn [script](https://github.com/eclipse-theia/theia/blob/v1.36.0/package.json#L
 
 While `dash-licenses` is generally reliable, there are instances where it will provide results that are known to be wrong or probably wrong by the project team. E.g. a 3PP will be flagged as not being authorized when it is ("workswith" exception), is a good reason to ignore a result.
 
-In the Theia repo root, we have file [dependency-check-baseline.json](https://github.com/eclipse-theia/theia/blob/v1.36.0/dependency-check-baseline.json).
-
+In the Theia repo root, we have file [dependency-check-baseline.json](https://github.com/eclipse-theia/theia/blob/v1.36.0/dependency-check-baseline.json). Add an entry to this file, when you want a specific 3PP failing the check be ignored.
 
 Here's what it looked like v1.36.0:
 
@@ -87,11 +86,15 @@ theia$ yarn license:check:review
 theia$ yarn license:check
 ```
 
-#### CI
+#### License check run in CI
 
-Automatically used in CI through the _license-check_ [workflow](https://github.com/eclipse-theia/theia/blob/v1.36.0/.github/workflows/license-check.yml) :
+The 3PP license check runs in CI through the _license-check_ [workflow](https://github.com/eclipse-theia/theia/blob/v1.36.0/.github/workflows/license-check.yml)
 
-``` yml
+It runs every time a PR is created or updated and every time a PR is merged in the master branch. If `dash-licenses` runs without finding dependencies that require more scrutiny (considering some that may be filtered by configuration), the workflow will end in success. Else it will show as a failed CI step, on the Pull Request page.
+
+Here's the step in the workflow where `dash-license` is run
+
+```yml
 - name: Run dash-licenses
   if: matrix.tests != 'skip'
   shell: bash
