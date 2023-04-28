@@ -16,7 +16,7 @@ License info and more: https://commons.wikimedia.org/wiki/File:Road_work.png
       - [Implementation](#implementation)
       - [Filter mechanism](#filter-mechanism)
       - [How to run the license check](#how-to-run-the-license-check)
-      - [License check run in CI](#license-check-run-in-ci)
+      - [\[CI\] _3PP License check_ workflow](#ci-3pp-license-check-workflow)
   - [Other Intellectual Property assessments](#other-intellectual-property-assessments)
     - [case: Electron upgrade and bundled FFmpeg library](#case-electron-upgrade-and-bundled-ffmpeg-library)
     - [case: vscode built-in extensions](#case-vscode-built-in-extensions)
@@ -86,13 +86,13 @@ theia$ yarn license:check:review
 theia$ yarn license:check
 ```
 
-#### License check run in CI
+#### [CI] _3PP License check_ workflow
 
 The 3PP license check runs in CI through the _license-check_ [workflow](https://github.com/eclipse-theia/theia/blob/v1.36.0/.github/workflows/license-check.yml)
 
 It runs every time a PR is created or updated and every time a PR is merged in the master branch. If `dash-licenses` runs without finding dependencies that require more scrutiny (considering some that may be filtered by configuration), the workflow will end in success. Else it will show as a failed CI step, on the Pull Request page.
 
-Here's the step in the workflow where `dash-license` is run
+Here's the step in the workflow where `dash-licenses` is run
 
 ```yml
 - name: Run dash-licenses
@@ -103,6 +103,8 @@ Here's the step in the workflow where `dash-license` is run
   env:
     DASH_LICENSES_PAT: ${{ secrets.DASH_LICENSES_PAT }}
 ```
+
+In case of failure, a second attempt is made after a pause of 15 minutes. The hope is that the delay will be long enough for the IP Ticket(s) for the suspiciously licensed 3PPs, to be automatically approved. On the second try, `dash-licenses` might then find only approved 3PPs, resulting in a successful workflow run.
 
 ## Other Intellectual Property assessments
 
