@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Paul] Handling of proposed APIs? https://github.com/eclipse-theia/theia/discussions/12450
 - [Mark] Switch to [Matrix](https://chat.eclipse.org) for chatting?
 - [Kevin] Hand over of test feature
+- [Thomas] Backport to 1.37.1 issue opened: https://github.com/eclipse-theia/theia/issues/12479
 
 # 2023-04-25
 
