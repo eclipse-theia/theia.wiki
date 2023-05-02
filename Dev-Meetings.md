@@ -8,7 +8,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-05-02
 
-- [Marc] GitHub repo setting: _Require branches to be up to date before merging_ : we've been using it for one month. Now is the chance to evaluate our experience and decide whether we keep it or not, going forward. As already reported, it brings extra friction when trying to merge a contribution from a non-committers, sometimes from "difficult" timezone vs reviewer?
+- [Marc] GitHub repo setting: _Require branches to be up to date before merging_ : we've been using it for one month. Now is the chance to evaluate our experience and decide whether we keep it or not, going forward. As already reported, it brings extra friction when trying to merge a contribution from a non-committers, sometimes from "difficult" timezone vs reviewer? See [doc](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches#require-status-checks-before-merging) 
+   - We currently use the `Strict` status checks option. We could consider trying `Loose`, along with committers being pro-active about requesting that any PR branch, that has not updated in a while, be rebased on latest master branch by the author, before being merged. 
 - [Paul] Handling of proposed APIs? https://github.com/eclipse-theia/theia/discussions/12450
 - [Mark] Switch to [Matrix](https://chat.eclipse.org) for chatting?
 - [Kevin] Hand over of test feature
