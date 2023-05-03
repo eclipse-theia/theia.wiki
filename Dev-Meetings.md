@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-05-09
+
+- [Mark (on vacation)] We now have a [Eclipse Matrix Room for Theia](https://chat.eclipse.org/#/room/#ecd.theia:matrix.eclipse.org) :)
+
 # 2023-05-02
 
 - [Marc] GitHub repo setting: _Require branches to be up to date before merging_ : we've been using it for one month. Now is the chance to evaluate our experience and decide whether we keep it or not, going forward. As already reported, it brings extra friction when trying to merge a contribution from a non-committers, sometimes from "difficult" timezone vs reviewer? See [doc](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches#require-status-checks-before-merging) 
