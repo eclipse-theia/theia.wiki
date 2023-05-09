@@ -11,6 +11,10 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark (on vacation)] We now have a [Eclipse Matrix Room for Theia](https://chat.eclipse.org/#/room/#ecd.theia:matrix.eclipse.org) :)
 - [Jonas] Handling of proposed APIs for built-ins! https://github.com/eclipse-theia/theia/discussions/12450
 - [Jonas] I am ooo for the next dev call
+- [Jonas] Let's look at bug votes: https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc
+   - Live Share/ Collaboration Mode https://github.com/eclipse-theia/theia/issues/2842
+   - Touch interfaces https://github.com/eclipse-theia/theia/issues/3557
+   - Code Snippets https://github.com/eclipse-theia/theia/issues/3686
 
 # 2023-05-02
 
