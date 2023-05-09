@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-05-16
+- [Jonas] Let's look at bug votes: https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc
+   - Code Snippets https://github.com/eclipse-theia/theia/issues/3686
+
 # 2023-05-09
 
 - [Mark (on vacation)] We now have a [Eclipse Matrix Room for Theia](https://chat.eclipse.org/#/room/#ecd.theia:matrix.eclipse.org) :)
