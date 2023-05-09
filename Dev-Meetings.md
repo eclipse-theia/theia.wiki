@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 - [Mark (on vacation)] We now have a [Eclipse Matrix Room for Theia](https://chat.eclipse.org/#/room/#ecd.theia:matrix.eclipse.org) :)
 - [Jonas] Handling of proposed APIs for built-ins! https://github.com/eclipse-theia/theia/discussions/12450
+- [Jonas] I am ooo for the next dev call
 
 # 2023-05-02
 
