@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-05-16
 - [Jonas] Let's look at bug votes: https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc
    - Code Snippets https://github.com/eclipse-theia/theia/issues/3686
+- [Thomas] Some Uses of VS Code code in plugin host or back end (e.g. https://github.com/eclipse-theia/theia/blob/master/packages/plugin-ext/src/plugin/quick-open.ts#L34) have crept in recently. Is this appropriate?
 
 # 2023-05-09
 
