@@ -15,6 +15,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Thomas] Some Uses of VS Code code in plugin host or back end (e.g. https://github.com/eclipse-theia/theia/blob/master/packages/plugin-ext/src/plugin/quick-open.ts#L34) have crept in recently. Is this appropriate?
 - [Thomas] Community releases vs. Patch Releases? 
 - [Marc] I created a new [Discussion](https://github.com/eclipse-theia/theia/discussions/12519) about ways I think we are being wasteful in our usage of 3PP project resources (e.g. from GitHub, npm). I think it would not be too difficult to do better.
+- [Thomas] Next community patch release: what and when? https://github.com/eclipse-theia/theia/issues/12518
 
 # 2023-05-09
 
