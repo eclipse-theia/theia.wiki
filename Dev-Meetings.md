@@ -6,9 +6,12 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
-# 2023-05-16
+# 2023-05-23
 - [Jonas] Let's look at bug votes: https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc
    - Code Snippets https://github.com/eclipse-theia/theia/issues/3686
+
+
+# 2023-05-16
 - [Thomas] Some Uses of VS Code code in plugin host or back end (e.g. https://github.com/eclipse-theia/theia/blob/master/packages/plugin-ext/src/plugin/quick-open.ts#L34) have crept in recently. Is this appropriate?
 - [Thomas] Community releases vs. Patch Releases? 
 - [Marc] I created a new [Discussion](https://github.com/eclipse-theia/theia/discussions/12519) about ways I think we are being wasteful in our usage of 3PP project resources (e.g. from GitHub, npm). I think it would not be too difficult to do better.
