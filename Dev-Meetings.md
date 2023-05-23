@@ -21,6 +21,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Marc] I created a new [Discussion](https://github.com/eclipse-theia/theia/discussions/12519) about ways I think we are being wasteful in our usage of 3PP project resources (e.g. from GitHub, npm). I think it would not be too difficult to do better.
 - [Thomas] Next community patch release: what and when? https://github.com/eclipse-theia/theia/issues/12518
 - [Thomas] Code structure for proposed API: move to VS Code system? https://github.com/eclipse-theia/theia/discussions/12450#discussioncomment-5904954
+- [Matthew] Ericsson wants to share UX documentation for multi-user in Theia applications.
 
 # 2023-05-09
 
