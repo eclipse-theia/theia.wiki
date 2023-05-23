@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
    - Code Snippets https://github.com/eclipse-theia/theia/issues/3686
 - [Thomas] 1.37.2 Current state
 - [Vince] `v1.38.0` release scheduled for Thursday 25th, 2023.
+- [Jonas] Issue with Preview Tab rendering (delay)
 
 
 # 2023-05-16
