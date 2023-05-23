@@ -18,4 +18,5 @@
 - [Plugin Implementation](https://github.com/eclipse-theia/theia/wiki/Theia-Plugin-Implementation)
 - [Consuming Builtin and External VS Code Extensions](https://github.com/eclipse-theia/theia/wiki/Consuming-Builtin-and-External-VS-Code-Extensions)
 - [LSP and Monaco Integration](https://github.com/eclipse-theia/theia/wiki/LSP-and-Monaco-Integration)
+- [Internationalization Updates](https://github.com/eclipse-theia/theia/wiki/Internationalization-Updates)
 - [FAQ](https://github.com/eclipse-theia/theia/wiki/FAQ)
