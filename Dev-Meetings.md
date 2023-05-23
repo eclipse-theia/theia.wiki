@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-05-23
 - [Jonas] Let's look at bug votes: https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc
    - Code Snippets https://github.com/eclipse-theia/theia/issues/3686
+- [Thomas] 1.37.2 Current state
 
 
 # 2023-05-16
