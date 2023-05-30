@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - [Mark] We've been looking at [yjs](https://yjs.dev/), and believe it might be better suited.
 - [Mark] Remote Development support PR will soon be ready for a review. Who's interested in reviewing?
 - [Jonas] Let's look at stale PRs!
+ - [Jonas] Test API
 - [Jonas] Let's look at bug votes: https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc
     - Support GPG-signing & verifying commits https://github.com/eclipse-theia/theia/issues/6299
 - [Paul] Coding guideline for `readonly` injections: https://github.com/eclipse-theia/theia/discussions/12580
