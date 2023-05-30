@@ -15,8 +15,6 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - Support GPG-signing & verifying commits https://github.com/eclipse-theia/theia/issues/6299
 - [Paul] Coding guideline for `readonly` injections: https://github.com/eclipse-theia/theia/discussions/12580
 
-
-
 # 2023-05-23
 - [Paul] OK to merge [inversify update](https://github.com/eclipse-theia/theia/pull/12425)? It is a big breaking change.
 - [Thomas] 1.37.2 Current state https://github.com/eclipse-theia/theia/issues/12518
