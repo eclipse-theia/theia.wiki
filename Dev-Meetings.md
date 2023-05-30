@@ -18,6 +18,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - [Jonas] Test API
 - [Jonas] Let's look at bug votes: https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc
     - Support GPG-signing & verifying commits https://github.com/eclipse-theia/theia/issues/6299
+      - [Marc] I investigated and found that automatic GPG-signing is possible, when using `@theia/git` or the `vscode built-in git`. See my findings [here](https://github.com/eclipse-theia/theia/issues/6299#issuecomment-1569060972)
 
 # 2023-05-23
 - [Paul] OK to merge [inversify update](https://github.com/eclipse-theia/theia/pull/12425)? It is a big breaking change.
