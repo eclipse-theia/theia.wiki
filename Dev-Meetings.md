@@ -12,6 +12,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark] Remote Development support PR will soon be ready for a review. Who's interested in reviewing?
 - [Paul] Coding guideline for injected fields: Remove `readonly` modifier?\
   https://github.com/eclipse-theia/theia/discussions/12580
+- [Paul] Heads up for breaking change regarding the generated files layout:\
+  https://github.com/eclipse-theia/theia/pull/12412#issuecomment-1560819479
 - [Jonas] Let's look at stale PRs!
     - [Jonas] Test API
 - [Jonas] Let's look at bug votes: https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc
