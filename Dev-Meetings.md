@@ -8,9 +8,11 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-05-30
 - [Jonas] Liveshare: We will evaluate TogetherJS, any thoughts?
+    - [Mark] We've been looking at [yjs](https://yjs.dev/), and believe it might be better suited.
+- [Mark] Remote Development support PR will soon be ready for a review. Who's interested in reviewing?
 - [Jonas] Let's look at stale PRs!
 - [Jonas] Let's look at bug votes: https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc
-   - Support GPG-signing & verifying commits https://github.com/eclipse-theia/theia/issues/6299
+    - Support GPG-signing & verifying commits https://github.com/eclipse-theia/theia/issues/6299
 
 
 
