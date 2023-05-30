@@ -13,6 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Let's look at stale PRs!
 - [Jonas] Let's look at bug votes: https://github.com/eclipse-theia/theia/issues?q=is%3Aissue+is%3Aopen+sort%3Areactions-%2B1-desc
     - Support GPG-signing & verifying commits https://github.com/eclipse-theia/theia/issues/6299
+- [Paul] Coding guideline for `readonly` injections: https://github.com/eclipse-theia/theia/discussions/12580
 
 
 
