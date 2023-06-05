@@ -8,7 +8,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 
 # 2023-06-06
-- [Marc] Wayne has requested that we stop using the old term "CQ" and instead use "IP Check ticket" or such. In that spirit, I have created a new label in this repo: `IP Ticket required`, and I have renamed our old label to `CQ Required (deprecated)`. I encourage you to use the new label, e.g. whenever you think an issue or PR will require assistance by the Eclipse Foundation IP Team. 
+- [Marc] Wayne has requested that we stop using the old term "CQ" and instead use "IP Check ticket" or such. In that spirit, I have created a new label in this repo: `IP Ticket required`, and I have renamed our old label to `CQ Required (deprecated)`. I encourage you to use the new label, e.g. whenever you think an issue or PR will require assistance by the Eclipse Foundation IP Team.
+- [Jonas] Change wording for Blueprint? https://github.com/eclipse-theia/theia-website/pull/427
 
 # 2023-05-30
 - [Jonas] Liveshare: We will evaluate TogetherJS, any thoughts?
