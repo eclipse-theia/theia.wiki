@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-06-13
+
+- [Mark] Please be aware to not tag patch releases as `latest` on npm if they happen after the latest minor release (currently, `latest` points to `1.37.2`, even though `1.38.0` has already been released).
 
 # 2023-06-06
 - [Marc] Wayne has requested that we stop using the old term "CQ" and instead use "IP Check ticket" or such. In that spirit, I have created a new label in this repo: `IP Ticket required`, and I have renamed our old label to `CQ Required (deprecated)`. I encourage you to use the new label, e.g. whenever you think an issue or PR will require assistance by the Eclipse Foundation IP Team.
