@@ -12,7 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark] The main PR for SSH remote support is now [ready for review](https://github.com/eclipse-theia/theia/pull/12618). Note that it doesn't include the "full" feature.
 - [Jonas] Let's look at stale PRs!
 - [Jonas] Let's look at bug votes: [Branding: Theia should has favicon icon #3600](https://github.com/eclipse-theia/theia/issues/3600)
-- [Marc] Will soon merge [PR](https://github.com/eclipse-theia/theia/pull/12584) tweking license headers: license SPDX. In-fligt PRs may want to rebase once my PR is merged, specially if added new source files. 
+- [Marc] Will soon merge [PR](https://github.com/eclipse-theia/theia/pull/12584) tweaking license headers: license SPDX. In-flight PRs may want to rebase once my PR is merged, specially if added new source files. 
 
 
 # 2023-06-06
