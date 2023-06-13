@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-06-13
 
 - [Mark] Please be aware to not tag patch releases as `latest` on npm if they happen after the latest minor release (currently, `latest` points to `1.37.2`, even though `1.38.0` has already been released).
+- [Mark] The main PR for SSH remote support is now [ready for review](https://github.com/eclipse-theia/theia/pull/12618). Note that it doesn't include the "full" feature.
 - [Jonas] Let's look at stale PRs!
 - [Jonas] Let's look at bug votes: [Branding: Theia should has favicon icon #3600](https://github.com/eclipse-theia/theia/issues/3600)
 
