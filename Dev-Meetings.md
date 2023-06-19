@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-06-20
+
+- [Mark] Small update on last weeks SSH announcement: The feature is now fully complete, including server setup on remote machines. See [#12618](https://github.com/eclipse-theia/theia/pull/12618)
+
 # 2023-06-13
 
 - [Mark] Please be aware to not tag patch releases as `latest` on npm if they happen after the latest minor release (currently, `latest` points to `1.37.2`, even though `1.38.0` has already been released).
