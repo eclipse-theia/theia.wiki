@@ -9,6 +9,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-06-20
 
 - [Mark] Small update on last weeks SSH announcement: The feature is now fully complete, including server setup on remote machines. See [#12618](https://github.com/eclipse-theia/theia/pull/12618)
+- [Jonas] Let's look at stale PRs!
+- [Jonas] Let's look at bug votes: [Embedding Theia] (https://github.com/eclipse-theia/theia/issues/8531)
 
 # 2023-06-13
 
