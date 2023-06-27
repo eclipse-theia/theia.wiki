@@ -11,7 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark] Thoughts on [#12354](https://github.com/eclipse-theia/theia/pull/12354)? (Discussion inside)
 - [Jonas] Let's look at stale PRs!
 - [Jonas] Let's look at bug votes!
-- [Mark] I've started evaluating solutions for [collaboration support](https://github.com/eclipse-theia/theia/issues/2842). [Click here](https://typefox.notion.site/typefox/Theia-Collaboration-Feature-3fa8526a74c74ce28a2ede05b1a43364) for more info.
+- [Mark] I've started evaluating solutions for [collaboration support](https://github.com/eclipse-theia/theia/issues/2842). [Click here](https://typefox.notion.site/Theia-Collaboration-Feature-d5204b5cf8694a95b55b49e0014f461c?pvs=4) for more info.
 - [Vince] Reminder that the v1.39.0 release is scheduled for June 29th 2023.
 
 # 2023-06-20
