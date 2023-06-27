@@ -6,10 +6,12 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
-# 2023-06-20
+# 2023-06-27
 
+- [Mark] Thoughts on [#12354](https://github.com/eclipse-theia/theia/pull/12354)? (Discussion inside)
 - [Jonas] Let's look at stale PRs!
 - [Jonas] Let's look at bug votes!
+- [Mark] I've started evaluating solutions for [collaboration support](https://github.com/eclipse-theia/theia/issues/2842). [Click here](https://typefox.notion.site/typefox/Theia-Collaboration-Feature-3fa8526a74c74ce28a2ede05b1a43364) for more info.
 
 # 2023-06-20
 
