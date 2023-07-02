@@ -1,20 +1,34 @@
-# The Theia Roadmap for Q2/2023
+# The Theia Roadmap for Q3/2023
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
-|:running:         |Enhance Workbench UX and Flexibility|@STMicroelectronics,@EclipseSource|
-|:running:         |Initial Support for Notebooks (via VS Code API)|@TypeFox,@STMicroelectronics,@EclipseSource|
-|:running:         |Remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
-|:heavy_check_mark:|Backend Code Bundling|@TypeFox|
+|:running:         |Measure and improve start up performance|@STMicroelectronics,@EclipseSource|
+|:running:         |Improve Support for Notebooks (via VS Code API)|@TypeFox,@STMicroelectronics,@EclipseSource|
+|:running:         |Improve remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
 |:running:         |Test API (via VS Code API)|@Contributor|
 |:running:         |Quarterly Monaco Uplift|@Ericsson|
 |:running:         |Community Release|@STMicroelectronics,@EclipseSource|
-|:running:         |VS Code compatibility 1.76.x|@STMicroelectronics, @EclipseSource, @Arm |
+|:running:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource, @Arm |
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
 |:running:         |[Monthly Blueprint update to latest Theia and yarn upgrade](https://github.com/eclipse-theia/theia-blueprint/)|@Ericsson|
 |:running:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson|
 |:running:         |Tentatively [support multiple OpenVSX registries](https://github.com/eclipse-theia/theia/pull/12040)|@Ericsson|
 |:running:         |Update project's IP process wiki page|@Ericsson|
+
+# The Theia Roadmap for Q2/2023
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:heavy_check_mark:|Enhance Workbench UX and Flexibility|@STMicroelectronics,@EclipseSource|
+|:heavy_check_mark:|Initial Support for Notebooks (via VS Code API)|@TypeFox,@STMicroelectronics,@EclipseSource|
+|:heavy_check_mark:|Remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
+|:heavy_check_mark:|Backend Code Bundling|@TypeFox|
+|:heavy_check_mark:|Quarterly Monaco Uplift|@Ericsson|
+|:heavy_check_mark:|Community Release|@STMicroelectronics,@EclipseSource|
+|:heavy_check_mark:|VS Code compatibility 1.76.x|@STMicroelectronics, @EclipseSource, @Arm |
+|:heavy_check_mark:|[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
+|:heavy_check_mark:|[Monthly Blueprint update to latest Theia and yarn upgrade](https://github.com/eclipse-theia/theia-blueprint/)|@Ericsson|
+|:heavy_check_mark:|[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson|
 
 # The Theia Roadmap for Q1/2023
 
