@@ -6,6 +6,11 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-07-04
+
+- [Jonas] Please review and adapt [roadmap for Q3](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
+- [Jonas] I am ooo next week
+
 # 2023-06-27
 
 - [Mark] Thoughts on [#12354](https://github.com/eclipse-theia/theia/pull/12354)? (Discussion inside)
