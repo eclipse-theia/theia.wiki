@@ -5,6 +5,7 @@
 |:running:         |Measure and improve start up performance|@STMicroelectronics,@EclipseSource|
 |:running:         |Improve Support for Notebooks (via VS Code API)|@TypeFox,@STMicroelectronics,@EclipseSource|
 |:running:         |Improve remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
+|:running:         |Collaboration Support [#2842](https://github.com/eclipse-theia/theia/issues/2842)|@TypeFox|
 |:running:         |Test API (via VS Code API)|@Contributor|
 |:running:         |Quarterly Monaco Uplift|@Ericsson|
 |:running:         |Community Release|@STMicroelectronics,@EclipseSource|
