@@ -11,6 +11,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Please review and adapt [roadmap for Q3](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 - [Jonas] Please remember: The July release is the release candidate for the next community release
 - [Jonas] I am ooo next week
+- [Jonas]: Help is needed for the proposed API to enable updating the build ins (community release upcoming): https://github.com/eclipse-theia/theia/issues/12613
+- [Jonas] Let's look at stale PRs!
+- [Jonas] Let's look at bug votes!
 
 # 2023-06-27
 
