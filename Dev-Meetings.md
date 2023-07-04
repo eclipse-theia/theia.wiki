@@ -8,7 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-07-04
 
-- [Mark] Draft PR about the proposed live share architecture/concept
+- [Mark] Please provide feedback on the [draft PR](https://github.com/eclipse-theia/theia/pull/12677) about the proposed live share architecture/concept
 - [Jonas] Please review and adapt [roadmap for Q3](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 - [Jonas] Please remember: The July release is the release candidate for the next community release
 - [Jonas] I am ooo next week
