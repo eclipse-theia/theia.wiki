@@ -6,6 +6,8 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-07-11
+
 # 2023-07-04
 
 - [Mark] Please provide feedback on the [draft PR](https://github.com/eclipse-theia/theia/pull/12677) about the proposed live share architecture/concept
