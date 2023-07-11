@@ -7,7 +7,7 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-07-11
-- add your item
+- [Mark] Another request to review the [Remote SSH](https://github.com/eclipse-theia/theia/pull/12618) support. A lot of parties are interested in it, but there hasn't been anyone to review it yet.
 
 # 2023-07-04
 
