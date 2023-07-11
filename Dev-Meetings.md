@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-07-11
 - [Mark] Another request to review the [Remote SSH](https://github.com/eclipse-theia/theia/pull/12618) support. A lot of parties are interested in it, but there hasn't been anyone to review it yet.
+- [Matthew] I just had a meeting with KillerKoda. They are OK with putting their logo on the theia adopters list and would like to join dev meetings. They stated vscode was too innefficient compared to theia.
 
 # 2023-07-04
 
