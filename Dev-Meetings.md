@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Thoma/Jonas] List of [Improvements for Dog-Fooding Theia](https://github.com/eclipse-theia/theia/issues/12693)
 - [Jonas] [Issue for the @theia/git deprecation](https://github.com/eclipse-theia/theia/issues/12745)
 - [Jonas] Reminder: Adopters can get [listed on the Theia homepage](https://ecdtools.eclipse.org/adopters/get-listed/)
+- [Jonas] I am ooo next week
 
 # 2023-07-18
 - [Jonas] Anyone aware of [lumino](https://github.com/jupyterlab/lumino), successor of Phosphor.js at Jupyter
