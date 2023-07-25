@@ -6,6 +6,11 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-07-25
+- [Jonas] Upcoming release (Thursday) is the release candidate for the community release. Can we aim for VS Code 1.79 compatiblity?
+- [Thoma/Jonas] List of [Improvements for Dog-Fooding Theia](https://github.com/eclipse-theia/theia/issues/12693)
+- [Jonas] [Issue for the @theia/git deprecation](https://github.com/eclipse-theia/theia/issues/12745)
+
 # 2023-07-18
 - [Jonas] Anyone aware of [lumino](https://github.com/jupyterlab/lumino), successor of Phosphor.js at Jupyter
 - [Jonas] Deprecate Git extension? Announce on mailing list, forum and release blog => Then remove?
