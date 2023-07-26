@@ -6,11 +6,11 @@ As Theia regularly updates the vscode API version, we consequently also regularl
 
 This file is a by-product of compiling vscode:
 
-1. Clone vscode from https://github.com/microsoft/vscode.
+1. Clone vscode from https://github.com/microsoft/vscode and switch to the desired tag.
 2. Install the required dependencies with `yarn install`.
 3. Execute the build with `npx gulp --max-old-space-size=8192 vscode-translations-export`.
 
-The `nls.metadata.json` will appear in the `build/out-vscode` directory of the repository. Updating the file might lead to linting errors, as values used in the `nls.localizeByDefault` might no longer by valid. The repository contains linting rules that provide automatic fixes for minor changes in values used in `nls.localizeByDefault`. If values have been removed, then changing to `nls.localize` is recommended.
+The `nls.metadata.json` will appear in the `build/out-vscode` directory of the repository. Updating the file might lead to linting errors, as values used in the `nls.localizeByDefault` might no longer be valid. The repository contains linting rules that provide automatic fixes for minor changes in values used in `nls.localizeByDefault`. If values have been removed, then changing to `nls.localize` is recommended.
 
 ## Theia translations
 
