@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-08-01
+- [Thomas] Should we do a Monaco uplift? Last one was 9 months ago.
+
+
 # 2023-07-25
 - [Jonas] Upcoming release (Thursday) is the release candidate for the community release. Can we aim for VS Code 1.79 compatiblity?
 - [Thomas] With 1.79.0, we should also update the built-ins.
