@@ -8,7 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-08-01
 - [Thomas] Should we do a Monaco uplift? Last one was 9 months ago (https://github.com/eclipse-theia/theia/issues/12679).
-
+- [Mark] There has been some discussion around awaiting plugin startups. ARM might upstream something if there's interest.
 
 # 2023-07-25
 - [Jonas] Upcoming release (Thursday) is the release candidate for the community release. Can we aim for VS Code 1.79 compatiblity?
