@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-08-08
+- [Jonas] [Add npm tags to community releases?](https://github.com/eclipse-theia/theia/issues/12781)
+
 # 2023-08-01
 - [Thomas] Should we do a Monaco uplift? Last one was 9 months ago (https://github.com/eclipse-theia/theia/issues/12679).
 - [Mark] There has been some discussion around awaiting plugin startups. ARM might upstream something if there's interest.
