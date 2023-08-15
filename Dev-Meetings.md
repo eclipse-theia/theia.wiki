@@ -9,6 +9,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-08-15
 
 - [Mark] Asking for reviews on [#12442](https://github.com/eclipse-theia/theia/pull/12442) and [#12618](https://github.com/eclipse-theia/theia/pull/12618). Getting those into the August release would be great :)
+- [Mark] We're making good progress on the collaboration feature, see [sneakpeek](https://github.com/eclipse-theia/theia/assets/4377073/e1be28db-fb19-4c73-a093-f42d3e6a5608). We probably plan to make the collaboration server/protocol a TypeFox orga project. Any thoughts on that?
+
 
 # 2023-08-08
 - [Jonas] [Add npm tags to community releases?](https://github.com/eclipse-theia/theia/issues/12781)
