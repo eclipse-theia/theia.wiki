@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-08-22
+- [Jonas] Please submit to [TheiaCon](https://events.eclipse.org/2023/theiacon/) and [Community day](https://docs.google.com/forms/d/e/1FAIpQLSevu2lj_hHqM3T8DMInDVio6yT1l-zZ2xYxmQ0atYWE8ZoJYQ/viewform) Deadlines are approaching!
+
+
 # 2023-08-15
 - [Jonas] Submit to [TheiaCon](https://events.eclipse.org/2023/theiacon/) and [Community day](https://docs.google.com/forms/d/e/1FAIpQLSevu2lj_hHqM3T8DMInDVio6yT1l-zZ2xYxmQ0atYWE8ZoJYQ/viewform)
 - [Mark] Asking for reviews on [#12442](https://github.com/eclipse-theia/theia/pull/12442) and [#12618](https://github.com/eclipse-theia/theia/pull/12618). Getting those into the August release would be great :)
