@@ -15,6 +15,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Submit to [TheiaCon](https://events.eclipse.org/2023/theiacon/) and [Community day](https://docs.google.com/forms/d/e/1FAIpQLSevu2lj_hHqM3T8DMInDVio6yT1l-zZ2xYxmQ0atYWE8ZoJYQ/viewform)
 - [Mark] Asking for reviews on [#12442](https://github.com/eclipse-theia/theia/pull/12442) and [#12618](https://github.com/eclipse-theia/theia/pull/12618). Getting those into the August release would be great :)
 - [Mark] We're making good progress on the collaboration feature, see [sneakpeek](https://github.com/eclipse-theia/theia/assets/4377073/e1be28db-fb19-4c73-a093-f42d3e6a5608). We probably plan to make the collaboration server/protocol a TypeFox orga project. Any thoughts on that?
+    - We've decided to put it into the `eclipse-theia` organization instead.
 
 
 # 2023-08-08
