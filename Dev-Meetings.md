@@ -13,7 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - extension version on open-vsx cannot be overridden once published, we need to be sure we get the built-ins correct before we publish
   - we need to IP-check every time we bump the built-ins. Marc suggested we get the EF to IP-Check every release if VS Code from github. That way, we would have automatic approval.
 - [Thomas] 1.40.1 community release: any more issues? https://github.com/eclipse-theia/theia/issues/12856
-- [Thomas] Notebook API, how to proceed: https://github.com/eclipse-theia/theia/pull/12442/
+- [Thomas] Notebook API, how to proceed: https://github.com/eclipse-theia/theia/pull/12442/<br>
   We have commitment from Mark, etc. to follow up on the comments in the PR even after merging.
 
 # 2023-08-22
