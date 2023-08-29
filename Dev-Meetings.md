@@ -8,9 +8,13 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-08-29
 - [Thomas] Release endgame. Who does what? https://github.com/eclipse-theia/theia/issues/12694
-- [Thomas] Bumping API versions takes too much work (NLS update, built-ins bump). Can we automate this?
+- [Thomas] Bumping API versions takes too much work (NLS update, built-ins bump). Can we automate this?<br>
+  There are a couple of things preventing us from having this fully automated:
+  - extension version on open-vsx cannot be overridden once published, we need to be sure we get the built-ins correct before we publish
+  - we need to IP-check every time we bump the built-ins. Marc suggested we get the EF to IP-Check every release if VS Code from github. That way, we would have automatic approval.
 - [Thomas] 1.40.1 community release: any more issues? https://github.com/eclipse-theia/theia/issues/12856
 - [Thomas] Notebook API, how to proceed: https://github.com/eclipse-theia/theia/pull/12442/
+  We have commitment from Mark, etc. to follow up on the comments in the PR even after merging.
 
 # 2023-08-22
 - [Jonas] Please submit to [TheiaCon](https://events.eclipse.org/2023/theiacon/) and [Community day](https://docs.google.com/forms/d/e/1FAIpQLSevu2lj_hHqM3T8DMInDVio6yT1l-zZ2xYxmQ0atYWE8ZoJYQ/viewform) Deadlines are approaching!
