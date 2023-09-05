@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-09-05
+
+- [Vince] Time to deprecate the `@theia/git` extension? https://github.com/eclipse-theia/theia/issues/12745
+
 # 2023-08-29
 - [Thomas] Release endgame. Who does what? https://github.com/eclipse-theia/theia/issues/12694
 - [Thomas] Bumping API versions takes too much work (NLS update, built-ins bump). Can we automate this?<br>
