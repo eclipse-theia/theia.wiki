@@ -9,7 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-09-05
 
 - [Vince] Time to deprecate the `@theia/git` extension? https://github.com/eclipse-theia/theia/issues/12745
-- **[Jonas] Please submit to [TheiaCon](https://events.eclipse.org/2023/theiacon/) and [Community day]**
+- **[Jonas] Please submit to [TheiaCon](https://events.eclipse.org/2023/theiacon/) and [Community day](https://docs.google.com/forms/d/e/1FAIpQLSevu2lj_hHqM3T8DMInDVio6yT1l-zZ2xYxmQ0atYWE8ZoJYQ/viewform)**
 
 # 2023-08-29
 - [Thomas] Release endgame. Who does what? https://github.com/eclipse-theia/theia/issues/12694
