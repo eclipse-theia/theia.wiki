@@ -11,6 +11,11 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Vince] Time to deprecate the `@theia/git` extension? https://github.com/eclipse-theia/theia/issues/12745
 - **[Jonas] Please submit to [TheiaCon](https://events.eclipse.org/2023/theiacon/) and [Community day](https://docs.google.com/forms/d/e/1FAIpQLSevu2lj_hHqM3T8DMInDVio6yT1l-zZ2xYxmQ0atYWE8ZoJYQ/viewform)**
 - [Jonas] [VS Code compat 1.81](https://github.com/eclipse-theia/theia/issues/12885)
+- [Kostiantyn] Is it time to make Theia IDE to be the first-class citizen in the ecosystem?
+   - Give a pure open-source alternative for the developers.
+   - The same usage as VS Code, but Theia.
+   - Download links for the major platforms directly on Theia home page.
+   - A proposition from Matthew: change structure of Theia home page to have two major sections – IDE and Framework, and move a part of the current content under Framework section.
 
 # 2023-08-29
 - [Thomas] Release endgame. Who does what? https://github.com/eclipse-theia/theia/issues/12694
