@@ -9,7 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-09-12
 
 - [Jonas] Capturing technical debt in PRs. Suggestion to add this to the PR template. "Follow-Up": Please list potential follow-up work, including know issues, possible future work, identified technical debt and ponteially introduced technical debt. If the PR introduces technical debt, specify the reason, why this is acceptable. 
-Maybe also introduce a label "technical debt" or something similar?
+- [Jonas] Maybe also introduce a label "technical debt" or something similar?
 - [Jonas/Johannes] Bring back @next builds?
 - [Mark] I've nominated [Jonah Iden](https://projects.eclipse.org/projects/ecd.theia/elections/election-jonah-iden-committer-eclipse-theia%E2%84%A2) as a Theia committer. Please vote on the election :)
 
