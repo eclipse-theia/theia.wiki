@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Maybe also introduce a label "technical debt" or something similar?
 - [Jonas/Johannes] Bring back @next builds?
 - [Mark] I've nominated [Jonah Iden](https://projects.eclipse.org/projects/ecd.theia/elections/election-jonah-iden-committer-eclipse-theia%E2%84%A2) as a Theia committer. Please vote on the election :)
+- [Mark] There is a longstanding PR ([#12590](https://github.com/eclipse-theia/theia/pull/12590)) that might be worthwhile to merge to improve the web-only API in the future. Also asking for further reviews on the [Remote SSH Support PR](https://github.com/eclipse-theia/theia/pull/12618) :)
 
 # 2023-09-05
 
