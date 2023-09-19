@@ -7,7 +7,7 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-09-19
-- [Jonas] Coordination on start-up performance work
+- [Jonas] Coordination on start-up performance work (see also [epic to collect the work on start-up performance](https://github.com/eclipse-theia/theia/issues/12924))
 
 # 2023-09-12
 
