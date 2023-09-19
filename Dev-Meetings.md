@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-09-18
+- [Jonas] Coordination on start-up performance work
+
 # 2023-09-12
 
 - [Jonas] Capturing technical debt in PRs. Suggestion to add this to the PR template. "Follow-Up": Please list potential follow-up work, including know issues, possible future work, identified technical debt and potentially introduced technical debt. If the PR introduces technical debt, specify the reason, why this is acceptable. 
