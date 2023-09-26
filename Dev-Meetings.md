@@ -10,7 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 - [Vince] Reminder, `v1.42.0` release is scheduled for Thursday, September 28th.
 - [Matthew] Present Theia tracing diagrams.
-- [Jonas] Roadmap for Q4
+- [Jonas] [Roadmap for Q4](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 - [Jonas] Next week: public holiday in Germany
 
 # 2023-09-19
