@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-10-03
+
+- [Vince] potential `v1.42.1` patch release to fix regression: https://github.com/eclipse-theia/theia/pull/12964.
+
 # 2023-09-26
 
 - [Vince] Reminder, `v1.42.0` release is scheduled for Thursday, September 28th.
