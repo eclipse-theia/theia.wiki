@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2023-10-10
 
 - [Mark (on vacation)] FYI: VSCode [starts supporting floating windows](https://code.visualstudio.com/updates/v1_83#_floating-editor-windows-exploration)
+- [Jonas] PRs are pilling up
 
 # 2023-10-03
 
