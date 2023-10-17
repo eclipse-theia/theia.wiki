@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-10-17
+
+- Light agenda, the majority of committers are currently attending [EclipseCon 2023](https://www.eclipsecon.org/2023)
+
 # 2023-10-10
 
 - [Mark (on vacation)] FYI: VSCode [starts supporting floating windows](https://code.visualstudio.com/updates/v1_83#_floating-editor-windows-exploration)
