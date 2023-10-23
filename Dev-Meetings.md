@@ -8,7 +8,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-10-24
 
-- What "tags" are we using in code to mark necessary work once we've uplifted Monaco? `@monaco-uplift` in a comment, what else?
+- [Thomas] What "tags" are we using in code to mark necessary work once we've uplifted Monaco? `@monaco-uplift` in a comment, what else?
+- [Thomas] What should the meaning of `@stubbed` be with respect to functionality not used by Theia/Monaco?
+- [Thomas] What is the state of the built-ins upgrade? Currently latest is 1.79.0
 
 # 2023-10-17
 
