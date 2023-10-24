@@ -16,6 +16,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Theia IDE : We will start this initiative. For now, contributions are very welcome on: https://github.com/eclipse-theia/theia/issues/12693 as well as testing of Blueprint
 - [Jonas]: Release on Thursday, any high prio PRs?
 - [Thomas]: Multi-Author PRs an squashing commits: what's the right thing to do?
+- [Philip]: Moving website hosting to Eclipse infrastructure
+- [Philip]: Adding MIT license to Theia Blueprint
 
 # 2023-10-17
 
