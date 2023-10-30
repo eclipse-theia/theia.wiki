@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 3 PM UTC** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-10-31
+- [Thomas] [Plugin issues upon reconnect](https://github.com/eclipse-theia/theia/issues/12823). Move to a timeout-based architecture or fix reconnect logic?
+
 # 2023-10-24
 
 - [Thomas] What "tags" are we using in code to mark necessary work once we've uplifted Monaco? `@monaco-uplift` in a comment, what else?
