@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-10-31
 - [Thomas] [Plugin issues upon reconnect](https://github.com/eclipse-theia/theia/issues/12823). Move to a timeout-based architecture or fix reconnect logic?
+- [Thomas] Any more comments on https://github.com/eclipse-theia/theia/pull/13029?
 
 # 2023-10-24
 
