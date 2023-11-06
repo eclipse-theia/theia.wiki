@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-11-07
+
+- [Mark] We might need a 1.43.1 patch release that includes [this fix](https://github.com/eclipse-theia/theia/pull/13054).
+
 # 2023-10-31
 - [Thomas] [Plugin issues upon reconnect](https://github.com/eclipse-theia/theia/issues/12823). Move to a timeout-based architecture or fix reconnect logic?
 - [Thomas] Any more comments on https://github.com/eclipse-theia/theia/pull/13029?
