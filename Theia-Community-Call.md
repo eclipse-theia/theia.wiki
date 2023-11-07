@@ -1,4 +1,4 @@
-In the open Theia community call, we give an update about Theia, the ecosystem and the community. 
+In the open Theia community call, we give an update about Theia, the ecosystem and the community. Furthermore, we want to host open discussion among the community of Theia adopters, contributors and users. Feel free to suggest items to the agenda by creating a [discussion](https://github.com/eclipse-theia/theia/discussions) and tag @JonasHelming.
 
 ## Meeting details
 https://eclipse.zoom.us/j/82046587932?pwd=nMz5US2qHDIeN0bRvLBji3cpmzGaUi.1
