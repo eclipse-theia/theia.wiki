@@ -8,6 +8,7 @@
   - [2019](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings-2019)
   - [2018](https://github.com/eclipse-theia/theia/wiki/Dev-Meetings-2018)
 - [Technical Meetings](https://github.com/eclipse-theia/theia/wiki/Technical-Meeting)
+- [Community Call](https://github.com/eclipse-theia/theia/wiki/Theia-Community-Call)
 - [Intellectual Property (IP) guide](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-contributors:-Intellectual-Property-(IP)-guide)
 - [Registering CQs (Deprecated)](https://github.com/eclipse-theia/theia/wiki/Registering-CQs)
 
