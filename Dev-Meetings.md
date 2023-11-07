@@ -17,6 +17,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
    - In Blueprint, change the user visible parts
    - Suggestion for logo: TheiaCon logo
    - Silent beta in December
+- [Jonas] [Theia community call](https://github.com/eclipse-theia/theia/wiki/Theia-Community-Call)
 
 
 # 2023-10-31
