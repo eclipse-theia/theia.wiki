@@ -1,3 +1,5 @@
+In the open Theia community call, we give an update about Theia, the ecosystem and the community. 
+
 March 14th, 2024
 4pm CET
 Join Zoom Meeting
