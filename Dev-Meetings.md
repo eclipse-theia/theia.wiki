@@ -12,6 +12,11 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark] The [Eclipse Oniro project](https://oniroproject.org/) will use Theia as the IDE-of-choice to develop applications for the OS.
 - [Jonas] VS Code API 1.83 task created: https://github.com/eclipse-theia/theia/issues/13062
 - [Jonas] Declarative API missing: https://github.com/eclipse-theia/theia/issues/13051
+- [Jonas] Theia IDE:
+   - Change website (add new section and rename Blueprint to Theia IDE) = https://github.com/eclipse-theia/theia-website/pull/470
+   - In Blueprint, change the user visible parts
+   - Suggestion for logo: TheiaCon logo
+   - Silent beta in December
 
 
 # 2023-10-31
