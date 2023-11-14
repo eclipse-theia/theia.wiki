@@ -12,7 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 ![TheiaIDE](https://github.com/eclipse-theia/theia/assets/1052615/774b637f-d579-4de8-960f-adccb981f682)
 - [Thomas] Can I get some love for this PR? https://github.com/eclipse-theia/theia/pull/12818
 - [Vlad] Quick implementation question for this PR: https://github.com/eclipse-theia/theia/pull/12995
-- [Matthew] Show the slide
+- [Matthew] Show "the slide"
 
 # 2023-11-07
 
