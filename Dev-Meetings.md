@@ -8,6 +8,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-11-14
 - [Jonas] Reminder [TheiaCon](https://events.eclipse.org/2023/theiacon/) tomorrow and on Thursday
+- [Jonas] Theia IDE logo: 
+![TheiaIDE](https://github.com/eclipse-theia/theia/assets/1052615/774b637f-d579-4de8-960f-adccb981f682)
+
 
 # 2023-11-07
 
