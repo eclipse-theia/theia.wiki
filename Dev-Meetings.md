@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Reminder [TheiaCon](https://events.eclipse.org/2023/theiacon/) tomorrow and on Thursday
 - [Jonas] Theia IDE logo: 
 ![TheiaIDE](https://github.com/eclipse-theia/theia/assets/1052615/774b637f-d579-4de8-960f-adccb981f682)
+- [Thomas] Can I get some love for this PR? https://github.com/eclipse-theia/theia/pull/12818
 
 
 # 2023-11-07
