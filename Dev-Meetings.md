@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-11-21
+
+
 # 2023-11-14
 - [Jonas] Reminder [TheiaCon](https://events.eclipse.org/2023/theiacon/) tomorrow and on Thursday
 - [Jonas] Theia IDE logo: 
