@@ -14,6 +14,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/issues/11614
     - https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/issues/11615
 - [Jonas] Reminder: Community release 2023-11 next week. Any know issues with 1.43.1?
+- [Jonas] Theiacon Videos are out: https://www.youtube.com/playlist?list=PLy7t4z5SYNaQ0cajexl1uZhiZwiD93v9g
 
 # 2023-11-14
 - [Jonas] Reminder [TheiaCon](https://events.eclipse.org/2023/theiacon/) tomorrow and on Thursday
