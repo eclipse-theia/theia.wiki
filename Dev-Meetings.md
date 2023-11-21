@@ -12,7 +12,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - [Edit] Related Information:
     - https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/616
     - https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/issues/11614
-    - https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/issues/11615 
+    - https://gitlab.eclipse.org/eclipsefdn/emo-team/iplab/-/issues/11615
+- [Jonas] Reminder: Community release 2023-11 next week. Any know issues with 1.43.1?
 
 # 2023-11-14
 - [Jonas] Reminder [TheiaCon](https://events.eclipse.org/2023/theiacon/) tomorrow and on Thursday
