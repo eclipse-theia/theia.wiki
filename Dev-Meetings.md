@@ -7,7 +7,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-11-21
-- [Thomas] Large change in how we handle back end/front end connections: https://github.com/eclipse-theia/theia/pull/1308
+- [Thomas] Large change in how we handle back end/front end connections: https://github.com/eclipse-theia/theia/pull/13082
 - [Thomas] License checks are (bogusly) failing. Any clues? https://github.com/eclipse-theia/theia/actions/runs/6935431397/job/18865537817
   - [Edit] Related Information:
     - https://gitlab.eclipse.org/eclipsefdn/emo-team/emo/-/issues/616
