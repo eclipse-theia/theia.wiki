@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - https://github.com/eclipse/theia-java-extension
   - https://github.com/eclipse/theia-python-extension
 - [Jonas] Release on Thursday, important PRs?
+- [Jonas] Community release final this Thursday. Integrating technlogies, please add your version to https://theia-ide.org/releases/
 
 # 2023-11-21
 - [Thomas] Large change in how we handle back end/front end connections: https://github.com/eclipse-theia/theia/pull/13082
