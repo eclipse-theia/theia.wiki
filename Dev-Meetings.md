@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-12-05
+- [Jonas] VS Code Compat: https://github.com/eclipse-theia/theia/issues/13143
+
 # 2023-11-28
 - [Jonas] Delete empty repos?
   - https://github.com/eclipse/theia-java-extension
