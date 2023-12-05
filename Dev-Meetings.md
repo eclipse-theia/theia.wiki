@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] VS Code Compat: https://github.com/eclipse-theia/theia/issues/13143
 - [Jonas] VS Code declarative API: https://github.com/eclipse-theia/theia/issues/13051
 - [Jonas] Community release announcement this Thursday. Integrating technologies, please add your version to https://theia-ide.org/releases/
+- [Matthew] TraceCompass Process report Meeting: https://www.dorsal.polymtl.ca/en/evenements/dec2023/
 
 # 2023-11-28
 - [Jonas] Delete empty repos?
