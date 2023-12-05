@@ -8,13 +8,15 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2023-12-05
 - [Jonas] VS Code Compat: https://github.com/eclipse-theia/theia/issues/13143
+- [Jonas] VS Code declarative API: https://github.com/eclipse-theia/theia/issues/13051
+- [Jonas] Community release announcement this Thursday. Integrating technologies, please add your version to https://theia-ide.org/releases/
 
 # 2023-11-28
 - [Jonas] Delete empty repos?
   - https://github.com/eclipse/theia-java-extension
   - https://github.com/eclipse/theia-python-extension
 - [Jonas] Release on Thursday, important PRs?
-- [Jonas] Community release final this Thursday. Integrating technlogies, please add your version to https://theia-ide.org/releases/
+- [Jonas] Community release final this Thursday. Integrating technologies, please add your version to https://theia-ide.org/releases/
 
 # 2023-11-21
 - [Thomas] Large change in how we handle back end/front end connections: https://github.com/eclipse-theia/theia/pull/13082
