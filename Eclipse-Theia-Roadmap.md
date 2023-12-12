@@ -3,7 +3,7 @@
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
-|:running:         |Improve remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
+|:running:         |[Head less Theia first version](https://github.com/eclipse-theia/theia/issues/12852)|@EclipseSource|
 |:running:         |Improve remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
 |:running:         |Collaboration Support [#2842](https://github.com/eclipse-theia/theia/issues/2842)|@TypeFox|
 |:running:         |Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
