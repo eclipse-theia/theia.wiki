@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] [Roadmap 2024/Q1](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 - [Jonas] Community release announcement THIS Thursday. Integrating technologies, please add your version to https://theia-ide.org/releases/
 - [Jonas] IDE Release and [website update](https://github.com/eclipse-theia/theia-website/pull/470) next Thursday
+- [Jonas] Reorganizing Dog Fooding Issue to theia IDE issue: https://github.com/eclipse-theia/theia/issues/12693
 
 # 2023-12-05
 - [Jonas] VS Code Compat: https://github.com/eclipse-theia/theia/issues/13143
