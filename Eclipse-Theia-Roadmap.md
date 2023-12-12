@@ -1,8 +1,9 @@
-# The Theia Roadmap for Q4/2023
+
+# The Theia Roadmap for Q1/2024
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
-|:running:         |Measure and improve start up performance - iteration 2|@STMicroelectronics,@EclipseSource|
+|:running:         |Improve remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
 |:running:         |Improve remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
 |:running:         |Collaboration Support [#2842](https://github.com/eclipse-theia/theia/issues/2842)|@TypeFox|
 |:running:         |Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
@@ -11,6 +12,20 @@
 |:running:         |[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
 |:running:         |[Monthly Blueprint update to latest Theia and yarn upgrade](https://github.com/eclipse-theia/theia-blueprint/)|@Ericsson|
 |:running:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson|
+|:running:         |Update project's IP process wiki page|@Ericsson|
+
+# The Theia Roadmap for Q4/2023
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:heavy_check_mark:|Measure and improve start up performance - iteration 2|@STMicroelectronics,@EclipseSource|
+|:running:         |Improve remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
+|:heavy_check_mark:|Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
+|:heavy_check_mark:|Community Release|@STMicroelectronics,@EclipseSource|
+|:heavy_check_mark:|VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource, @Arm |
+|:heavy_check_mark:|[Improve Eclipse Theia Blueprint](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
+|:heavy_check_mark:|[Monthly Blueprint update to latest Theia and yarn upgrade](https://github.com/eclipse-theia/theia-blueprint/)|@Ericsson|
+|:heavy_check_mark:|[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson|
 |:running:         |Update project's IP process wiki page|@Ericsson|
 
 
