@@ -6,6 +6,11 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2023-12-12
+- [Jonas] [Roadmap 2024/Q1](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
+- [Jonas] Community release announcement THIS Thursday. Integrating technologies, please add your version to https://theia-ide.org/releases/
+- [Jonas] IDE Release and [website update](https://github.com/eclipse-theia/theia-website/pull/470) next Thursday
+
 # 2023-12-05
 - [Jonas] VS Code Compat: https://github.com/eclipse-theia/theia/issues/13143
 - [Jonas] VS Code declarative API: https://github.com/eclipse-theia/theia/issues/13051
