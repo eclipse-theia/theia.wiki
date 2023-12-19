@@ -13,6 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
    - https://github.com/eclipse-theia/theia/pull/13178 => VS Code extension installation
    - https://github.com/eclipse-theia/theia/pull/13173 => No quit on dirty editor
    - https://github.com/eclipse-theia/theia/pull/13155 => set Electron user path
+- [Jonas] [Roadmap 2024/Q1](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 
 # 2023-12-12
 - [Jonas] [Roadmap 2024/Q1](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
