@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-01-09
+- [Jonas] Close Dicourse and use Github discussions only. Should we migrate data from discourse?
+
 # 2023-12-19
 - [Jonas] Theia IDE release process
 - [Jonas] Important PRs for the release:
