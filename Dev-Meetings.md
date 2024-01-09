@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Close Dicourse and use Github discussions only. Should we migrate data from discourse?
 - [Thomas] Complete retirement `github.com/theia-ide` by moving `vscode` fork to `eclipe-theia`?
 - [Thomas] Move Theia to ESM modules?
+  - [Mark] See also [this issue](https://github.com/eclipse-theia/theia/issues/13237) that would be improved if we were to use ESM modules
 - [Jonas] Who has npm access? Who wants / needs?
 - [Jonas] Theia IDE published!
 - [Jonas] Theia IDE release process / Update Channels
