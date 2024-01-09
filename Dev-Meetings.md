@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Thomas] Move Theia to ESM modules?
 - [Jonas] Who has npm access? Who wants / needs?
 - [Jonas] Theia IDE published!
+- [Jonas] Theia IDE release process / Update Channels
 
 # 2023-12-19
 - [Jonas] Theia IDE release process
