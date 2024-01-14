@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-01-16
+
+- [Mark] Collaboration support will be ready for an initial review starting this week
+
 # 2024-01-09
 - [Jonas] Close Dicourse and use Github discussions only. Should we migrate data from discourse?
 - [Thomas] Complete retirement `github.com/theia-ide` by moving `vscode` fork to `eclipe-theia`?
