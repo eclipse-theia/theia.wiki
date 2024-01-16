@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 - [Mark] Collaboration support will be ready for an initial review starting this week
 - [Mark] Does anyone know whether there's a way to "undeploy" an extension from open-vsx? See also https://github.com/EclipseFdn/open-vsx.org/issues/2294
+- [Jonas] Mark Theia Git extension as deprecated now!?
 
 # 2024-01-09
 - [Jonas] Close Dicourse and use Github discussions only. Should we migrate data from discourse?
