@@ -13,6 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Mark Theia Git extension as deprecated now!?
 - [Thomas] Outcome of ESM discussion: https://github.com/eclipse-theia/theia/issues/13272
 - [Thomas] Monaco upgrade PR is ready for review: https://github.com/eclipse-theia/theia/pull/13217
+- [Jonas] Thanks to everyone for beeing active on reviews again (after Christmas break)
 
 # 2024-01-09
 - [Jonas] Close Dicourse and use Github discussions only. Should we migrate data from discourse?
