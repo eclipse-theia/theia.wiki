@@ -12,7 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Migrated test discussion (please review format and report to me): https://github.com/eclipse-theia/discourse-forum-archive/discussions/5
   - Step 1: Post in discourse and change link on website
   - Step 2: Get latest data and migrate to Github archive repo. Add posts in discourse and Github discussions announcing the archive
-  - Step 3: Shut down discourse (save data)
+  - Step 3: Shut down discourse (save data) (TypeFox)
 
 # 2024-01-16
 
