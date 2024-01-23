@@ -15,6 +15,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Step 3: Shut down discourse (save data) (TypeFox)
 - [Jonas] Help wanted on Theia IDE issues: https://github.com/eclipse-theia/theia/issues/13192
 - [Jonas] Monaco upgrade PR is ready for review (for next release): https://github.com/eclipse-theia/theia/pull/13217
+- [Mark] Short demo/preemptive Q&A of the collaboration feature
 
 # 2024-01-16
 
