@@ -14,6 +14,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Step 2: Get latest data and migrate to Github archive repo. Add posts in discourse and Github discussions announcing the archive
   - Step 3: Shut down discourse (save data) (TypeFox)
 - [Jonas] Help wanted on Theia IDE issues: https://github.com/eclipse-theia/theia/issues/13192
+- [Jonas] Monaco upgrade PR is ready for review (for next release): https://github.com/eclipse-theia/theia/pull/13217
 
 # 2024-01-16
 
