@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-01-30
+
+- [Mark] Collaboration support is [now online](https://github.com/eclipse-theia/theia/pull/13309). Still a draft, but people can already test it, while I'm finishing up the code.
+
 # 2024-01-23
 - [Jonas] Community release was one month to early => stick with it...
 - [Jonas] Discourse migration:
