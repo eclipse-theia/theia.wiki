@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark] Collaboration support is [now online](https://github.com/eclipse-theia/theia/pull/13309). Still a draft, but people can already test it, while I'm finishing up the code.
 - [Stefan] Multi Instance Support in Theia
 - [Jonas] Present collaboration support at community call?
+- [Jonas] Discousre migration done (import ongoing)
 
 # 2024-01-23
 - [Jonas] Community release was one month to early => stick with it...
