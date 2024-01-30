@@ -12,6 +12,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Stefan] Multi Instance Support in Theia
 - [Jonas] Present collaboration support at community call?
 - [Jonas] Discousre migration done (import ongoing)
+- [Jonas] Help wanted on Theia IDE issues: https://github.com/eclipse-theia/theia/issues/13192
+- [Jonas] Monaco upgrade PR is ready for review (for next release): https://github.com/eclipse-theia/theia/pull/13217
 
 # 2024-01-23
 - [Jonas] Community release was one month to early => stick with it...
