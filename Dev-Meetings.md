@@ -6,9 +6,11 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# Next
+- [Mark/Vacation] Please label your PRs - Most of the recent PRs were unlabeled, and it makes searching to specific changes pretty difficult.
+
 # 2024-02-06
 
-- [Mark/Vacation] Please label your PRs - Most of the recent PRs were unlabeled, and it makes searching to specific changes pretty difficult.
 - [Jonas] Patch release 1.46.1 available. The release fixes the following regression https://github.com/eclipse-theia/theia/commit/9a51317fe81a179e9e7c6c9071e9a00218bba299
 - [Jonas] Lots of open, but apporved PRs: https://github.com/eclipse-theia/theia/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved
 
