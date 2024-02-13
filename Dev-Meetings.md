@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark/Vacation] Please label your PRs - Most of the recent PRs were unlabeled, and it makes searching to specific changes pretty difficult.
 - [Jonas] [Community call upcoming](https://github.com/eclipse-theia/theia/wiki/Theia-Community-Call)
 - [Jonas] Lots of open, but apporved PRs: https://github.com/eclipse-theia/theia/pulls?q=is%3Apr+is%3Aopen+review%3Aapproved
+- [Jonas] [Next community release](https://theia-ide.org/releases/)
 
 # 2024-02-06
 
