@@ -7,6 +7,8 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # Next
+# 2024-02-20
+- [Thomas] Extractable editors: current state + next steps [#13163](https://github.com/eclipse-theia/theia/issues/13163]
 
 # 2024-02-13
 - [Mark/Vacation] Please label your PRs - Most of the recent PRs were unlabeled, and it makes searching to specific changes pretty difficult.
