@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Next
 # 2024-02-20
 - [Thomas] Extractable editors: current state + next steps [#13163](https://github.com/eclipse-theia/theia/issues/13163]
+- [Thomas] New API: Support to capture terminal contents https://github.com/eclipse-theia/theia/issues/13085
 - [Stefan] Splash Screen
 
 # 2024-02-13
