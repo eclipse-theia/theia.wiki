@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Next
 # 2024-02-27
 - [Marc] A [Theia-inspired](https://github.com/eclipse-theia/theia/blob/master/scripts/check_3pp_licenses.js) 3PP license check script, that wraps `dash-licenses`, is now available as an easily-integrated npm package: [@eclipse-dash/nodejs-wrapper@0.0.1](https://www.npmjs.com/package/@eclipse-dash/nodejs-wrapper). See this [example of a PR](https://github.com/eclipse-cdt-cloud/vscode-trace-extension/pull/190/files) integrating it in a new repo. 
+- [Jonas] Theia IDE leave Beta in March or April?
 
 # 2024-02-20
 - [Thomas] Extractable editors: current state + next steps [#13163](https://github.com/eclipse-theia/theia/issues/13163]
