@@ -10,3 +10,14 @@ Passcode: 117021
 ## Agenda - March 14th, 2024 4pm CET
 - 2024-2 Community (release) update: Jonas, Thomas, Christian, Stefan
 - Q&A: Community
+
+### Reasons to Attend
+
+Participation in the Community Call transcends mere updates; it offers opportunities to:
+
+- **Stay Informed** about the latest progress and innovations within the Theia ecosystem.
+- **Interact Directly** with key contributors and fellow members of the community.
+- **Explore** recent advancements, challenges, and potential within Theia.
+- **Contribute** your ideas and feedback, influencing the direction of Theia's development.
+
+Your involvement is vital for Theia's dynamic development. Regardless of your experience level with Theia, your input is invaluable and will enhance the dialogue.
