@@ -9,6 +9,10 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # Next
 - [Jonas] April Release on Monday 29th instead of Thursday 25th
 - [Jonah] Question: Would someone have some time this month to take on some notebook-PRs
+- [Thomas] Theia IDE releases
+  - If we find blockers in testing, we'll have to do a Theia patch release
+  - Release timing vs. Theia release
+  - When do we skip a release?
 
 # 2024-02-27
 - [Marc] A [Theia-inspired](https://github.com/eclipse-theia/theia/blob/master/scripts/check_3pp_licenses.js) 3PP license check script, that wraps `dash-licenses`, is now available as an easily-integrated npm package: [@eclipse-dash/nodejs-wrapper@0.0.1](https://www.npmjs.com/package/@eclipse-dash/nodejs-wrapper). See this [example of a PR](https://github.com/eclipse-cdt-cloud/vscode-trace-extension/pull/190/files) integrating it in a new repo. 
