@@ -8,6 +8,10 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2024-04-12
 - [Jonas] Github link for Theia IDE and more, see [this PR](https://github.com/eclipse-theia/theia-website/pull/524)
+  - Merge Theia IDE into main repo?
+  - Link to Theia IDE repo on front page or in docu?
+  - Provide Docker container for Theia IDE?
+  - Slightly adapt project goals?
 
 # 2024-03-05
 - [Jonas] April Release on Monday 29th instead of Thursday 25th
