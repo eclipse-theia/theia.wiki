@@ -6,7 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
-# Next
+# 2024-04-12
+- [Jonas] Github link for Theia IDE and more, see [this PR](https://github.com/eclipse-theia/theia-website/pull/524)
+
+# 2024-03-05
 - [Jonas] April Release on Monday 29th instead of Thursday 25th
 - [Jonah] Question: Would someone have some time this month to take on some notebook-PRs
 - [Thomas] Theia IDE releases
