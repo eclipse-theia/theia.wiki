@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Link to Theia IDE repo on front page or in docu?
   - Provide Docker container for Theia IDE?
   - Slightly adapt project goals?
+- [Thomas] patching libraries (Phosphor)
 
 # 2024-03-05
 - [Jonas] April Release on Monday 29th instead of Thursday 25th
