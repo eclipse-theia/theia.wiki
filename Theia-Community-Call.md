@@ -14,6 +14,7 @@ Passcode: 117021
   - Christian
   - Stefan
   - Martin
+- [Collaborative Theia IDE Documentation](https://github.com/eclipse-theia/theia/discussions/13477): Philip
 - Q&A: Community
 
 ### Reasons to Attend
