@@ -8,7 +8,7 @@ Meeting ID: 820 4658 7932
 Passcode: 117021
 
 ## Agenda - March 14th, 2024 4pm CET
-- 2024-2 Community (release) update: 
+- 2024-2 Community (release) update: [slides](https://docs.google.com/presentation/d/e/2PACX-1vQP9v6N3ClUv51kSKGC_cdlNvBiOysgciLd96xZC0LzryoRfb-1GANA8ClhCu-v4kpz3cQDMgrmFMRU/pub?start=false&loop=false&delayms=60000) 
   - Jonas
   - Thomas
   - Christian
