@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2024-03-19
 - [Jonas] Rename Blueprint repo!?
 - [Jonas] Update built-ins: How and how often?
+- [Thomas] Patching libraries (update) https://github.com/eclipse-theia/theia/issues/13501
 
 # 2024-03-12
 - [Jonas] Github link for Theia IDE and more, see [this PR](https://github.com/eclipse-theia/theia-website/pull/524)
