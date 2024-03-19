@@ -6,7 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
-# 2024-04-12
+# 2024-03-19
+- [Jonas] Rename Blueprint repo!?
+
+# 2024-03-12
 - [Jonas] Github link for Theia IDE and more, see [this PR](https://github.com/eclipse-theia/theia-website/pull/524)
   - Merge Theia IDE into main repo?
   - Link to Theia IDE repo on front page or in docu?
