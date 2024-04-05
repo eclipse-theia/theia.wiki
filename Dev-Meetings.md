@@ -5,7 +5,8 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
-
+# 2024-04-09
+- [Thomas] Theia IDE preview testing: looking for volunteers!
 # 2024-03-19
 - [Jonas] Rename Blueprint repo!?
 - [Jonas] Update built-ins: How and how often?
