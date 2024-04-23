@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 - [Mark] The latest versions of Node v18 and v20 broke our build processes. See [#13613](https://github.com/eclipse-theia/theia/issues/13613).
 - [Thomas] Blockers for Theia IDE release? see ([#13192](https://github.com/eclipse-theia/theia/issues/13192))
+- [Jonas] Release scheduled for April 29th, Theia IDE GA for May 16th
 
 # 2024-04-16
 
