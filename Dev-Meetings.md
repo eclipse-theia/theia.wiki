@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-04-30
+
+- [Jonas] 1.50 scheduled for June 3rd (instead of May 30th)
+
 # 2024-04-23
 
 - [Mark] The latest versions of Node v18 and v20 broke our build processes. See [#13613](https://github.com/eclipse-theia/theia/issues/13613).
