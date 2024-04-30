@@ -8,7 +8,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2024-04-30
 
+- [Jonas] 1.49 Release and current state
 - [Jonas] 1.50 scheduled for June 3rd (instead of May 30th)
+
 
 # 2024-04-23
 
