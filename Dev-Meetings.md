@@ -6,6 +6,11 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+
+# 2024-05-07
+
+- [Thomas] We have 182 labels. Let's bring that to max. 30.
+
 # 2024-04-30
 
 - [Jonas] 1.49 Release and current state
