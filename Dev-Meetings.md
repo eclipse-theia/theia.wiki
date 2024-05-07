@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2024-05-07
 
 - [Thomas] We have 182 labels. Let's bring that to max. 30.
+- [Thomas] Volunteer for next built-in update to validate new doc?
 
 # 2024-04-30
 
