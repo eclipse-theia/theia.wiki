@@ -9,7 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2024-05-14
 
-No topics to be discussed
+- Collaboration feature gets ready for review again
 
 # 2024-05-07
 
