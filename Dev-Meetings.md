@@ -7,6 +7,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 
+# 2024-05-14
+
+No topics to be discussed
+
 # 2024-05-07
 
 - [Jonas] Release State: Announcement and IDE available tomorrow. Press release for Theia IDE GA next week May 16th
