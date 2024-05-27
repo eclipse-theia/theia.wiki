@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-05-28
+
+- [Mark] Opinions on the [new VSCode Chat API](https://code.visualstudio.com/api/extension-guides/chat#develop-a-chat-extension)?
+
 # 2024-05-21
 - [Jonas] Roadmap updated, please [have a look](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 - [Jonas] I am ooo next week
