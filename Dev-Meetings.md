@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-06-04
+
+- [Thomas] Should we turn on `yarn browser test` on Windows/MacOS PR checks?
+
 # 2024-05-28
 
 - [Mark] Opinions on the [new VSCode Chat API](https://code.visualstudio.com/api/extension-guides/chat#develop-a-chat-extension)?
