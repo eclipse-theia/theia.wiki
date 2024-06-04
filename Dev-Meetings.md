@@ -9,6 +9,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2024-06-04
 
 - [Thomas] Should we turn on `yarn browser test` on Windows/MacOS PR checks?
+- [Jonas] We now deprecate Theia/Git, any final veto?
+- [Jonas] Switch away from yarn (e.g. to NPM), any thoughts?
+- [Jonas] Theia IDE GA is delayed (by press release), new date June 13th or later, we might use 1.50
 
 # 2024-05-28
 
