@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2024-06-11
 
 - [Mark] Kind request for reviews - almost half of all open PRs are mine. They are mostly small, localized changes that fix actual community issues, so please take a few minutes to review them.
+- [Thomas] Theia IDE GA state of play
 
 # 2024-06-04
 
