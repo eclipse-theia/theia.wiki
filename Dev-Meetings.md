@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details 
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-06-18
+
+- [Mark] Revisiting the state of the Tab API and the flexibility of the application shell.
+
 # 2024-06-11
 
 - [Mark] Kind request for reviews - almost half of all open PRs are mine. They are mostly small, localized changes that fix actual community issues, so please take a few minutes to review them.
