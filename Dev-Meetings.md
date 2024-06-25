@@ -3,8 +3,12 @@
 Developers and everyone interested meet **every Tuesday at 4 PM CET**, to discuss anything related to the development of Theia. If you want to bring up a specific topic at the next meeting, please add it to the agenda below.
 We have a backup session **every Wednesday at 5 PM CET** for more detailed discussions identified on Tuesday (same meeting link)
 
-# Meeting details 
+# Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+
+# 2024-06-25
+
+- [Mark] We now have a public instance of the [collaboration feature](https://github.com/eclipse-theia/theia/pull/13309) available over at `https://api.open-collab.tools`. It is now ready for a final review. Don't be too harsh on the code, we plan to iterate on it in the coming weeks.
 
 # 2024-06-18
 
