@@ -14,6 +14,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Tests fail with weird, internal errors (`Uncaught Exception:  Error: read EPIPE`)
   - affected packages: task, process
   Process subsystem needs work to handle ConPTY on Windows: maintenance of node-pty is sluggish. 
+- [Jonas] Theia IDE press release: https://newsroom.eclipse.org/news/announcements/eclipse-foundation-introduces-theia-ide-elevate-modern-developer-experience
 
 # 2024-06-25
 
