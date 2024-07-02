@@ -15,7 +15,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - affected packages: task, process
   Process subsystem needs work to handle ConPTY on Windows: maintenance of node-pty is sluggish. 
 - [Jonas] Theia IDE press release: https://newsroom.eclipse.org/news/announcements/eclipse-foundation-introduces-theia-ide-elevate-modern-developer-experience
-- [Jonas] Theia Cloud => Theia
+- [Jonas] Theia Cloud => Theia?
 
 # 2024-06-25
 
