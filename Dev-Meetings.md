@@ -6,6 +6,15 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-07-02
+
+- [Thomas] Enable tests on all platforms update: node-pty uses "ConPTY" on Windows. This seems to be unstable:
+  - Platform differences in fork behavior
+  - Debugging hangs
+  - Tests fail with weird, internal errors (`Uncaught Exception:  Error: read EPIPE`)
+  - affected packages: task, process
+  Process subsystem needs work to handle ConPTY on Windows: maintenance of node-pty is sluggish. 
+
 # 2024-06-25
 
 - [Mark] We now have a public instance of the [collaboration feature](https://github.com/eclipse-theia/theia/pull/13309) available over at `https://api.open-collab.tools`. It is now ready for a final review. Don't be too harsh on the code, we plan to iterate on it in the coming weeks.
