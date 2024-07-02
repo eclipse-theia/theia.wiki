@@ -16,15 +16,15 @@
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
-|:running:         |[Theia IDE leaving beta](https://github.com/eclipse-theia/theia/issues/12693)|@STMicroelectronics,@EclipseSource|
-|:running:         |Improve remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
-|:running:         |Improve Notebook Editor Support|@TypeFox|
-|:running:         |Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
-|:running:         |Community Release|@STMicroelectronics,@EclipseSource|
-|:running:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource, @Arm |
-|:running:         |[Improve Eclipse Theia IDE](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
-|:running:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson, EclipseSource|
-|:running:         |Update project's IP process wiki page|@Ericsson|
+|:heavy_check_mark:|[Theia IDE leaving beta](https://github.com/eclipse-theia/theia/issues/12693)|@STMicroelectronics,@EclipseSource|
+|:heavy_check_mark:|Improve remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
+|:heavy_check_mark:|Improve Notebook Editor Support|@TypeFox|
+|:heavy_check_mark:|Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
+|:heavy_check_mark:|Community Release|@STMicroelectronics,@EclipseSource|
+|:heavy_check_mark:|VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource, @Arm |
+|:heavy_check_mark:|[Improve Eclipse Theia IDE](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
+|:heavy_check_mark:|[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson, EclipseSource|
+|:heavy_check_mark:|Update project's IP process wiki page|@Ericsson|
 
 # The Theia Roadmap for Q1/2024
 
