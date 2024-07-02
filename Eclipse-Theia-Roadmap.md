@@ -4,7 +4,6 @@
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:running:         |Theia AI support|@EclipseSource|
-|:running:         |Improve remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
 |:running:         |Collaboration Support [#2842](https://github.com/eclipse-theia/theia/issues/2842)|@TypeFox|
 |:running:         |Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
 |:running:         |Community Release|@STMicroelectronics,@EclipseSource|
