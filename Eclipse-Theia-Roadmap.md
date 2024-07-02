@@ -1,4 +1,18 @@
 
+# The Theia Roadmap for Q3/2024
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:running:         |Theia AI support|@EclipseSource|
+|:running:         |Improve remote SSH Support [#12618](https://github.com/eclipse-theia/theia/pull/12618)|@TypeFox|
+|:running:         |Collaboration Support [#2842](https://github.com/eclipse-theia/theia/issues/2842)|@TypeFox|
+|:running:         |Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
+|:running:         |Community Release|@STMicroelectronics,@EclipseSource|
+|:running:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource, @Arm |
+|:running:         |[Improve Eclipse Theia IDE](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
+|:running:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson, EclipseSource|
+
+
 # The Theia Roadmap for Q2/2024
 
 |                  |Feature                                    |Owner     |
