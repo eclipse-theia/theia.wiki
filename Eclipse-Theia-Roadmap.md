@@ -3,6 +3,7 @@
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
+|:running:         |Migrate to Lumino|@EclipseSource @StMicroelectronics|
 |:running:         |Theia AI support|@EclipseSource|
 |:running:         |Collaboration Support [#2842](https://github.com/eclipse-theia/theia/issues/2842)|@TypeFox|
 |:running:         |Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
