@@ -17,6 +17,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Theia IDE press release: https://newsroom.eclipse.org/news/announcements/eclipse-foundation-introduces-theia-ide-elevate-modern-developer-experience
 - [Jonas] Theia Cloud => Theia?
 - [Jonas] Check [Roadmap for Q3](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
+- [Jonas] 1.51 preview testing on going: https://github.com/eclipse-theia/theia/discussions/13870
 
 # 2024-06-25
 
