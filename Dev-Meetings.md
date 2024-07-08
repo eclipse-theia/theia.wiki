@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-07-09
+
+- [Mark] Deprecate preview support for Markdown files? (see also [#13895](https://github.com/eclipse-theia/theia/issues/13895))
+
 # 2024-07-02
 
 - [Thomas] Enable tests on all platforms update: node-pty uses "ConPTY" on Windows. This seems to be unstable:
