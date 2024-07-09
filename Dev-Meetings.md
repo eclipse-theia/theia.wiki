@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Thomas] CI instability
   - `download:plugins`
   - Mac jobs failing without good reason
+- [Jonas] I am on vacation next week
 # 2024-07-02
 
 - [Thomas] Enable tests on all platforms update: node-pty uses "ConPTY" on Windows. This seems to be unstable:
