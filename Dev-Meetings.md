@@ -11,7 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark] Deprecate preview support for Markdown files? (see also [#13895](https://github.com/eclipse-theia/theia/issues/13895))
 - [Thomas] CI instability
   - `download:plugins`
-  - Mac jobs failing without good reason or not starting
+  - Mac jobs failing without good reason or not starting https://github.com/eclipse-theia/theia/issues/13902
   - Node 16 vs (>= 18) [example](https://github.com/eclipse-theia/theia/actions/runs/9837344348/job/27154953240?pr=13894)
 - [Jonas] I am on vacation next week
 - [Jonas] Working on an article "Theia IDE vs VS Code"
