@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-07-23
+
+- [Mark] Require Node.js v18 as a minimum version? See also [#13943](https://github.com/eclipse-theia/theia/issues/13943)
+
 # 2024-07-16
 
 # 2024-07-09
