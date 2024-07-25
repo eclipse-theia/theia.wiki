@@ -6,6 +6,12 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-08-06
+- [Jonas] [Switching away from Yarn v1?](https://github.com/eclipse-theia/theia/issues/13948)
+
+# 2024-07-30
+- [Jonas] On an internal workshop, sending regrets
+
 # 2024-07-23
 
 - [Mark] Require Node.js v18 as a minimum version? See also [#13943](https://github.com/eclipse-theia/theia/issues/13943)
