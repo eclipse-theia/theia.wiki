@@ -9,7 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2024-08-06
 - [Jonas] [Switching away from Yarn v1?](https://github.com/eclipse-theia/theia/issues/13948)
 - [Jonas] [Vertical tabs?](https://github.com/eclipse-theia/theia/issues/13979)
-- [Thomas] File system path capitalization: strategy and consequences context?: [13987](https://github.com/eclipse-theia/theia/issues/13987)
+- [Thomas] File system path capitalization: strategy and consequences? context: [13987](https://github.com/eclipse-theia/theia/issues/13987)
 
 # 2024-07-30
 - [Jonas] On an internal workshop, sending regrets
