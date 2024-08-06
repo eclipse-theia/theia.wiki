@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] [Vertical tabs?](https://github.com/eclipse-theia/theia/issues/13979)
 - [Thomas] File system path capitalization: strategy and consequences? context: [13987](https://github.com/eclipse-theia/theia/issues/13987)
 - [Thomas] Stop supporting Node 16: let's make a decision.
+- [Thomas] NSFW drop (https://github.com/eclipse-theia/theia/issues/14015) 
 - [Jonas] Theia AI!!
 
 # 2024-07-30
