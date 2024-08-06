@@ -15,7 +15,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Theia AI!!
 
 # 2024-07-30
-- [Jonas] On an internal workshop, sending regrets
+- [Jonas] On an internal workshop, sending regards
 
 # 2024-07-23
 
