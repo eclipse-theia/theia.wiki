@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-08-12
+
+- [Thomas] Everyone O.K. with move to npm?
+
 # 2024-08-06
 - [Jonas] [Switching away from Yarn v1?](https://github.com/eclipse-theia/theia/issues/13948)
 - [Jonas] [Vertical tabs?](https://github.com/eclipse-theia/theia/issues/13979)
