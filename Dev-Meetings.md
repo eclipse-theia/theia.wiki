@@ -6,7 +6,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
-# 2024-08-12
+# 2024-08-13
 
 - [Thomas] Everyone O.K. with move to npm?
 - [Thomas] Doc on https://theia-ide.org/docs/ is misleading people: update or replace with links?
