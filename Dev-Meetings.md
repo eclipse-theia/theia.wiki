@@ -8,7 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2024-08-13
 
-- [Thomas] Everyone O.K. with move to npm?
+- [Thomas] Everyone O.K. with move to npm (https://github.com/eclipse-theia/theia/issues/13948)?
 - [Thomas] Doc on https://theia-ide.org/docs/ is misleading people: update or replace with links?
 - [Jonas] Theia Support GPT
 
