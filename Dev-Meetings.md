@@ -7,7 +7,8 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2024-08-20
-- [Jonas] Get rid of [manual example](https://theia-ide.org/docs/composing_applications/) and improve [Yeoman Generator](https://github.com/eclipse-theia/generator-theia-extension) 
+- [Jonas] Get rid of [manual example](https://theia-ide.org/docs/composing_applications/) and improve [Yeoman Generator](https://github.com/eclipse-theia/generator-theia-extension)
+- [Jonas] TheiaCon: Save the date and call for papers! https://www.eclipse.org/events/2024/theiacon/
 
 # 2024-08-13
 
