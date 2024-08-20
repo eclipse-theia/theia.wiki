@@ -10,7 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Get rid of [manual example](https://theia-ide.org/docs/composing_applications/) and improve [Yeoman Generator](https://github.com/eclipse-theia/generator-theia-extension)
 - [Jonas] TheiaCon: Save the date and call for papers! https://www.eclipse.org/events/2024/theiacon/
 - [Jonas] Upcoming community release (candidate was 1.52). Anything to patch?
-- [Jonas] Integrate Collaboration Feature into the Theia IDEß
+- [Jonas] Integrate Collaboration Feature into the Theia IDE?
 
 # 2024-08-13
 
