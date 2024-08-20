@@ -11,6 +11,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] TheiaCon: Save the date and call for papers! https://www.eclipse.org/events/2024/theiacon/
 - [Jonas] Upcoming community release (candidate was 1.52). Anything to patch?
 - [Jonas] Integrate Collaboration Feature into the Theia IDE?
+- [Jonas] PRs are pilling up, please spend some time on reviews
+- [Jonas] Collaboration feature for 1.53, Theia AI for 1.54?
 
 # 2024-08-13
 
