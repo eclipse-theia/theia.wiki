@@ -5,6 +5,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+# 2024-08-27
 
 # 2024-08-20
 - [Jonas] Get rid of [manual example](https://theia-ide.org/docs/composing_applications/) and improve [Yeoman Generator](https://github.com/eclipse-theia/generator-theia-extension)
