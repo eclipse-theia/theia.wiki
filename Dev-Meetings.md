@@ -5,6 +5,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+
+# 2024-09-10
+- [Jonas] [New logo proposal](https://github.com/eclipse-theia/theia/discussions/14129)
+
 # 2024-09-03
 - [Jonas] Theia IDE state and test
 - [Jonas] Collaboration feature is merged, congrats!
