@@ -6,9 +6,12 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-09-17
+- [Thomas] Should we hide internal objects from API? https://github.com/eclipse-theia/theia/issues/13522
+
+
 # 2024-09-10
 - [Jonas] [New logo proposal](https://github.com/eclipse-theia/theia/discussions/14129)
-- [Thomas] Should we hide internal objects from API? https://github.com/eclipse-theia/theia/issues/13522
 - [Thomas] Heads up: VS Code getting serious re: ESM 
    - https://devclass.com/2024/09/05/visual-studio-code-is-migrating-its-own-source-code-to-ecmascript-modules/ 
    - https://github.com/microsoft/vscode/issues/226260
