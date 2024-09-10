@@ -13,6 +13,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
    - https://devclass.com/2024/09/05/visual-studio-code-is-migrating-its-own-source-code-to-ecmascript-modules/ 
    - https://github.com/microsoft/vscode/issues/226260
 - [Jonas] Publishing Theia IDE on Ubuntu Store see [here](https://github.com/eclipse-theia/theia/issues/13862)
+- [Jonas] TheiaCon: Save the date and call for papers! https://www.eclipse.org/events/2024/theiacon/
+
 
 # 2024-09-03
 - [Jonas] Theia IDE state and test
