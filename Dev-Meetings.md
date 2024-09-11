@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2024-09-17
 - [Thomas] Should we hide internal objects from API? https://github.com/eclipse-theia/theia/issues/13522
+- [Stefan/Thomas] The new AI feature has a 1 package/feature approach. How granular do we want to be?
 
 
 # 2024-09-10
