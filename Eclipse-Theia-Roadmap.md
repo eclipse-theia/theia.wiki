@@ -1,16 +1,29 @@
 
-# The Theia Roadmap for Q3/2024
+# The Theia Roadmap for Q4/2024
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
+|:running:         |Migrate to NPM|@EclipseSource @StMicroelectronics|
 |:running:         |Migrate to Lumino|@EclipseSource @StMicroelectronics|
-|:running:         |Theia AI support|@EclipseSource|
-|:running:         |Collaboration Support [#2842](https://github.com/eclipse-theia/theia/issues/2842)|@TypeFox|
+|:running:         |Theia AI support - imporvements|@EclipseSource|
+|:running:         |Theia IDE - experimental AI support|@EclipseSource|
 |:running:         |Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
 |:running:         |Community Release|@STMicroelectronics,@EclipseSource|
 |:running:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource, @Arm |
 |:running:         |[Improve Eclipse Theia IDE](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
 |:running:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson, EclipseSource|
+
+# The Theia Roadmap for Q3/2024
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:heavy_check_mark:|Theia AI support|@EclipseSource|
+|:heavy_check_mark:|Collaboration Support [#2842](https://github.com/eclipse-theia/theia/issues/2842)|@TypeFox|
+|:heavy_check_mark:|Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
+|:heavy_check_mark:|Community Release|@STMicroelectronics,@EclipseSource|
+|:heavy_check_mark:|VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource, @Arm |
+|:heavy_check_mark:|[Improve Eclipse Theia IDE](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
+|:heavy_check_mark:|[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson, EclipseSource|
 
 
 # The Theia Roadmap for Q2/2024
