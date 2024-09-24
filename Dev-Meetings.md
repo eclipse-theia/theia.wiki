@@ -6,6 +6,11 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-09-24
+- [Jonas] Sorry, I cannot make it today, Mark or Thomas please take over
+- [Jonas] Release scheduled this Thursday, please spend time on review
+- [Jonas] [Roadmap for Q4/2024](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap) added, please have a look and refine
+
 # 2024-09-17
 - [Thomas] Should we hide internal objects from API? https://github.com/eclipse-theia/theia/issues/13522
 - [Stefan/Thomas] The new AI feature has a 1 package/feature approach. How granular do we want to be?
