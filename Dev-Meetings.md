@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-10-01
+- [Jonas] Yeoman => Mark and Thomas could you have a look?
+- [Jonas] [Roadmap for Q4/2024](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap) added, please have a look and refine
+
 # 2024-09-24
 - [Jonas] Sorry, I cannot make it today, Mark or Thomas please take over
 - [Jonas] Release scheduled this Thursday, please spend time on review
