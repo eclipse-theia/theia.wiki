@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-10-08
+- [Jonas] Investigate / Get rid of dependency warnings see [this discussion](https://github.com/eclipse-theia/theia/discussions/14243)
+
 # 2024-10-01
 - [Jonas] Yeoman => Mark and Thomas could you have a look?
 - [Jonas] [Roadmap for Q4/2024](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap) added, please have a look and refine
