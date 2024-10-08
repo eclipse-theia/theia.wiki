@@ -10,6 +10,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Investigate / Get rid of dependency warnings see [this discussion](https://github.com/eclipse-theia/theia/discussions/14243)
 - [Thomas] Theia plugin yeoman generator: do we still want this and if not, how to lay it to rest?
 - [Thomas] Theia IDE installer, what are our needs? AppImage does not work OOTB.
+- [Stefan] Update on browser-only file system
+- [Stefan] Update on Lumino migration
 
 # 2024-10-01
 - [Jonas] Yeoman => Mark and Thomas could you have a look?
