@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-10-15
+- [Jonas] Theia IDE is now available on Snap! see https://github.com/eclipse-theia/theia-ide-snap
+
 # 2024-10-08
 - [Jonas] Investigate / Get rid of dependency warnings see [this discussion](https://github.com/eclipse-theia/theia/discussions/14243)
 - [Thomas] Theia plugin yeoman generator: do we still want this and if not, how to lay it to rest?
