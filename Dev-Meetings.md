@@ -244,3 +244,5 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Who has npm access? Who wants / needs?
 - [Jonas] Theia IDE published!
 - [Jonas] Theia IDE release process / Update Channels
+
+https://docs.google.com/presentation/d/e/2PACX-1vRx66RkkEwhf6od6IALW0PVM1VDogXi2YfSe7BCwwHEvHpzd2wVdslYFefzZpcrB739ri6Sc-3sFkHg/pub?start=true&loop=true&delayms=3000
