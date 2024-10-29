@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Reminder: NPM switch is upcoming
 - [Jonas] Mark: Please review Yeoman Template
 - [Jonas] Reminder: We will set up a dependency update process after the release and distribute tasks
+- [Jonas] Please help with triaging (and fixing) new bug reports
 
 # 2024-10-22
 - [Jonas] Almost everybody is at OCX
