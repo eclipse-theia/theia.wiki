@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2024-11-05
 
 - [Jonas] The Theia release in December is proposed for 16th.
+- [Thomas] Trouble in npm land: https://github.com/eclipse-theia/theia/issues/13948#issuecomment-2456773953
 
 # 2024-10-29
 
