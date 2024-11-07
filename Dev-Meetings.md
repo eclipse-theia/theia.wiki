@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-11-12
+
+- [Mark] PR for adding esbuild support is ready. See [#14414](https://github.com/eclipse-theia/theia/pull/14414).
+
 # 2024-11-05
 
 - [Jonas] The Theia release in December is proposed for 16th.
