@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2024-11-12
 
+- [Matthew] Local AI in Theia IDE: https://www.youtube.com/watch?v=2KWtuDbXoI8
 - [Mark] PR for adding esbuild support is ready. See [#14414](https://github.com/eclipse-theia/theia/pull/14414).
 - [Stefan] Inversify issues. [Symptom](https://github.com/eclipse-theia/theia/issues/14431) and [fix](https://github.com/eclipse-theia/theia/pull/14435).
 
