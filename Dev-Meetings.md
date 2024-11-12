@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2024-11-12
 
 - [Mark] PR for adding esbuild support is ready. See [#14414](https://github.com/eclipse-theia/theia/pull/14414).
+- [Stefan] Inversify issues
 
 # 2024-11-05
 
