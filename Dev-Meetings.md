@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-11-19
+
+- [Simon] Who should add logs to the changelog? (PR vs Release)
+
 # 2024-11-12
 
 - [Matthew] Local AI in Theia IDE: https://www.youtube.com/watch?v=2KWtuDbXoI8
