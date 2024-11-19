@@ -9,7 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2024-11-19
 
 - [Simon] Who should add logs to the changelog? (PR vs Release)
-- [Thomas] Draf [PR](https://github.com/eclipse-theia/theia/pull/14481) for npm-based build. Feedback wanted!
+- [Thomas] Draft [PR](https://github.com/eclipse-theia/theia/pull/14481) for npm-based build. Feedback wanted!
 
 # 2024-11-12
 
