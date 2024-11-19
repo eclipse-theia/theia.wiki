@@ -10,6 +10,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 - [Simon] Who should add logs to the changelog? (PR vs Release)
 - [Thomas] Draft [PR](https://github.com/eclipse-theia/theia/pull/14481) for npm-based build. Feedback wanted!
+- [Jonas] ScanOSS for the Theia IDE
+- [Jonas] Move Theia Platform website to sub page?
 
 # 2024-11-12
 
