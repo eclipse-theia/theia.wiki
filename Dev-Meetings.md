@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-12-03
+- [Jonas] I cannot make it today, Mark or Thomas, please take over! :-)
+
 # 2024-11-19
 
 - [Simon] Who should add logs to the changelog? (PR vs Release)
