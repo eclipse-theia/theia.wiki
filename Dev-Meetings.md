@@ -9,6 +9,10 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2024-12-03
 - [Jonas] I cannot make it today, Mark or Thomas, please take over! :-)
 
+# 2024-11-26
+- [Jonas] Upgrade dependencies: We should spend priority on this!
+- [Jonas] Website split: https://github.com/eclipse-theia/theia-website/pull/659
+
 # 2024-11-19
 
 - [Simon] Who should add logs to the changelog? (PR vs Release)
