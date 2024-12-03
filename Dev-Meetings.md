@@ -7,7 +7,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2024-12-03
-- [Jonas] I cannot make it today, Mark or Thomas, please take over! :-)
+- [Thomas] 1.55.1 Patch release (File watcher upgrade)
 
 # 2024-11-26
 - [Thomas] File watching issues
