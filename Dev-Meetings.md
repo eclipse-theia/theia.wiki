@@ -6,6 +6,11 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-12-10
+
+- [Mark] Updated builtins to 1.95.3. See [pull request](https://github.com/eclipse-theia/theia/pull/14606).
+- [Mark] Noticed that publishing builtins is *very* error-prone. Performing a refactoring of the GitHub Actions on [the builtins repo](https://github.com/eclipse-theia/vscode-builtin-extensions).
+
 # 2024-12-03
 - [Thomas] 1.55.1 Patch release (File watcher upgrade)
 
