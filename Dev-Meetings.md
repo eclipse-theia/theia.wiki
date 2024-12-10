@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Mark] Noticed that publishing builtins is *very* error-prone. Performing a refactoring of the GitHub Actions on [the builtins repo](https://github.com/eclipse-theia/vscode-builtin-extensions).
 - [Jonas] Status NPM migration
 - [Jonas] Upcoming MCP support
+- [Jonas]
 
 # 2024-12-03
 - [Thomas] 1.55.1 Patch release (File watcher upgrade)
