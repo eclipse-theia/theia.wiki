@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2024-12-24 and 2024-12-30: No meeting!
+
+# 2024-12-17
+
 # 2024-12-10
 
 - [Mark] Updated builtins to 1.95.3. See [pull request](https://github.com/eclipse-theia/theia/pull/14606).
