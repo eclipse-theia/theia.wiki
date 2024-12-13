@@ -10,6 +10,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2024-12-17
 
+- [Mark] We should clarify on our website that Theia is not a fork of VS Code :)
+
 # 2024-12-10
 
 - [Mark] Updated builtins to 1.95.3. See [pull request](https://github.com/eclipse-theia/theia/pull/14606).
