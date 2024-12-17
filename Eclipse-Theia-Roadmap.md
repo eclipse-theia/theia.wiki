@@ -5,8 +5,8 @@
 |:----------------:| ------------------------------------------|----------|
 |:running:         |Migrate to NPM|@EclipseSource @StMicroelectronics|
 |:running:         |Migrate to Lumino|@EclipseSource @StMicroelectronics|
-|:running:         |Theia AI support - improvements|@EclipseSource|
-|:running:         |Theia IDE - experimental AI support|@EclipseSource|
+|:running:         |Theia AI support - GA release|@EclipseSource|
+|:running:         |Theia IDE - AI features - beta release |@EclipseSource|
 |:running:         |Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
 |:running:         |Community Release|@STMicroelectronics,@EclipseSource|
 |:running:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource, @Arm |
