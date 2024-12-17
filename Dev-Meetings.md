@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2024-12-17
 
 - [Mark] We should clarify on our website that Theia is not a fork of VS Code :)
+- [Jonas] Please check / augment the [roadmap](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 
 # 2024-12-10
 
