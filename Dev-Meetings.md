@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-01-07
 - [Thomas] EditorConfig plugin: shall we remove it?
 - [Stefan] Consensus on backport strategy. See [#14652](https://github.com/eclipse-theia/theia/issues/14652) for context.
+- [Stefan] Current state [Lumino migration](https://github.com/eclipse-theia/theia/pull/14320).
 
 # 2024-12-24 and 2024-12-31: No meeting!
 
