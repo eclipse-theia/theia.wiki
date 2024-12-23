@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-01-07
+- [Thomas] EditorConfig plugin: shall we remove it?
+
 # 2024-12-24 and 2024-12-31: No meeting!
 
 # 2024-12-17
