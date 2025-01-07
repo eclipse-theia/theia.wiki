@@ -13,6 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Rémi] Monaco update for 1.58?
 - [Thomas] State of the npm switch (https://github.com/eclipse-theia/theia/pull/14481)
 - [Simon] Input on global vs workspace layout wanted. See [#14577](https://github.com/eclipse-theia/theia/issues/14577)
+- [Jonas] Theia AI release strategy
 
 # 2024-12-24 and 2024-12-31: No meeting!
 
