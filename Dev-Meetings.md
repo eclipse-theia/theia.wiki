@@ -5,7 +5,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
-# 2025-01-07
+# 2025-01-14
 - [Thomas] What do we think about parameter objects? When does it make sense?
 
 # 2025-01-07
