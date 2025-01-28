@@ -5,6 +5,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+
+# 2025-01-21
+- [Jonas] Demo of Theia Coder
+
 # 2025-01-21
 - [Thomas] Progress of Monaco update: [#14726](https://github.com/eclipse-theia/theia/issues/14726) To ESM or not to ESM?
 
