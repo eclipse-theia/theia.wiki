@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-02-04
 - [Thomas] "npm ci" vs "npm install". What to use (see https://github.com/eclipse-theia/theia/issues/14804)
 - [Thomas] How to handle "ESM-only" modules, e.g. @modelcontextprotocol/sdk
+- [Jonas] Theia IDE / Theia release => current state
 
 # 2025-01-21
 - [Jonas] Demo of Theia Coder
