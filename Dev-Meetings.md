@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Rémi] Patch release for 1.58? (https://github.com/eclipse-theia/theia-ide/issues/462)
 - [Matthew] Any recommendation on what to evaluate next with respect to local llm code assistants? e.g. new models? new queries? other?
 - [Jonas] Theia IDE very slow on (some) macs? https://github.com/eclipse-theia/theia-ide/issues/461
+- [Jonas] Next release: Theia AI => GA, Theia IDE AI => alpha. So we would kindly ask the community to focus on stability!
 
 # 2025-02-04
 - [Thomas] "npm ci" vs "npm install". What to use (see https://github.com/eclipse-theia/theia/issues/14804)
