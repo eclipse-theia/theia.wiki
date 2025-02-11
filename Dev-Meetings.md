@@ -10,7 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Next release: Theia AI => GA, Theia IDE AI => alpha. So we would kindly ask the community to focus on stability!
 - [Thomas] Let's introduce the concept of "active element" instead of relying on focus for action enablement [#14879](https://github.com/eclipse-theia/theia/issues/14879)
 - [Rémi] Patch release for 1.58? (https://github.com/eclipse-theia/theia-ide/issues/462)
-- [Matthew] Any recommendation on what to evaluate next with respect to local llm code assistants? e.g. new models? new queries? other?
+- [Matthew] Any recommendation on what to evaluate next with respect to local llm code assistants? e.g. new models? new queries? other? see [here](https://github.com/eclipse-theia/theia/discussions/14824)
 - [Jonas] Theia IDE very slow on (some) macs? https://github.com/eclipse-theia/theia-ide/issues/461
 
 # 2025-02-04
