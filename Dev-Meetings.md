@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Thomas] Let's introduce the concept of "active element" instead of relying on focus for action enablement [#14879](https://github.com/eclipse-theia/theia/issues/14879)
 - [Rémi] Patch release for 1.58? (https://github.com/eclipse-theia/theia-ide/issues/462)
 - [Matthew] Any recommendation on what to evaluate next with respect to local llm code assistants? e.g. new models? new queries? other? see [here](https://github.com/eclipse-theia/theia/discussions/14824)
+[StarCoder](https://eclipsesource.com/blogs/2025/01/21/using-starcode-for-ai-code-completion-in-theia-ide/)
 - [Jonas] Theia IDE very slow on (some) macs? https://github.com/eclipse-theia/theia-ide/issues/461
 
 # 2025-02-04
