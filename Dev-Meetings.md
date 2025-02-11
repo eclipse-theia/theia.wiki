@@ -6,6 +6,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-02-11
+- [Jonas] Focus on stability in 1.59 due to Theia AI leaving beta?
 - [Thomas] Let's introduce the concept of "active element" instead of relying on focus for action enablement [#14879](https://github.com/eclipse-theia/theia/issues/14879)
 - [Rémi] Patch release for 1.58? (https://github.com/eclipse-theia/theia-ide/issues/462)
 
