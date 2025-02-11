@@ -7,6 +7,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-02-11
 - [Thomas] Let's introduce the concept of "active element" instead of relying on focus for action enablement [#14879](https://github.com/eclipse-theia/theia/issues/14879)
+- [Rémi] Patch release for 1.58? (https://github.com/eclipse-theia/theia-ide/issues/462)
 
 # 2025-02-04
 - [Thomas] "npm ci" vs "npm install". What to use (see https://github.com/eclipse-theia/theia/issues/14804)
