@@ -5,6 +5,11 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+
+# 2025-02-18
+- [Thomas]: state patch release
+- [Jonas]: Pre-pre-release ( :-) )
+
 # 2025-02-11
 - [Jonas] Focus on stability in 1.59 due to Theia AI leaving beta?
 - [Jonas] Next release: Theia AI => GA, Theia IDE AI => alpha. So we would kindly ask the community to focus on stability!
