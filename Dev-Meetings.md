@@ -5,6 +5,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
+# 2025-02-25
+- [Thomas] Issues for 1.59? [#14998](https://github.com/eclipse-theia/theia/issues/14998)
+- [Thomas] Build failures on ubuntu22/node22
 
 # 2025-02-18
 - [Thomas]: state patch release
