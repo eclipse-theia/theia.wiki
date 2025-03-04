@@ -8,7 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-03-04
 - [Stefan] Lumino migration state and next steps
-- [Thomas] 1.57 patch release, see https://github.com/eclipse-theia/theia/issues/15076
+- [Thomas] 1.58 patch release, see https://github.com/eclipse-theia/theia/issues/15076
 
 # 2025-02-25
 - [Thomas] Issues for 1.59? [#14998](https://github.com/eclipse-theia/theia/issues/14998)
