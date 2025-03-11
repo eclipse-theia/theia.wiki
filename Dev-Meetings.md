@@ -5,7 +5,8 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
-
+# 2025-03-11
+- [Thomas] Stop writing code! (too many open PR's).
 # 2025-03-04
 - [Stefan] Lumino migration state and next steps
 - [Thomas] 1.58 patch release, see https://github.com/eclipse-theia/theia/issues/15076
