@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Jonas] Update [Roadmap](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 - [Simon] Input for z-index guide wanted [#15214](https://github.com/eclipse-theia/theia/issues/15214)
 - [Matthew] A little time for the article
+- [Jonas] Dedicated Theia AI page upcoming
 # 2025-03-11
 - [Thomas] Stop writing code! (too many open PR's).
 # 2025-03-04
