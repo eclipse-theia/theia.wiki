@@ -16,7 +16,7 @@
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:heavy_check_mark:         |Migrate to NPM|@EclipseSource @StMicroelectronics|
-|:running:         |Migrate to Lumino|@EclipseSource @StMicroelectronics|
+|:heavy_check_mark:         |Migrate to Lumino|@EclipseSource @StMicroelectronics|
 |:heavy_check_mark:         |Theia AI support - GA release|@EclipseSource|
 |:heavy_check_mark:         |Theia IDE - AI features - alpha release |@EclipseSource|
 |:heavy_check_mark:         |Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
