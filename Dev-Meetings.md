@@ -7,6 +7,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-03-18
 - [Rémi] Pre-release 1.60 - https://github.com/eclipse-theia/theia/issues/15216
+- [Jonas] Update [Roadmap](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
 # 2025-03-11
 - [Thomas] Stop writing code! (too many open PR's).
 # 2025-03-04
