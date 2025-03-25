@@ -6,7 +6,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-03-25
-- [thomas] State of the release: https://github.com/eclipse-theia/theia/issues/15216
+- [Thomas] State of the release: https://github.com/eclipse-theia/theia/issues/15216
 
 # 2025-03-18
 - [Rémi] Pre-release 1.60 - https://github.com/eclipse-theia/theia/issues/15216
