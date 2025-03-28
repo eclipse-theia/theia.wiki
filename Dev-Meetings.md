@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-04-01
 - [Stefan] Logger guidelines: Proposal to use named loggers "everywhere"
+- [Jonas] [Set up a chat channel](https://github.com/eclipse-theia/theia/discussions/15317)
 
 # 2025-03-25
 - [Thomas] State of the release: https://github.com/eclipse-theia/theia/issues/15216
