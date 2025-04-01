@@ -7,7 +7,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-04-01
-- [Stefan] Logger guidelines: Proposal to use named loggers "everywhere"
+- [Stefan] Logger guidelines: Proposal to use named loggers "everywhere". See https://github.com/eclipse-theia/theia/pull/15359
 - [Jonas] [Set up a chat channel](https://github.com/eclipse-theia/theia/discussions/15317)
 - [Thomas] Release current state and timeline
 
