@@ -8,7 +8,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-04-08
 - [Rémi] Backports on release 1.60 : https://github.com/eclipse-theia/theia/issues/15419 
-- [Rémi] Backports on latest community 1.58.5:  https://github.com/eclipse-theia/theia/issues/15213 
+- [Rémi] Backports on latest community 1.58.5:  https://github.com/eclipse-theia/theia/issues/15213
+- [Jonàs] Remove Git extension from release!
 
 # 2025-04-01
 - [Stefan] Logger guidelines: Proposal to use named loggers "everywhere". See [#15359](https://github.com/eclipse-theia/theia/pull/15359)
