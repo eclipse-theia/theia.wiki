@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-4-15
 - [Jonas] 1.60.2 Hotfix release on-going
+- [Jonas] Heads-up: release already next week, candidate for next community release
 
 # 2025-04-08
 - [Rémi] Backports on release 1.60 : https://github.com/eclipse-theia/theia/issues/15419 
