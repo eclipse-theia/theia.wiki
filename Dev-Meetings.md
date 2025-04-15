@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-4-15
+- [Jonas] 1.60.2 Hotfix release on-going
+
 # 2025-04-08
 - [Rémi] Backports on release 1.60 : https://github.com/eclipse-theia/theia/issues/15419 
 - [Rémi] Backports on latest community 1.58.5:  https://github.com/eclipse-theia/theia/issues/15213
