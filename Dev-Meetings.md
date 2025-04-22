@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-4-22
+- [Remi] 1.61.0 endgame issue: https://github.com/eclipse-theia/theia/issues/15494
+
 # 2025-4-15
 - [Jonas] 1.60.2 Hotfix release on-going
 - [Jonas] Heads-up: release already next week, candidate for next community release
