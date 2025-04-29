@@ -7,7 +7,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-4-29
-- [Remi] Tools to evaluate dependencies usage?
+- [Remi] Tools to evaluate dependencies usage? https://github.com/eclipse-theia/theia/issues/15531
 
 # 2025-4-22
 - [Remi] 1.61.0 endgame issue: https://github.com/eclipse-theia/theia/issues/15494
