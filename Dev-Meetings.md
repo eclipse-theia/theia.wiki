@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-5-06
+- [Jonas]: Jonas OOO May 13th and 20th
+
 # 2025-4-29
 - [Remi] Tools to evaluate dependencies usage? https://github.com/eclipse-theia/theia/issues/15531
 - [Rémi] Release 1.61 https://github.com/eclipse-theia/theia/discussions/15529
