@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-5-13
+- 1.62.0 scheduled one day earlier, on May 28th, due to a public holiday.
+
 # 2025-5-06
 - [Jonas]: Jonas OOO May 13th and 20th
 - [Jonas] Status 1.61 Release
