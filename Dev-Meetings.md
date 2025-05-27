@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Rémi] Patch release 1.61.1 - https://github.com/eclipse-theia/theia/issues/15645
 - [Stefan] Help adopters with common build issues (e.g. duplicated extensions) during `theia build`
 - [Simon] Electron version update/process for updating (major) dependencies
+- [Mark] Remote WSL feature merge today
 
 # 2025-5-20
 - [Stefan] Make user preferences available in backend?
