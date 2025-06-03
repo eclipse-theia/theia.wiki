@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-06-10
+
+- [Mark] VSCode now supports ESM-only plugins. We should follow-up, or will lose support for those plugins.
+
 # 2025-06-03
 
 - Light attendance due to EclipseSource's Hackerthon. No topics.
