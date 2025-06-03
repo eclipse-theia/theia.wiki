@@ -10,33 +10,33 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 - Light attendance due to EclipseSource's Hackerthon. No topics.
 
-# 2025-5-27
+# 2025-05-27
 - [Rémi] Patch release 1.61.1 - https://github.com/eclipse-theia/theia/issues/15645
 - [Stefan] Help adopters with common build issues (e.g. duplicated extensions) during `theia build`
   - Created [#15660](https://github.com/eclipse-theia/theia/issues/15660)
 - [Simon] Electron version update/process for updating (major) dependencies
 - [Mark] Remote WSL feature merge today
 
-# 2025-5-20
+# 2025-05-20
 - [Stefan] Make user preferences available in backend?
   - Created [#15635](https://github.com/eclipse-theia/theia/issues/15635)
 
-# 2025-5-13
+# 2025-05-13
 - [Thomas] 1.61.0 IDE release planned for tomorrow
 - 1.62.0 scheduled one day earlier, on May 28th, due to a public holiday.
 
-# 2025-5-06
+# 2025-05-06
 - [Jonas]: Jonas OOO May 13th and 20th
 - [Jonas] Status 1.61 Release
 
-# 2025-4-29
+# 2025-04-29
 - [Remi] Tools to evaluate dependencies usage? https://github.com/eclipse-theia/theia/issues/15531
 - [Rémi] Release 1.61 https://github.com/eclipse-theia/theia/discussions/15529
 
 # 2025-4-22
 - [Remi] 1.61.0 endgame issue: https://github.com/eclipse-theia/theia/issues/15494
 
-# 2025-4-15
+# 2025-04-15
 - [Jonas] 1.60.2 Hotfix release on-going
 - [Jonas] Heads-up: release already next week, candidate for next community release
 - [Jonas] Let's decide in the beginning of a release cycle when to do the next release for now
