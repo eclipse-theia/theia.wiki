@@ -6,6 +6,8 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-06-03
+
 # 2025-5-27
 - [Rémi] Patch release 1.61.1 - https://github.com/eclipse-theia/theia/issues/15645
 - [Stefan] Help adopters with common build issues (e.g. duplicated extensions) during `theia build`
