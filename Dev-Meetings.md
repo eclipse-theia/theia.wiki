@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-06-17
 
 - [Mark] VSCode now supports ESM-only plugins. We should follow-up, or will lose support for those plugins.
+- [Jonas]: Lots of open PRs, please spare some time for reviews
 
 # 2025-06-03
 
