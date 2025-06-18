@@ -6,6 +6,8 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+- [Thomas] Drop support for Node 18 [#15857](https://github.com/eclipse-theia/theia/issues/15857]
+ 
 # 2025-06-17
 
 - [Mark] VSCode now supports ESM-only plugins. We should follow-up, or will lose support for those plugins.
