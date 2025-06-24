@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-06-24
 
 - [Thomas] Drop support for Node 18 [#15857](https://github.com/eclipse-theia/theia/issues/15857]
+- [Thomas] Design issues for https://github.com/eclipse-theia/theia/issues/15635. How to proceed?
  
 # 2025-06-17
 
