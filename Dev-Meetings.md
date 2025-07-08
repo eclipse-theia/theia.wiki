@@ -6,6 +6,8 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-07-08
+
 # 2025-07-01
 - [Stefan] Theia AI UI fragments in adopter tools when only plugin support is included [#15927](https://github.com/eclipse-theia/theia/issues/15927)
 
