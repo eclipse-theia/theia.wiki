@@ -8,6 +8,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-07-08
 
+- [Mark] Summer vacations have started - light attendance, no topics.
+
 # 2025-07-01
 - [Stefan] Theia AI UI fragments in adopter tools when only plugin support is included [#15927](https://github.com/eclipse-theia/theia/issues/15927)
 
