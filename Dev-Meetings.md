@@ -8,6 +8,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-07-22
 
+- [Mark] https://github.com/eclipse-theia/theia/discussions/16001
+
 # 2025-07-15
 - [Stefan] Process for critical issues with new Theia IDE releases (Motivation [#15981](https://github.com/eclipse-theia/theia/issues/15981))
 - [Jonas] OOO next week
