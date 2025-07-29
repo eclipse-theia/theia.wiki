@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-07-29
+- [Jonas] Release this Thursday, community release candidate
+
 # 2025-07-22
 
 - [Mark] https://github.com/eclipse-theia/theia/discussions/16001
