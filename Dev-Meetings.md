@@ -7,7 +7,7 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-08-05
-- [Stefan] Weird community activities
+- [Stefan] Community activities
 
 # 2025-07-29
 - [Jonas] Release this Thursday, community release candidate
