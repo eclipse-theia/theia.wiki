@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-08-12
 - [Jonas] Maybe skip August release
+- [Jonas] Jonas is ooo for the next two weeks
 
 # 2025-08-05
 - [Stefan] Community activities
