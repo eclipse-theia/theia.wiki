@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-08-19
+
+*Light attendance, due to summer vacations. No topics*
+
 # 2025-08-12
 - [Jonas] Maybe skip August release
 - [Jonas] Jonas is ooo for the next two weeks
