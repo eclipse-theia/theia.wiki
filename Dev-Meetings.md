@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-09-09
 
 - [Stefan] How to handle niche dependencies
+  - Decision: manually verify dependency, pin version, prevent automatic updates via CI until reevaluation
 
 # 2025-09-02
 
