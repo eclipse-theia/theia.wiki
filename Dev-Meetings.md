@@ -9,7 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-09-23
 
 - [Jonas]: Please contribute/update [roadmap](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap)
-- [Stefan]: Dependency updates (npm supply chain attacks)
+- [Stefan]: npm supply chain attacks (dependencies, publishing etc.)
 
 # 2025-09-09
 
