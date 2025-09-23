@@ -14,6 +14,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - publishing permissions
   - provenance attestation
 - [Nina]: planning to update built-in extensions to 1.104.0 (from 1.95.3) for upcoming release, to ensure test phase for next CR (see https://github.com/eclipse-theia/vscode-builtin-extensions/pull/138)
+- [Nina]: upcoming release 1.65.x planned for Thursday September 25, 2025
 
 # 2025-09-09
 
