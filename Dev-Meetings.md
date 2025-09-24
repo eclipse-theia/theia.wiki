@@ -13,7 +13,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - when and how to upgrade dependencies
   - publishing permissions
   - provenance attestation
+    - Update: opened a ticket to ensure this for regular releases: https://github.com/eclipse-theia/theia/issues/16314
 - [Nina]: planning to update built-in extensions to 1.104.0 (from 1.95.3) for upcoming release, to ensure test phase for next CR (see https://github.com/eclipse-theia/vscode-builtin-extensions/pull/138)
+  - Update: The extension update is not included in the upcoming release because I underestimated the time required for license reviews and the publishing process. This is now clear, and it should not be an issue for the planned future regular updates (quarterly, after each CR).
 - [Nina]: upcoming release 1.65.x planned for Thursday September 25, 2025: https://github.com/eclipse-theia/theia/issues/16293
 
 # 2025-09-09
