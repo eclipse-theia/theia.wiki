@@ -8,9 +8,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-09-30
 
-- [Nina]: Release updates 1.64.x and 1.64.x
-  - 1.64.2: https://github.com/eclipse-theia/theia/issues/15947
-  - 1.65.1: https://github.com/eclipse-theia/theia/issues/16343
+- [Nina]: Release updates 1.64.x (CR) and 1.64.x
+  - [1.64.2 endgame plan](https://github.com/eclipse-theia/theia/issues/15947)
+  - [1.65.1 endgame plan](https://github.com/eclipse-theia/theia/issues/16343)
 
 # 2025-09-23
 
