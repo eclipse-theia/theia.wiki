@@ -9,7 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-09-30
 
 - [Nina]: Release updates 1.64.x (CR) and 1.65.x
-  - [1.64.2 endgame plan](https://github.com/eclipse-theia/theia/issues/15947)
+  - [1.64.2 endgame plan](https://github.com/eclipse-theia/theia/issues/16345)
   - [1.65.1 endgame plan](https://github.com/eclipse-theia/theia/issues/16343)
   - [Theia IDE 1.65.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/16336)
 
