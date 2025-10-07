@@ -13,6 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - [Theia IDE 1.65.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/16336)
   - updated built-in extensions to 1.104.0 - publishing to open-vsx is missing due to invalid access token
     - Can someone help out here? (see also https://github.com/eclipse-theia/vscode-builtin-extensions/issues/139)
+- [Simon] Flatpak build? How do we decide what to support? ([#360](https://github.com/eclipse-theia/theia-ide/issues/360) & [#527](https://github.com/eclipse-theia/theia-ide/issues/527))
 
 # 2025-09-30
 
