@@ -6,6 +6,13 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-10-07
+
+- [Nina]: Release update 1.65.1
+  - [Theia IDE 1.65.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/16336)
+- [Nina]: updated built-in extensions to 1.104.0 - publishing to open-vsx is missing due to invalid access token
+  - Can someone help out here? (see also https://github.com/eclipse-theia/vscode-builtin-extensions/issues/139)
+
 # 2025-09-30
 
 - [Nina]: Release updates 1.64.x (CR) and 1.65.x
