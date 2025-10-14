@@ -17,6 +17,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
      - Strategy to generate TypeDoc was updated due to project size
      - see [PR](https://eclipse-theia.github.io/theia/docs/next/index.html) for details
 - [Mark] Changes in [npm token management](https://github.blog/changelog/2025-09-29-strengthening-npm-security-important-changes-to-authentication-and-token-management/), see also [my comment here](https://github.com/eclipse-theia/theia/pull/16433#discussion_r2429070251).
+  - Does anyone know how this works with newly published packages? Do we need to publish a dummy-package beforehand?
 
 # 2025-10-07
 
