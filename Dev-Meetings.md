@@ -16,6 +16,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
    - [Theia API Documentation](https://eclipse-theia.github.io/theia/docs/next/index.html) updated (TypeDoc)
      - Strategy to generate TypeDoc was updated due to project size
      - see [PR](https://eclipse-theia.github.io/theia/docs/next/index.html) for details
+- [Mark] Changes in [npm token management](https://github.blog/changelog/2025-09-29-strengthening-npm-security-important-changes-to-authentication-and-token-management/), see also [my comment here](https://github.com/eclipse-theia/theia/pull/16433#discussion_r2429070251).
 
 # 2025-10-07
 
