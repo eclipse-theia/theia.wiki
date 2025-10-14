@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-10-14
 
+- [Matthew] Code Review by AI https://github.com/EuphoricRPG/euphoric/pull/19
 - [Nina]
   - Release updates
      - [Theia IDE 1.65.100 promoted to stable](https://github.com/eclipse-theia/theia/discussions/16336)
