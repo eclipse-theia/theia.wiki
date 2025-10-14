@@ -6,6 +6,17 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-10-14
+
+- [Nina]
+  - Release updates
+     - [Theia IDE 1.65.100 promoted to stable](https://github.com/eclipse-theia/theia/discussions/16336)
+     - [Patch 1.65.2](https://github.com/eclipse-theia/theia/issues/16405) planned for today
+     - [Patches for CR 1.64.x](https://github.com/eclipse-theia/theia/discussions/16084) published
+   - [Theia API Documentation](https://eclipse-theia.github.io/theia/docs/next/index.html) updated (TypeDoc)
+     - Strategy to generate TypeDoc was updated due to project size
+     - see [PR](https://eclipse-theia.github.io/theia/docs/next/index.html) for details
+
 # 2025-10-07
 
 - [Nina]
