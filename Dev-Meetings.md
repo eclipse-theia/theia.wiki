@@ -11,7 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Nina]
   - Release updates
      - [Theia IDE 1.65.100 promoted to stable](https://github.com/eclipse-theia/theia/discussions/16336)
-     - [Patch 1.65.2](https://github.com/eclipse-theia/theia/issues/16405) planned for today
+     - [Patch 1.65.2](https://github.com/eclipse-theia/theia/issues/16405) planned for this week
      - [Patches for CR 1.64.x](https://github.com/eclipse-theia/theia/discussions/16084) published
    - [Theia API Documentation](https://eclipse-theia.github.io/theia/docs/next/index.html) updated (TypeDoc)
      - Strategy to generate TypeDoc was updated due to project size
