@@ -9,6 +9,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-10-21
 
 - [Nina]
+   - License check workflow
+     - Now runs only for dependency updates
+     - Added [details to the Review Checklist](https://github.com/eclipse-theia/theia/blob/master/doc/pull-requests.md#checklist-dependencies), i.e. running the license check in review mode locally when new dependencies are added. We also do this periodically after each release for general dependency upgrades, but it would be great to include it as part of PR review cycle as well.
    - l10n/localization:
      - Thanks to @pisv for the significant effort in localizing, especially all the AI-related packages (Reference: [pisv’s localization PRs](https://github.com/eclipse-theia/theia/pulls?q=is%3Apr+is%3Aclosed+author%3Apisv+Enhance+localization))
      - Reminder: Please follow the localization requirements from the [Coding Guidelines](https://github.com/eclipse-theia/theia/blob/master/doc/coding-guidelines.md#internationalizationlocalization)
