@@ -6,6 +6,10 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-10-28
+
+- [Stefan] Approach for localization of "rich" content
+
 # 2025-10-21
 
 - [Nina]
@@ -16,8 +20,6 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
      - Thanks to @pisv for the significant effort in localizing, especially all the AI-related packages (Reference: [pisv’s localization PRs](https://github.com/eclipse-theia/theia/pulls?q=is%3Apr+is%3Aclosed+author%3Apisv+Enhance+localization))
      - Reminder: Please follow the localization requirements from the [Coding Guidelines](https://github.com/eclipse-theia/theia/blob/master/doc/coding-guidelines.md#internationalizationlocalization)
      - Suggestion: add a bullet point to the [Review Checklist](https://github.com/eclipse-theia/theia/blob/master/doc/pull-requests.md#review-checklist) if no one objects; Edit: add to PR template as checkbox and create issue for an automatic detection of un-localized string with the GH Copilot (Stefan offered to take a look with low prio)
-- [Stefan] Rich localization approach
-
 
 # 2025-10-14
 
