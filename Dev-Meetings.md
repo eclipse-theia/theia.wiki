@@ -8,6 +8,11 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-11-04
 
+[Nina]: Release updates 1.66.x
+  - [Theia IDE 1.66.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/16531)
+  - [1.66.1 endgame plan](https://github.com/eclipse-theia/theia/issues/16533)
+
+
 # 2025-10-28
 
 - [Stefan] Approach for localization of "rich" content
