@@ -6,6 +6,9 @@ We have a backup session **every Wednesday at 5 PM CET** for more detailed discu
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-11-11
+- [Nina]: NPM token management: Existing classic tokens will be revoked on November 19, 2025
+
 # 2025-11-04
 
 [Nina]: Release updates 1.66.x
