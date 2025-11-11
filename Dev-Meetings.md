@@ -6,8 +6,10 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-11-11
-- [Nina]: NPM token management: Existing classic tokens will be revoked on November 19, 2025
-  - Has anyone looked into it yet? Otherwise we can do it this week.
+- [Nina]
+  - Release updates 1.66.x: [Theia IDE 1.66.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/16531) ongoing, promotion to stable expected tomorrow, Nov 12th
+  - NPM token management: Existing classic tokens will be revoked on November 19, 2025
+     - Has anyone looked into it yet? Otherwise we can do it this week.
 
 # 2025-11-04
 
