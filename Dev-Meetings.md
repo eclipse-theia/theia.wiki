@@ -5,6 +5,15 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-11-18
+- [Nina]
+  - Release 1.66.200 promoted to stable
+    - issues on Ubuntu with Wayland (graphical display server protocol), needs to be addressed on the long run as this becomes default
+  - Skip December Release? - Stretch 1.68.x Release to January 29, 2026
+  - NPM token management: Existing classic tokens will be revoked on December 9, 2025 (was extended)
+    - preparation work done, migration expected to finish this week
+    - In the course of this, I would like to update the Publish Access of the theia packages to the recommended `Require two-factor authentication and disallow tokens (recommended)` (currently it does not require 2FA). In case someone needs to publish manually, they need 2FA for their npm account from then on.
+
 # 2025-11-11
 - [Nina]
   - Release updates 1.66.x: [Theia IDE 1.66.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/16531) ongoing, promotion to stable expected tomorrow, Nov 12th (EOD)
