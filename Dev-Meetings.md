@@ -11,7 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - issues on Ubuntu with Wayland (graphical display server protocol), needs to be addressed on the long run as this becomes default
   - Skip December Release? - Stretch 1.68.x Release to January 29, 2026
   - NPM token management: Existing classic tokens will be revoked on December 9, 2025 (was extended)
-    - preparation work done, migration expected to finish this week
+    - preparation work done for trusted workflow with OIDC auth, migration expected to finish this week
     - In the course of this, I would like to update the Publish Access of the theia packages to the recommended `Require two-factor authentication and disallow tokens (recommended)` (currently it does not require 2FA). For manualy publishing, 2FA is then required for the npm account from then on (e.g. for initial publishing of new packages)
 
 # 2025-11-11
