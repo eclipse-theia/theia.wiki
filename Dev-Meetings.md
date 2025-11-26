@@ -6,8 +6,7 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-12-02
-- [Stefan]
-  - Auto delete branches on merge?
+- [Stefan] Auto delete branches on merge?
 
 # 2025-11-27
 - [Nina]
