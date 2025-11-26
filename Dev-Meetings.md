@@ -5,6 +5,10 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2025-12-02
+- [Stefan]
+  - Auto delete branches on merge?
+
 # 2025-11-27
 - [Nina]
   - Eclipse Theia v1.67.0 release is planned for this Thursday, 2025-11-27
