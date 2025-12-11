@@ -16,7 +16,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2025-12-02
 - [Stefan] Auto delete branches on merge?
-  - Decision: Yes, Nina will adapt configuration
+  - Decision: Yes, Nina will adapt configuration, Edit: settings have been applied
 - [Nina]
   - Eclipse Theia v1.67.0 release postponed to Wednesday, 2025-12-10
     - [Endgame Plan for 1.67.x](https://github.com/eclipse-theia/theia/issues/16643)
