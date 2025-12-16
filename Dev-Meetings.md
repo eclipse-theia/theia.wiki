@@ -8,6 +8,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2025-12-16
 - [Simon]
   - Flatpak publishing update
+- [Nina]
+  - Release updates 1.67.x: [Theia IDE 1.67.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/16741) ongoing, promotion to stable expected tomorrow, Dec 17th (EOD)
+  - Built-in extensions update
 
 # 2025-12-09
 - [Nina]
