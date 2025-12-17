@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Nina]
   - Release updates 1.67.x: [Theia IDE 1.67.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/16741) ongoing, promotion to stable expected tomorrow, Dec 17th (EOD)
   - Built-in extensions update
+    - Decision: Due to the vscode being claimed by Microsoft on open-vsx, we decided to temporarily publish the updated built-in extensions ourselves (e.g. via GH releases) and postpone the decision about the open-vsx case, to get the update done first.
 
 # 2025-12-09
 - [Nina]
