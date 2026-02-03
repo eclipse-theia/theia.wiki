@@ -8,6 +8,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2026-02-03
 - [Nina]
   - Release updates 1.68.x: [Theia IDE 1.68.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/16921) started
+  - Update on the Windows issues from last week:
+    - We decided to try to go back to the asar packaging for the Theia IDE product. (Details see https://github.com/eclipse-theia/theia-ide/pull/649 and https://github.com/eclipse-theia/theia-ide/pull/651). This was already done for the Preview 1.68.x - any feedback on that would be very welcome!
 
 # 2026-01-27
 
