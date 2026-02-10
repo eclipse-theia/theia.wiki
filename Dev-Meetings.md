@@ -5,6 +5,11 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-02-10
+- [Nina]
+  - Release updates 1.68.x: [Theia IDE 1.68.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/16921) ongoing, promotion to stable expected tomorrow, Feb 11th
+  - Windows Defender issue: resolved for the new version for now, Microsoft submission for detected file still pending (although current state says no malware detected) - relevant for older versions
+
 # 2026-02-03
 - [Nina]
   - Release updates 1.68.x: [Theia IDE 1.68.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/16921) started
