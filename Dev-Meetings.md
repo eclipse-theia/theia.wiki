@@ -5,6 +5,12 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-02-24
+- [Nina]
+  - Eclipse Theia v1.69.0 release scheduled for Thursday, 2026-02-24
+  - l10n/localization - we added a context to the DeepL calls to improve translation quality
+    - If you still find issues with certain translations starting with the new release, please let us know!
+
 # 2026-02-17
 - [Nina]
   - Release updates 1.68.x: Theia IDE promoted to stable last week, today another stable update to 1.68.201 due to a urgent fix for Mac users: https://github.com/eclipse-theia/theia/discussions/16921#discussioncomment-15832503
