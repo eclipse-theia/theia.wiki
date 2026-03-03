@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Electron update to 39.x requires Node 24
     - PR https://github.com/eclipse-theia/theia/pull/17079 (currently adds 24 to CI matrix, increases checks per PR by 3)
     - https://nodejs.org/en/about/previous-releases
+    - https://github.com/nodejs/release#release-schedule
     - End support for Node 20 already? EOL is 2026-04-30
 
 # 2026-02-24
