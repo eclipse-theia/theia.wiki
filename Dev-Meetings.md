@@ -13,6 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - https://nodejs.org/en/about/previous-releases
     - https://github.com/nodejs/release#release-schedule
     - End support for Node 20 already? EOL is 2026-04-30
+    - ==> Result: drop already with this PR, make it explicit in the changelog that node 20 was dropped
 
 # 2026-02-24
 - [Nina]
