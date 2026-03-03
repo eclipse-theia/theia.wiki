@@ -5,6 +5,14 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-03-03
+- [Nina]
+  - Release updates 1.69.x: [Theia IDE 1.69.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/17080) ongoing, promotion to stable expected Friday, Mar 3rd
+  - Electron update to 39.x requires Node 24
+    - PR https://github.com/eclipse-theia/theia/pull/17079 (currently adds 24 to CI matrix, increases checks per PR by 3)
+    - https://nodejs.org/en/about/previous-releases
+    - End support for Node 20 already? EOL is 2026-04-30
+
 # 2026-02-24
 - [Nina]
   - Eclipse Theia v1.69.0 release scheduled for Thursday, 2026-02-24
