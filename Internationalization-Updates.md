@@ -12,6 +12,8 @@ This file is a by-product of compiling vscode:
 
 The `nls.metadata.json` will appear in the `build/out-vscode` directory of the repository. Updating the file might lead to linting errors, as values used in the `nls.localizeByDefault` might no longer be valid. The repository contains linting rules that provide automatic fixes for minor changes in values used in `nls.localizeByDefault`. If values have been removed, then changing to `nls.localize` is recommended.
 
+👉 See also [doc/coding-guidelines.md#internationalizationlocalization](https://github.com/eclipse-theia/theia/blob/master/doc/coding-guidelines.md#internationalizationlocalization)
+
 ## Theia translations
 
 Everything that cannot be translated through language packs is translated by additional translation files that are bundled into the `@theia/core` package. We update these files before every release using a GitHub Action. This workflow can be triggered manually [here](https://github.com/eclipse-theia/theia/actions/workflows/translation.yml) and results in a pull request that commits all newly added translations to the repo.
