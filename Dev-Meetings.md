@@ -6,11 +6,17 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-03-10
-- Make reviewing and testing more prominent [Stefan]
-  - Reviewing takes considerable time and is not preserved as prominently as original authorship
-  - Suggestion: Use more git trailers, like in the Linux kernel, e.g. `Tested-by`, `Reviewed-by`, `Acked-by`, `Co-developed-by`, `Co-authored-by` (_Github/Gitlab special UI_)
-  - This could be partially automated
-  - Other ideas?
+- Growing number of Pull Requests to review [Stefan]
+  - Main issues:
+    - Reviewing takes considerable time
+    - Reviewing is much less "publicly" awarded compared to original authorship
+    - LLMs accelerate the mismatch between development time / review time.
+    - Reviewing some of the pull requests feels like LLM development
+  - Suggestions:
+    - Split reviewing into multiple aspects (high-level/architecture, code review, testing)
+    - Make reviewing more prominent, for example via git trailers, like in the Linux kernel, e.g. `Tested-by`, `Reviewed-by`, `Acked-by`, `Co-developed-by`, `Co-authored-by` (_Github/Gitlab special UI_).
+    - Allow "AI reviews" to catch/improve low-mid quality contributions before non-trivial "review time" is spent
+    - Other ideas?
 
 # 2026-03-03
 - [Nina]
