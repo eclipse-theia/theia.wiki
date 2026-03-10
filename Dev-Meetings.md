@@ -19,7 +19,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - Other ideas?
 - [nina]
   - Monaco uplift 1.108.x: reviews welcome https://github.com/eclipse-theia/theia/pull/17140
-     - Also built-in extension update to 1.108.x
+     - Also prepared built-in extension update to 1.108.x (pending IP review)
   - @theia/preview package deprecation https://github.com/eclipse-theia/theia/issues/17143
 
 # 2026-03-03
