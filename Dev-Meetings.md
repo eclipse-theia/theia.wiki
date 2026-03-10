@@ -17,7 +17,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - Make reviewing more prominent, for example via git trailers, like in the Linux kernel, e.g. `Tested-by`, `Reviewed-by`, `Acked-by`, `Co-developed-by`, `Co-authored-by` (_Github/Gitlab special UI_).
     - Allow "AI reviews" to catch/improve low-mid quality contributions before non-trivial "review time" is spent
     - Other ideas?
-- [nina]
+- [Nina]
   - Monaco uplift 1.108.x: reviews welcome https://github.com/eclipse-theia/theia/pull/17140
      - Also prepared built-in extension update to 1.108.x (pending IP review)
   - @theia/preview package deprecation https://github.com/eclipse-theia/theia/issues/17143
