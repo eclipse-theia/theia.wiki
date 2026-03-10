@@ -5,6 +5,13 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-03-10
+- Make reviewing more prominent [Stefan]
+  - Reviewing takes considerable time and is not preserved as prominently than original authorship
+  - Suggestion: Use more git trailers, like in the Linux kernel, e.g. `Tested-by`, `Reviewed-by`, `Acked-by`, `Co-developed-by`, `Co-authored-by` (_Github/Gitlab special UI_)
+  - This could be partially automated
+  - Other ideas?
+
 # 2026-03-03
 - [Nina]
   - Release updates 1.69.x: [Theia IDE 1.69.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/17080) ongoing, promotion to stable expected Friday, Mar 3rd
