@@ -5,6 +5,11 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-03-17
+- [Nina]
+  - Monaco uplift 1.108.x merged, please report if you find any issues.
+  - 3PP License check fails currently, as the jar cannot be download from the wrapper we are using, but it is already worked on https://github.com/eclipse-theia/theia/pull/17169
+
 # 2026-03-10
 - Growing number of Pull Requests to review [Stefan]
   - Main issues:
