@@ -5,6 +5,12 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+
+# 2026-03-24
+- [Nina]
+    - Eclipse Theia v1.70.0 release scheduled for Thursday, 2026-03-26
+    - [Endgame Plan for 1.70.x](https://github.com/eclipse-theia/theia/issues/17201)
+
 # 2026-03-17
 - [Nina]
   - Monaco uplift 1.108.x merged, please report if you find any issues.
