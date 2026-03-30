@@ -8,7 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2026-03-31
 - [Mark] Looked at bundling improvements:
   - Vite doesn't fit our usecase well and required too many workarounds
-  - I've updated the ESBuild PR. It should be ready for testing - I'll try to fix the CI failures
+  - I've updated the [ESBuild PR](https://github.com/eclipse-theia/theia/pull/14414). It should be ready for testing - I'll try to fix the CI failures
 
 # 2026-03-24
 - [Nina]
