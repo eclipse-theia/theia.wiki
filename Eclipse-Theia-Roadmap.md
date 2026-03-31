@@ -1,13 +1,26 @@
+# The Theia Roadmap for Q2/2026
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:running:         |[Theia AI support - Improvements](https://github.com/orgs/eclipse-theia/projects/4/views/2)|@EclipseSource|
+|:running:         |[Community Release](https://theia-ide.org/releases/)|@STMicroelectronics, @EclipseSource|
+|:running:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource |
+|:running:         |Update built-in extensions (quarterly)|@EclipseSource, @STMicroelectronics |
+|:running:         |Quarterly Monaco Uplift|@EclipseSource @STMicroelectronics|
+|:running:         |[Improve Eclipse Theia IDE](https://github.com/orgs/eclipse-theia/projects/4/views/1)|@Ericsson, @EclipseSource, @STMicroelectronics |
+|:running:         |[Monthly Eclipse Theia releases and dependency upgrades](https://github.com/eclipse-theia/theia/releases)|@EclipseSource|
+
 # The Theia Roadmap for Q1/2026
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
-|:running:         |Theia AI support - Improvements|@EclipseSource|
-|:running:         |Quarterly Monaco Uplift|@EclipseSource @StMicroelectronics|
-|:running:         |Community Release|@STMicroelectronics,@EclipseSource|
-|:running:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource, @Arm |
-|:running:         |[Improve Eclipse Theia IDE](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics  |
-|:running:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson, EclipseSource|
+|:heavy_check_mark:         |Theia AI support - Improvements|@EclipseSource|
+|:heavy_check_mark:         |Quarterly Monaco Uplift|@EclipseSource @STMicroelectronics|
+|:heavy_check_mark:         |Community Release|@STMicroelectronics, @EclipseSource|
+|:heavy_check_mark:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource |
+|:heavy_check_mark:         |Update built-in extensions (quarterly)|@EclipseSource, @STMicroelectronics |
+|:heavy_check_mark:         |[Improve Eclipse Theia IDE](https://github.com/eclipse-theia/theia-blueprint/milestone/5)|@Ericsson, EclipseSource, @STMicroelectronics |
+|:heavy_check_mark:         |[Monthly Eclipse Theia release and yarn upgrade](https://github.com/eclipse-theia/theia/)|@Ericsson, EclipseSource|
 
 # The Theia Roadmap for Q4/2025
 
