@@ -7,7 +7,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-03-31
 - [Nina]
-  - Release updates 1.70.x: [Theia IDE 1.70.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/17237) ongoing
+  - Release updates 1.70.x: [Theia IDE 1.70.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/17237) ongoing, patch release planned
   - [Roadmap for Q2/2026](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap) has been updated, please review and contribute or update if needed.
 - [Mark] Looked at bundling improvements:
   - Vite doesn't fit our usecase well and required too many workarounds
