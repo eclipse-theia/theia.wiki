@@ -5,6 +5,12 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-04-14
+- [Nina]
+  - Release updates 1.70.x:
+     - Patch releases [1.70.1](https://github.com/eclipse-theia/theia/releases/tag/v1.70.1) and [1.70.2](https://github.com/eclipse-theia/theia/releases/tag/v1.70.2) published last week
+     - [Theia IDE 1.70.200 promoted to stable](https://github.com/eclipse-theia/theia/discussions/17237) today
+
 # 2026-04-07
 - [Nina]
   - Release updates 1.70.x: [Patch release 1.70.1](https://github.com/eclipse-theia/theia/issues/17267) planned, ETA tomorrow, 2026-04-08
