@@ -6,7 +6,6 @@
 |:running:         |[Community Release](https://theia-ide.org/releases/)|@STMicroelectronics, @EclipseSource|
 |:running:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource |
 |:running:         |Update built-in extensions (quarterly)|@EclipseSource, @STMicroelectronics |
-|:running:         |Quarterly Monaco Uplift|@EclipseSource, @STMicroelectronics|
 |:running:         |[Improve Eclipse Theia IDE](https://github.com/orgs/eclipse-theia/projects/4/views/1)|@Ericsson, @EclipseSource, @STMicroelectronics |
 |:running:         |[Monthly Eclipse Theia releases and dependency upgrades](https://github.com/eclipse-theia/theia/releases)|@EclipseSource|
 
@@ -15,7 +14,7 @@
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:heavy_check_mark:         |Theia AI support - Improvements|@EclipseSource|
-|:heavy_check_mark:         |Quarterly Monaco Uplift|@EclipseSource, @STMicroelectronics|
+|:heavy_check_mark:         |Monaco Uplift (semiannual)|@EclipseSource, @STMicroelectronics|
 |:heavy_check_mark:         |Community Release|@STMicroelectronics, @EclipseSource|
 |:heavy_check_mark:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource |
 |:heavy_check_mark:         |Update built-in extensions (quarterly)|@EclipseSource, @STMicroelectronics |
