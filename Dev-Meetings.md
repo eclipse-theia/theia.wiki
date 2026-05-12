@@ -8,6 +8,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2026-05-12
 - [Nina]
   - Release updates 1.71.x:
+- [Stefan]
+  - Logging proposal (#15359)[https://github.com/eclipse-theia/theia/pull/15359] update: `[optional-purpose]package-name:class-name#optional-suffix`, e.g. `remote:BackendRemoteServiceImpl`
+  - Combined with a regex or wildcard (`*`) based logger configuration
 
 # 2026-05-05
 - [Nina]
