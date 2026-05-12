@@ -13,7 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Combined with a regex or wildcard (`*`) based logger configuration [#17466](https://github.com/eclipse-theia/theia/issues/17466)
   - Enforced via ESLint rule [#17468](https://github.com/eclipse-theia/theia/issues/17468)
 - [Colin]
-  - Connecting Disposable & Inversify lifecycles [#17450](https://github.com/eclipse-theia/theia/pull/17450) and [#17476](https://github.com/eclipse-theia/theia/issues/17476)
+  - Connecting Disposable & Inversify lifecycles [#17384](https://github.com/eclipse-theia/theia/pull/17384), [#17450](https://github.com/eclipse-theia/theia/pull/17450) and [#17476](https://github.com/eclipse-theia/theia/issues/17476)
 - [Matthew]: Support for MCP Apps (and sorry to Nina :-)
 
 # 2026-05-05
