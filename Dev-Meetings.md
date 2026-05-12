@@ -12,6 +12,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Logging proposal [#15359](https://github.com/eclipse-theia/theia/pull/15359) update: Name all loggers according to this scheme: `[optional-purpose]package-name:class-name#optional-suffix`, e.g. `remote:BackendRemoteServiceImpl`
   - Combined with a regex or wildcard (`*`) based logger configuration [#17466](https://github.com/eclipse-theia/theia/issues/17466)
   - Enforced via ESLint rule [#17468](https://github.com/eclipse-theia/theia/issues/17468)
+- [Colin]
+  - Connecting Disposable & Inversify lifecycles [#17450](https://github.com/eclipse-theia/theia/pull/17450)
 
 # 2026-05-05
 - [Nina]
