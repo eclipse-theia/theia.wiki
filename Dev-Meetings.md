@@ -15,8 +15,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
       - Concrete recent example: #17521 (adding tests for the code completion agent) and #17447 (white-labeling of the product name in AI features) each passed CI on their own branches, but together broke the code completion agent test on `master` and required a follow-up (#17527)
       - Queue check is intentionally lightweight (lint + build on single Ubuntu/Node, ~15-20 min). Full matrix already passed on the PR and isn't repeated, so per-PR cost is small
       - Requires an repo config change (via Otterdog, `allows_merge_queue: true` + status checks on `master`)
-      - I already drafted workflow + Otterdog changes a while back, but at the time it didn't seem important enough to push for.
-      - Just want to check if anyone is against it before moving forward
+      - I already drafted workflow + Otterdog changes a while back, but at the time it didn't seem too urgent enough to continue
 
 # 2026-05-19
 - [Nina]
