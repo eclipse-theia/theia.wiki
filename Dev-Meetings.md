@@ -10,7 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - Eclipse Theia v1.72.0 release scheduled for Thursday, 2026-05-28
       - [Endgame Plan for 1.72.x]()
     - Proposal: Merge queues
-      - GitHub [merge queues](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-y  our-repository/configuring-pull-request-merges/managing-a-merge-queue) re-run CI on each approved PR against the latest `master` (plus any earlier queued PRs) before merging, instead of trusting the PR's stale base. Today we only check merge conflicts, not build compatibility against current `master`
+      - GitHub [merge queues](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue) re-run CI on each approved PR against the latest `master` (plus any earlier queued PRs) before merging, instead of trusting the PR's stale base. Today we only check merge conflicts, not build compatibility against current `master`
       - Catches semantic conflicts where two PRs are green in isolation but break when combined, keeping `master` continuously green for everyone branching off it
       - Concrete recent example: #17521 (test) and #17447 (white-labeling) each passed CI on their own branches, but together broke the agent test on `master` and required follow-up #17527
       - Queue check is intentionally lightweight (lint + build on single Ubuntu/Node, ~15-20 min). Full matrix already passed on the PR and isn't repeated, so per-PR cost is small
