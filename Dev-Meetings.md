@@ -10,13 +10,13 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - Eclipse Theia v1.72.0 release scheduled for Thursday, 2026-05-28
       - [Endgame Plan for 1.72.x]()
     - Proposal: Merge queues
-      - GitHub [merge queues](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue) re-run CI on each approved PR against the latest `master` (plus any earlier queued PRs) before merging, instead of trusting the PR's stale base
-      - Catches semantic conflicts where two PRs are green in isolation but break when combined, keeping
-  `master` continuously green for everyone branching off it
-      - Concrete recent example: #17521 (test) and #17447 (product name white-labeling) each passed CI on their own
-  branches, but together broke a test on `master` as they were merged consecutively and hence required a follow-up #17527
-      - Trade-off: slower time-to-merge on busy days, since PRs land sequentially through the queue (and run CI checks again) but for our case I think this is acceptable.
-      - I already looked into this a while back and prepared something, but at the time it didn't seem too important to push for it.
+      - GitHub [merge queues](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-y  our-repository/configuring-pull-request-merges/managing-a-merge-queue) re-run CI on each approved PR against the latest `master` (plus any earlier queued PRs) before merging, instead of trusting the PR's stale base. Today we only check merge conflicts, not build compatibility against current `master`
+      - Catches semantic conflicts where two PRs are green in isolation but break when combined, keeping `master` continuously green for everyone branching off it
+      - Concrete recent example: #17521 (test) and #17447 (white-labeling) each passed CI on their own branches, but together broke the agent test on `master` and required follow-up #17527
+      - Queue check is intentionally lightweight (lint + build on single Ubuntu/Node, ~15-20 min). Full matrix already passed on the PR and isn't repeated, so per-PR cost is small
+      - Requires an repo config change (via Otterdog, `allows_merge_queue: true` + status checks on `master`); GitHub UI changes alone aren't enough for our repo
+      - I already drafted workflow + Otterdog changes a while back, but at the time it didn't seem important enough to push for.
+      - Just want to check if anyone is against it before moving forward
 
 # 2026-05-19
 - [Nina]
