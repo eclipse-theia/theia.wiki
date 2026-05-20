@@ -5,6 +5,19 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-05-26
+- [Nina]
+    - Eclipse Theia v1.72.0 release scheduled for Thursday, 2026-05-28
+      - [Endgame Plan for 1.72.x]()
+    - Merge queue proposal
+      - GitHub [merge queues](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue) re-run CI on each approved PR against the latest `master` (plus any earlier queued PRs) before merging, instead of trusting the PR's stale base
+      - Catches semantic conflicts where two PRs are green in isolation but break when combined, keeping
+  `master` continuously green for everyone branching off it
+      - Concrete recent example: #17521 (test) and #17447 (product name white-labeling) each passed CI on their own
+  branches, but together broke a test on `master` as they were merged consecutively and hence required a follow-up #17527
+      - Trade-off: slower time-to-merge on busy days, since PRs land sequentially through the queue (and run CI checks again) but for our case I think this is acceptable.
+      - I already looked into this a while back and prepared something, but at the time it didn't seem too important to push for it.
+
 # 2026-05-19
 - [Nina]
   - Release updates 1.71.x: Theia IDE 1.71.101 promoted to stable
