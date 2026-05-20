@@ -9,7 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Nina]
     - Eclipse Theia v1.72.0 release scheduled for Thursday, 2026-05-28
       - [Endgame Plan for 1.72.x]()
-    - Merge queue proposal
+    - Proposal: Merge queues
       - GitHub [merge queues](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue) re-run CI on each approved PR against the latest `master` (plus any earlier queued PRs) before merging, instead of trusting the PR's stale base
       - Catches semantic conflicts where two PRs are green in isolation but break when combined, keeping
   `master` continuously green for everyone branching off it
