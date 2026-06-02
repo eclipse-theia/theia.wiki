@@ -13,6 +13,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
    - Ad merge queues from last week about bypassing the queue:
       - bypass actors: small trusted group can skip the queue. Risk: weakens queue guarantees
       - Temporary relax rule in EclipseFdn Otterdog config: needs Eclipse Foundation team member merge. Risk: too slow for urgent cases / may stay relaxed.
+      - ==> decided to introduce the merge queues without bypassing option. We can re evaluate in 1-2 months if it causes any friction and revert if needed.
 
 # 2026-05-26
 - [Nina]
