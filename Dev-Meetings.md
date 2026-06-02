@@ -10,7 +10,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Nina]:
    - Release updates 1.72.x: [Theia IDE 1.72.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/17582) ongoing
    - Some reports, one severe about file watcher issues (https://github.com/eclipse-theia/theia/discussions/17595)
-   - Ad merge queues from last week: 
+   - Ad merge queues from last week about bypassing the queue:
+      - bypass actors: small trusted group can skip the queue. Risk: weakens queue guarantees
+      - Temporary relax rule in EclipseFdn Otterdog config: needs Eclipse Foundation team member merge. Risk: too slow for urgent cases / may stay relaxed.
 
 # 2026-05-26
 - [Nina]
