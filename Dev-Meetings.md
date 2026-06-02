@@ -7,6 +7,10 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-06-02
 - [Jonas]: Great news: Nina is a new project lead, congratulations!
+- [Nina]:
+   - Release updates 1.72.x: [Theia IDE 1.72.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/17582) ongoing
+   - Some reports, one severe about file watcher issues (https://github.com/eclipse-theia/theia/discussions/17595)
+   - Ad merge queues from last week: 
 
 # 2026-05-26
 - [Nina]
