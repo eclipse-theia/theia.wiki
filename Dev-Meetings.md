@@ -6,7 +6,7 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-06-16
-- [Stefan] React 19 compatibility and React 19 switch
+- [Stefan] React 19 compatibility and React 19 switch ([#17567](https://github.com/eclipse-theia/theia/pull/17567))
 
 # 2026-06-09
 - TBD
