@@ -9,7 +9,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Stefan] React 19 compatibility and React 19 switch ([#17567](https://github.com/eclipse-theia/theia/pull/17567))
 
 # 2026-06-09
-- TBD
+- [Nina]:
+   - Release updates 1.72.x: [Theia IDE 1.72.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/17582) ongoing
+     - 1.72.2 patch includes fix for file watcher issue, 1.72.3 planned, promote to stable expected end of the week
 
 # 2026-06-02
 - [Jonas]: Great news: Nina is a new project lead, congratulations!
