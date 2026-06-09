@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Nina]:
    - Release updates 1.72.x: [Theia IDE 1.72.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/17582) ongoing
      - 1.72.2 patch includes fix for file watcher issue, 1.72.3 planned, promote to stable expected end of the week
+- [Ankit] Onboarding experience ([#17639](https://github.com/eclipse-theia/theia/discussions/17639))
 
 # 2026-06-02
 - [Jonas]: Great news: Nina is a new project lead, congratulations!
