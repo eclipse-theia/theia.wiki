@@ -6,6 +6,9 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-06-16
+- [Nina]
+   - Release updates 1.72.x: Theia IDE 1.72.300 promoted to stable
+   - New vulnerability report, scheduled to fix with 1.73.x (perhaps also follow ups)
 - [Stefan] React 19 compatibility and React 19 switch ([#17567](https://github.com/eclipse-theia/theia/pull/17567))
 
 # 2026-06-09
