@@ -10,7 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
    - Release updates 1.72.x: Theia IDE 1.72.300 promoted to stable
    - New vulnerability report, scheduled to fix with 1.73.x (perhaps also follow ups)
 - [Stefan] React 19 compatibility and React 19 switch ([#17567](https://github.com/eclipse-theia/theia/pull/17567))
-   - Upddate: as discussed the full switch to React 19 is now scheduled for 1.75.x (see also https://github.com/eclipse-theia/theia/issues/17673)
+   - Update: as discussed the full switch to React 19 is now scheduled for 1.75.x (see also https://github.com/eclipse-theia/theia/issues/17673)
 
 # 2026-06-09
 - [Nina]:
