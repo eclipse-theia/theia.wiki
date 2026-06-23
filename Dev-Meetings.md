@@ -5,6 +5,11 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-06-23
+- [Nina]
+   - Eclipse Theia v1.73.0 release scheduled for Thursday, 2026-06-25
+      - [Endgame Plan for 1.73.x](https://github.com/eclipse-theia/theia/issues/17691)
+
 # 2026-06-16
 - [Nina]
    - Release updates 1.72.x: Theia IDE 1.72.300 promoted to stable
