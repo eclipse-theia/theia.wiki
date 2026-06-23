@@ -9,6 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Nina]
    - Eclipse Theia v1.73.0 release scheduled for Thursday, 2026-06-25
       - [Endgame Plan for 1.73.x](https://github.com/eclipse-theia/theia/issues/17691)
+   - We discussed the switch from commonJs to esm and concluded to plan this soon (ideally right after the next CR candidate July 1.74.x) -  see also https://github.com/eclipse-theia/theia/issues/13272
 
 # 2026-06-16
 - [Nina]
