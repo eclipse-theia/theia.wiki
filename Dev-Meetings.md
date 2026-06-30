@@ -12,6 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
    - [Roadmap for Q3/2026](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap) has been updated, please review and contribute or update if needed.
    - Switch from CommonJS to ESM modules: we can take this over, starting in August
    - Remove webpack build support: in July for CR candidate or right afterwards in August?
+     - ==> Will be done in release after CR candidate, so August (1.75.x)
 
 # 2026-06-23
 - [Nina]
