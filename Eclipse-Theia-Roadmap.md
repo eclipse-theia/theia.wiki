@@ -1,7 +1,5 @@
 # The Theia Roadmap for Q3/2026
 
-# The Theia Roadmap for Q3/2026
-
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:running:         |[Theia AI support - Improvements](https://github.com/orgs/eclipse-theia/projects/4/views/2)|@EclipseSource|
