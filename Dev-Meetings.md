@@ -11,6 +11,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Theia AI: We have a few WIPs on our side (e.g., updated AI Config view, AI First perspective)
 - [Matthew]
 - [Stefan]
+  - External API support for Theia
 
 # 2026-06-30
 - [Nina]
