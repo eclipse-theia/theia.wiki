@@ -8,7 +8,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2026-07-14
 - [Nina]
   - Release updates 1.73.x: Promoted to stable on July 3rd
-  - Theia AI: We have a few WIPs on our side (e.g., updated AI Config view, AI First perspective, external session API)
+  - Theia AI: We have a few WIPs on our side (e.g., updated AI Config view, AI First perspective)
+- [Matthew]
+- [Stefan]
 
 # 2026-06-30
 - [Nina]
