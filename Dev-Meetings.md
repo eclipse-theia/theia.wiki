@@ -5,13 +5,15 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-07-21
+- [Stefan] Discuss coding guideline for classes versus interfaces + symbols 
+
 # 2026-07-14
 - [Nina]
   - Release updates 1.73.x: Promoted to stable on July 3rd
   - Theia AI: We have a few WIPs on our side (e.g., updated AI Config view, AI First perspective)
 - [Matthew]
-- [Stefan]
-  - External API support for Theia
+- [Stefan] External API support for Theia
 
 # 2026-06-30
 - [Nina]
