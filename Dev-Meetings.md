@@ -6,6 +6,9 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-07-28
+- [Nina]
+   - Eclipse Theia v1.74.0 release scheduled for Thursday, 2026-07-30
+      - [Endgame Plan for 1.74.x](https://github.com/eclipse-theia/theia/issues/17818)
 - [Stefan] CJS forces Theia patching for LSP Update ([#17822](https://github.com/eclipse-theia/theia/pull/17822)) ([LSP Docs](https://github.com/Microsoft/vscode-languageserver-node#implementation))
 
 # 2026-07-21
