@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-07-28
+- [Stefan] CJS forces Theia patching for LSP Update ([#17822](https://github.com/eclipse-theia/theia/pull/17822))
+
 # 2026-07-21
 - [Stefan] Discuss coding guideline for classes versus interfaces + symbols ([#17792](https://github.com/eclipse-theia/theia/pull/17792))
 
