@@ -5,6 +5,12 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-08-04
+
+- [Nina]
+   - Release updates 1.74.x (CR candidate 2026-08): [Theia IDE 1.74.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/17862) ongoing - please join the preview testing!
+      - Patch planned for the next days (https://github.com/eclipse-theia/theia/issues/17891)
+
 # 2026-07-28
 - [Nina]
    - Eclipse Theia v1.74.0 release scheduled for Thursday, 2026-07-30
