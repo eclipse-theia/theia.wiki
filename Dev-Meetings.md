@@ -8,7 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2026-08-11
 
 - [Nina]
-   - Release updates 1.72.x: Theia IDE 1.72.300 promoted to stable
+   - Release updates 1.74.x: Theia IDE 1.74.100 promoted to stable
    - Scheduled for August: drop React 18, remove webpack build support, add node 26 support, prepare switch to ESM modules (and monaco editor and builtin extension update)
 
 # 2026-08-04
