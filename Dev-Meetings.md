@@ -5,6 +5,12 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-08-011
+
+- [Nina]
+   - Release updates 1.72.x: Theia IDE 1.72.300 promoted to stable
+   - Scheduled for August: drop React 18, remove webpack, add node 26 support, prepare switch to ESM modules (and monaco editor and builtin extension update)
+
 # 2026-08-04
 
 - [Nina]
