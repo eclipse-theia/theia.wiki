@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-08-18
+Light attendance due to summer vacation period. No topics to discuss.
+
 # 2026-08-11
 
 - [Nina]
