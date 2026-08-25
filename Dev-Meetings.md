@@ -5,6 +5,11 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-08-25
+- [Nina]
+   - Eclipse Theia v1.75.0 release scheduled for Thursday, 2026-08-27
+      - [Endgame Plan for 1.75.x](https://github.com/eclipse-theia/theia/issues/17948)
+
 # 2026-08-18
 Light attendance due to summer vacation period. No topics to discuss.
 
