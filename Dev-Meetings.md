@@ -10,6 +10,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Nina]
    - Release updates 1.75.x: [Theia IDE 1.75.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/17968) ongoing - please join the preview testing! Check the preview dicussion for a few highlights.
    - Planned for September: complete switch to ESM modules - Q: Should we go to version 2.x after switch to ESM modules?
+- [Matthew]
+   - Discuss PRs for [MCP hooks](https://github.com/eclipse-theia/theia/pull/17498) & [MCP uplift](https://github.com/eclipse-theia/theia/pull/17910)
 
 # 2026-08-25
 - [Nina]
