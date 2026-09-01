@@ -12,6 +12,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
    - Planned for September: complete switch to ESM modules - Q: Should we go to version 2.x after switch to ESM modules?
 - [Matthew]
    - Discuss PRs for [MCP hooks](https://github.com/eclipse-theia/theia/pull/17498) & [MCP uplift](https://github.com/eclipse-theia/theia/pull/17910)
+- [Stefan]
+   - Ankit concluded his Eclipse Theia centric Google Summer of Code 2026 project. You can find his final report [here](https://docs.google.com/document/d/1yycuDkx62c6HbTSakUiOMdyOMB1xRs8swMUvoMvJdb8).
 
 # 2026-08-25
 - [Nina]
