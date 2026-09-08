@@ -5,6 +5,13 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-09-15
+_Light attendance expected:_ Mark, Jonas, Thomas are away
+
+
+# 2026-09-08
+- [Nina]
+  - Release updates 1.75.x: Theia IDE 1.75.0 promoted to stable
 
 # 2026-09-01
 - [Nina]
