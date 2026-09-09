@@ -96,6 +96,7 @@ Light attendance due to summer vacation period. No topics to discuss.
       - bypass actors: small trusted group can skip the queue. Risk: weakens queue guarantees
       - Temporary relax rule in EclipseFdn Otterdog config: needs Eclipse Foundation team member merge. Risk: too slow for urgent cases / may stay relaxed.
       - ==> decided to introduce the merge queues without bypassing option. We can re evaluate in 1-2 months if it causes any friction and revert if needed.
+        ==> update: during implementation it turned out we need to define one merge method for all prs, so either squash or rebase, since we tend to use both methods we would loose a function for only very few cases where the merge queue would be useful. So will skip this feature. We can rediscuss in case this becomes more important again.
 
 # 2026-05-26
 - [Nina]
