@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-09-22
+- [Stefan] Serve frontend from a different host/cdn? [#17927](https://github.com/eclipse-theia/theia/pull/17927)
+
 # 2026-09-15
 _Light attendance expected:_ Mark, Jonas, Thomas are away
 
