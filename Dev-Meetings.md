@@ -6,6 +6,9 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-09-22
+- [Nina]
+   - Eclipse Theia v1.76.0 release scheduled for Thursday, 2026-09-24
+      - [Endgame Plan for 1.76.x](https://github.com/eclipse-theia/theia/issues/18059)
 - [Stefan] Serve frontend from a different host/cdn? [#17927](https://github.com/eclipse-theia/theia/pull/17927)
 
 # 2026-09-15
