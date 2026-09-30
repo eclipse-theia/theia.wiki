@@ -11,8 +11,8 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Electron updates - current 42 (EOL Oct 20th)
     - Q: update to 43 or 44 (diff: newer chromium and newer node 24 version)
       - previously we aligned with VS Code to benefit from their testing, they just recently updated to 43
-      - on the other hand better to stay on the newest stable one?
-    - Q: should we switch to a monthly electron update by default?
+      - on the other hand better to stay on the newest stable one
+    - Follow up Q: should we switch to a monthly electron update by default?
 
 # 2026-09-29
 - [Nina]
