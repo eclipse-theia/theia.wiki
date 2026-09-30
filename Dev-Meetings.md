@@ -5,6 +5,15 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-10-06
+- [Nina]
+  - Eclipse Theia v1.76.0 release updates:
+  - Electron updates - current 42 (EOL Oct 20th)
+    - Q: update to 43 or 44 (diff: newer chromium and newer node 24 version)
+      - previously we aligned with VS Code to benefit from their testing, they just recently updated to 43
+      - on the other hand better to stay on the newest stable one?
+    - Q: should we switch to a monthly electron update by default?
+
 # 2026-09-29
 - [Nina]
    - Eclipse Theia v1.76.0: [Theia IDE 1.76.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/18083) ongoing - please join the preview testing!
@@ -16,6 +25,10 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
      - Resulting schedule:
        <img alt="image" src="https://github.com/user-attachments/assets/655b24b4-423b-4b11-9c1e-4a5eb33bc988" />
      - If anyone has concerns or objections to this schedule, please raise them.
+- [Stefan]
+  - Nodejs security reports like https://nodejs.org/en/blog/vulnerability/june-2026-security-releases
+  - Q: Should we patch CR versions (bump Electron version to consume fixed node versions) - rediscuss in one or two weeks
+  
 
 # 2026-09-22
 - [Nina]
