@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2026-10-06
 - [Nina]
   - Eclipse Theia v1.76.x release updates: Theia IDE 1.76.0 promoted to stable
+  - Patch release for 2026-08: v1.74.2 - Electron version bumped to 42.11.8 due to Nodejs security report  (details see https://github.com/eclipse-theia/theia/pull/18106)
   - Electron updates - current 42 (EOL Oct 20th)
     - Q: update to 43 or 44 (diff: newer chromium and newer node 24 version)
       - previously we aligned with VS Code to benefit from their testing, they just recently updated to 43
