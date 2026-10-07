@@ -14,6 +14,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
       - previously we aligned with VS Code to benefit from their testing, they just recently updated to 43
       - on the other hand better to stay on the newest stable one
     - Follow up Q: should we switch to a monthly electron update by default?
+    - --> we decided to go to 44 and to a monthly update cycle (together with the usual npm upgrade after the release) and observe
 
 # 2026-09-29
 - [Nina]
