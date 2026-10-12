@@ -1,14 +1,25 @@
-# The Theia Roadmap for Q3/2026
+# The Theia Roadmap for Q4/2026
 
 |                  |Feature                                    |Owner     |
 |:----------------:| ------------------------------------------|----------|
 |:running:         |[Theia AI support - Improvements](https://github.com/orgs/eclipse-theia/projects/4/views/2)|@EclipseSource|
 |:running:         |[Community Release](https://theia-ide.org/releases/)|@STMicroelectronics, @EclipseSource|
+|:running:         |Migrate to ES modules (ESM) from CommonJS|@EclipseSource|
 |:running:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource |
-|:running:         |Monaco Uplift (semiannual)|@EclipseSource, @STMicroelectronics|
-|:running:         |Update built-in extensions (semiannual)|@EclipseSource, @STMicroelectronics |
+|:running:         |Monaco Uplift|@EclipseSource, @STMicroelectronics|
+|:running:         |Update built-in extensions|@EclipseSource, @STMicroelectronics |
 |:running:         |[Improve Eclipse Theia IDE](https://github.com/orgs/eclipse-theia/projects/4/views/1)|@Ericsson, @EclipseSource, @STMicroelectronics |
 |:running:         |[Monthly Eclipse Theia releases and dependency upgrades](https://github.com/eclipse-theia/theia/releases)|@EclipseSource|
+
+# The Theia Roadmap for Q3/2026
+
+|                  |Feature                                    |Owner     |
+|:----------------:| ------------------------------------------|----------|
+|:heavy_check_mark:         |[Theia AI support - Improvements](https://github.com/orgs/eclipse-theia/projects/4/views/2)|@EclipseSource|
+|:heavy_check_mark:         |[Community Release](https://theia-ide.org/releases/)|@STMicroelectronics, @EclipseSource|
+|:heavy_check_mark:         |VS Code compatibility (latest)|@STMicroelectronics, @EclipseSource |
+|:heavy_check_mark:         |[Improve Eclipse Theia IDE](https://github.com/orgs/eclipse-theia/projects/4/views/1)|@Ericsson, @EclipseSource, @STMicroelectronics |
+|:heavy_check_mark:         |[Monthly Eclipse Theia releases and dependency upgrades](https://github.com/eclipse-theia/theia/releases)|@EclipseSource|
 
 
 # The Theia Roadmap for Q2/2026
