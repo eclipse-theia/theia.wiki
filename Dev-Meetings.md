@@ -5,6 +5,9 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-11-02
+- [Stefan] AI Review concept for Theia
+
 # 2026-10-13
 - [Nina]
   - [Roadmap for Q4/2026](https://github.com/eclipse-theia/theia/wiki/Eclipse-Theia-Roadmap) has been updated, please review and contribute or update if needed.
