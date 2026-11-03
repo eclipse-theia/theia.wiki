@@ -6,7 +6,9 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-11-02
-- [Stefan] AI Review concept for Theia
+- [Stefan]
+  - AI supported review concept for Theia
+  - AI powered security reviews for Theia
 
 # 2026-10-13
 - [Nina]
