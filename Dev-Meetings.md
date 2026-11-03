@@ -9,6 +9,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Stefan]
   - AI supported review concept for Theia
   - AI powered security reviews for Theia
+- [Nina]
+  - Eclipse Theia v1.77.0 release scheduled for Thursday, 2026-11-05
+  - Switch to ESM modules merged today (will do an announcement in discussions and mailing list)
 
 # 2026-10-13
 - [Nina]
