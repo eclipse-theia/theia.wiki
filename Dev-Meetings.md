@@ -10,6 +10,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Release updates 1.77.x (CR candidate for 2026-11): [Theia IDE 1.77.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/18335) ongoing - please join the preview testing!
   - Tauri POC
   - Follow up electron updates: patch stable version back for CR
+- [Stefan] AI Review Proposal [#18356](https://github.com/eclipse-theia/theia/pull/18356)
 
 # 2026-11-03
 - [Stefan]
