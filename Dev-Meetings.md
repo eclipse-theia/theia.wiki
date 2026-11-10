@@ -5,6 +5,13 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-11-10
+- [Nina]
+  - Release updates 1.77.x (CR candidate for 2026-11): [Theia IDE 1.77.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/18335) ongoing - please join the preview testing!
+  - Tauri POC
+  - Follow up electron updates:
+    - patch stable version back for CR
+
 # 2026-11-03
 - [Stefan]
   - AI supported review concept for Theia
