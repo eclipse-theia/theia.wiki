@@ -8,6 +8,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 # 2026-11-17
 - [Nina]
   - Eclipse Theia v1.77.x release updates: Theia IDE 1.77.0 promoted to stable
+  - [AI Assisted Review Flow](https://github.com/eclipse-theia/theia/blob/master/doc/pull-requests.md#review-flow) was merged and started to apply to new PRs
 
 # 2026-11-10
 - [Nina]
