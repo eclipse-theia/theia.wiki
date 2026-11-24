@@ -6,7 +6,7 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-11-24
-- [Stefan] Theia Security Model ([#18438](https://github.com/eclipse-theia/theia/pull/18438))
+- [Stefan] Theia Security Model Proposal ([#18438](https://github.com/eclipse-theia/theia/pull/18438))
 - [Nina/Thomas] Discuss development of preferences (session preferences, [context-specific layers](https://github.com/eclipse-theia/theia/issues/18382) - Breakout discussion?
 
 # 2026-11-17
