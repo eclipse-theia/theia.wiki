@@ -7,6 +7,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-11-24
 - [Stefan] Theia Security Model
+- [Nina/Thomas] Discuss development of preferences (session preferences, [context-specific layers](https://github.com/eclipse-theia/theia/issues/18382) - Breakout discussion?
 
 # 2026-11-17
 - [Nina] Eclipse Theia v1.77.x release updates: Theia IDE 1.77.0 promoted to stable
