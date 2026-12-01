@@ -7,7 +7,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-12-01
 - [Nina]
-  - Eclipse Theia v1.78.0 release scheduled for Thursday, 2026-10-12
+  - Eclipse Theia v1.78.0 release scheduled for Thursday, 2026-12-10
 
 # 2026-11-24
 - [Stefan] Theia Security Model Proposal ([#18438](https://github.com/eclipse-theia/theia/pull/18438))
