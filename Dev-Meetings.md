@@ -5,6 +5,10 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-12-01
+- [Nina]
+  - Eclipse Theia v1.78.0 release scheduled for Thursday, 2026-10-12
+
 # 2026-11-24
 - [Stefan] Theia Security Model Proposal ([#18438](https://github.com/eclipse-theia/theia/pull/18438))
 - [Nina/Thomas] Discuss development of preferences (session preferences, [context-specific layers](https://github.com/eclipse-theia/theia/issues/18382) - Breakout discussion?
