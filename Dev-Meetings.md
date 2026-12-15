@@ -5,6 +5,15 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
+# 2026-12-15
+- [Nina]
+  - Release updates 1.78.x: [Theia IDE 1.78.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/18562) ongoing - please join the preview testing!
+    - New: The Theia agent (planned to become default agent eventually, including some clean ups, see also https://github.com/eclipse-theia/theia/issues/18539)
+  - Proposal: UPdate contribution guidelines and PR moderation
+    - Require upfront discussion and agreement via a GitHub issue for larger contributions before implementation. Allow closing substantial PRs without prior discussion without a detailed code review
+    - Enable GitHub's built-in PR limits for contributors without write access
+    - Update contribution guidelines and issue/PR templates accordingly
+
 # 2026-12-01
 - [Nina]
   - Eclipse Theia v1.78.0 release scheduled for Thursday, 2026-12-10
