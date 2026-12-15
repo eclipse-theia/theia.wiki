@@ -13,7 +13,9 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
     - Make the existing recommendation to discuss larger contributions upfront more explicit and mandatory
     - Reinforce this expectation in the feature request and PR templates
     - Enable GitHub PR limits for contributors without write access
-- [Stefan] Security Analysis Update
+- [Stefan]
+  - Agentic Review Update
+  - Security Analysis Update
 
 # 2026-12-01
 - [Nina]
