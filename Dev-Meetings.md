@@ -12,7 +12,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
   - Proposal: Strengthen contribution guidelines and PR moderation
     - Make the existing recommendation to discuss larger contributions upfront more explicit and mandatory; reinforce this expectation in the feature request and PR templates
     - Enable GitHub PR limits for contributors without write access
-    ==> We decided to apply both items starting with updating the contribution guide first and then applying the new workflow and the PR limits.
+    - **==>** We decided to apply both items starting with updating the contribution guide first and then applying the new workflow and the PR limits.
 - [Stefan]
   - Agentic Review Update
   - Security Analysis Update
