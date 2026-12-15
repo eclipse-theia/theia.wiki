@@ -9,10 +9,10 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 - [Nina]
   - Release updates 1.78.x: [Theia IDE 1.78.x Preview Testing](https://github.com/eclipse-theia/theia/discussions/18562) ongoing - please join the preview testing!
     - New: The Theia agent (planned to become default agent eventually, including some clean ups, see also https://github.com/eclipse-theia/theia/issues/18539)
-  - Proposal: UPdate contribution guidelines and PR moderation
-    - Require upfront discussion and agreement via a GitHub issue for larger contributions before implementation. Allow closing substantial PRs without prior discussion without a detailed code review
-    - Enable GitHub's built-in PR limits for contributors without write access
-    - Update contribution guidelines and issue/PR templates accordingly
+  - Proposal: Strengthen contribution guidelines and PR moderation
+    - Make the existing recommendation to discuss larger contributions upfront more explicit and mandatory
+    - Reinforce this expectation in the feature request and PR templates
+    - Enable GitHub PR limits for contributors without write access
 
 # 2026-12-01
 - [Nina]
