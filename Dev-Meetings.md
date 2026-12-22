@@ -9,7 +9,7 @@ https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 _No meeting_
 
 # 2026-12-22
-Agenda tbd
+- [Nina] Eclipse Theia v1.78.x release updates: Theia IDE 1.78.100 promoted to stable
 
 # 2026-12-15
 - [Nina]
