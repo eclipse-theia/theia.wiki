@@ -5,7 +5,7 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 # Meeting details
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
-# 2026-12-29
+# 2026-12-29, 2027-01-05
 _No meeting_
 
 # 2026-12-22
