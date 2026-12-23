@@ -6,7 +6,7 @@ Developers and everyone interested meet **every Tuesday from 4:00 to 4:30 PM CET
 https://eclipse.zoom.us/j/87062337291?pwd=S0JzVEdOS0NkNFJ0VU1rbzZURUtKQT09
 
 # 2026-12-29, 2027-01-05
-_No meeting_
+No meetings
 
 # 2026-12-22
 - [Nina] Eclipse Theia v1.78.x release updates: Theia IDE 1.78.100 promoted to stable
